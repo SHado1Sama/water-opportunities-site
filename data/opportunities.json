@@ -1,30 +1,5 @@
 [
   {
-    "id": "karisa-water-plant-operator-abuja",
-    "title": "Water Plant / Treatment Operator",
-    "organization": "Karisa Consults Limited (for a sachet/bottled water factory)",
-    "type": "job",
-    "location": "Abuja (FCT), Nigeria",
-    "region": "Nigeria",
-    "eligibility": "No qualification stated in the advert; apply by email with CV to the address in the advert (subject 'Water Plant / Treatment Operator').",
-    "deadline": "2026-11-29",
-    "url": "https://www.jobzilla.ng/jobs/water-plant-treatment-operator-in-a-pure-water-factory-karisa-consults-limited-352899",
-    "source": "Jobzilla (full advert)",
-    "funding": "Salary plus commission",
-    "experience": "Entry level (no experience stated)",
-    "score": 100,
-    "summary": "Operates a pure-water factory treatment plant: water pumping, filtration, backwashing, chemical dosing and flow/pressure monitoring.",
-    "tags": [
-      "water treatment",
-      "plant operator",
-      "filtration",
-      "Abuja",
-      "entry level"
-    ],
-    "manual": true,
-    "verified_date": "2026-11-26"
-  },
-  {
     "id": "zoa-wash-project-officers-borno",
     "title": "WASH Project Officers (3 positions)",
     "organization": "ZOA Nigeria",
@@ -49,6 +24,32 @@
     ],
     "manual": true,
     "verified_date": "2026-11-26"
+  },
+  {
+    "id": "wash-officer-no-1-temporary-appointment-129-days-united-nations-children",
+    "title": "WASH Officer (NO-1), Temporary Appointment (129 days)",
+    "organization": "United Nations Children's Fund (UNICEF) Nigeria",
+    "type": "job",
+    "location": "Maiduguri, Borno State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "First degree in Public Health, Social Sciences, Behaviour Change Communication, Sanitary Engineering or a related field; minimum 1 year WASH programme experience; fluent English. National Officer post (Nigerian nationals / visa-residence holders; UNICEF does not facilitate visas for NO posts). Female candidates encouraged.",
+    "deadline": "2026-12-04",
+    "url": "https://careers.pageuppeople.com/671/ci/en-us/job/597243/wash-officer-no1-ta-129-days-139653-maiduguri-nigeria-wcar",
+    "source": "UNICEF Careers (official)",
+    "funding": "Paid role (UN staff salary)",
+    "experience": "Entry level (1+ years WASH experience)",
+    "score": 100,
+    "summary": "Supports planning, implementation, monitoring and documentation of UNICEF Nigeria's WASH programme in Maiduguri: rural/urban water supply, sanitation systems, hygiene promotion, WASH in schools and health facilities, and humanitarian WASH preparedness.",
+    "tags": [
+      "WASH",
+      "water supply",
+      "sanitation",
+      "Maiduguri",
+      "UNICEF",
+      "humanitarian"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
   },
   {
     "id": "unep-intern-programme-support-somalia-nairobi",
@@ -76,6 +77,30 @@
     ],
     "manual": true,
     "verified_date": "2026-11-26"
+  },
+  {
+    "id": "water-treatment-operator-sagar-vitaceuticals-nige",
+    "title": "Water Treatment Operator",
+    "organization": "Sagar Vitaceuticals Nigeria Limited (SVNL)",
+    "type": "job",
+    "location": "Makun, Sagamu, Ogun State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Strong pharmaceutical background is MANDATORY (applicants without a pharma background will not be considered); water treatment operations experience implied. Salary NGN 140,000-250,000/month.",
+    "deadline": "2026-12-06",
+    "url": "https://www.jobzilla.ng/jobs/water-treatment-operator-at-sagar-vitaceuticals-nigeria-limited-svnl-358154",
+    "source": "Jobzilla (full advert; also HotNigerianJobs)",
+    "funding": "Paid role - NGN 140,000-250,000/month",
+    "experience": "Entry/mid level (pharma background mandatory)",
+    "score": 100,
+    "summary": "Operates the pharmaceutical plant's water treatment system in Sagamu. Pharma background is mandatory, so this suits water-treatment operators with pharmaceutical experience rather than general water graduates.",
+    "tags": [
+      "water treatment",
+      "pharmaceutical",
+      "plant operator",
+      "Ogun"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
   },
   {
     "id": "msc-waves-erasmus-mundus",
@@ -128,6 +153,60 @@
     ],
     "manual": true,
     "verified_date": "2026-11-26"
+  },
+  {
+    "id": "assistant-technical-officer-wash-konduga-fhi-360",
+    "title": "Assistant Technical Officer - WASH (Konduga)",
+    "organization": "FHI 360",
+    "type": "job",
+    "location": "Konduga, Borno State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Bachelor's in Civil Engineering, Water Resources, Environmental Health or Public Health; 1-3 years relevant experience; Nigerian WASH/humanitarian context. Posted 5 days ago on LinkedIn, still accepting applications; no closing date stated.",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4494120237/",
+    "source": "LinkedIn (full posting)",
+    "funding": "Paid role - USD 7,160-8,500/year gross as stated",
+    "experience": "Entry level (1-3 years)",
+    "score": 100,
+    "summary": "Hands-on WASH role supporting safe water, sanitation and hygiene for displaced and host communities in Konduga, with training, monitoring and community engagement duties.",
+    "tags": [
+      "WASH",
+      "water supply",
+      "sanitation",
+      "Borno",
+      "humanitarian",
+      "FHI 360"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
+  },
+  {
+    "id": "postdoctoral-researcher-in-urban-water-management-and-hydric-resilience-mohammed-vi-polytechnic",
+    "title": "Postdoctoral Researcher in Urban Water Management and Hydric Resilience",
+    "organization": "Mohammed VI Polytechnic University (UM6P), Centre for Urban Systems",
+    "type": "job",
+    "location": "Benguerir, Morocco",
+    "region": "Africa",
+    "eligibility": "PhD in Hydrology, Environmental Engineering, Urban Planning or a related field; expertise in urban hydrology, water cycles and stormwater management; proficiency in hydrological modelling (SWMM, HEC-RAS or equivalent) and GIS (ArcGIS, QGIS); fluency in both French and English required. Competitive salary at international scale.",
+    "deadline": "2026-12-04",
+    "url": "https://www.joshswaterjobs.com/jobs/397206/",
+    "source": "Josh's Water Jobs (full advert; EURAXESS/UM6P call)",
+    "funding": "Paid postdoctoral position; competitive salary",
+    "experience": "Senior (PhD required)",
+    "score": 95,
+    "summary": "Models urban water flows, assesses climate-change impacts and tests green-infrastructure solutions for urban hydric resilience; GIS and hydrological modelling of urban flood and drought risk, and climate-adaptation simulations for sustainable urban water management in Africa.",
+    "tags": [
+      "urban water",
+      "hydrology",
+      "flood risk",
+      "HEC-RAS",
+      "GIS",
+      "climate adaptation",
+      "postdoc",
+      "Morocco"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
   },
   {
     "deadline": "2026-11-30",
@@ -391,6 +470,32 @@
     "verified_date": "2026-11-23"
   },
   {
+    "id": "ecosystem-based-adaptation-eba-sustainability-and-upscaling-specialist-united-nations-environme",
+    "title": "Ecosystem-based Adaptation (EbA) Sustainability and Upscaling Specialist",
+    "organization": "United Nations Environment Programme (UNEP)",
+    "type": "job",
+    "location": "Home-based (duty station Nairobi; one mission to Mauritania)",
+    "region": "Remote",
+    "eligibility": "International consultant; advanced degree in climate adaptation, environmental/natural resource management or development planning; minimum 7 years relevant experience; fluency in French AND English required. UN Job Opening ID 287557; 3-month consultancy.",
+    "deadline": "2026-12-03",
+    "url": "https://www.joshswaterjobs.com/jobs/399929/",
+    "source": "Josh's Water Jobs (full UN Careers advert, Job Opening 287557)",
+    "funding": "Paid consultancy (3 months)",
+    "experience": "Senior (7+ years)",
+    "score": 85,
+    "summary": "Prepares a costed exit strategy and national EbA upscaling action plan plus two knowledge products (dune stabilisation/restoration; community water and irrigation management) for the AMSTRA climate-adaptation project in Mauritania.",
+    "tags": [
+      "climate adaptation",
+      "ecosystem-based adaptation",
+      "water management",
+      "irrigation",
+      "UNEP",
+      "consultancy"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
+  },
+  {
     "deadline": null,
     "eligibility": "Open to everyone worldwide; self-paced, no enrolment deadline.",
     "experience": "Beginner (technicians and junior engineers)",
@@ -541,6 +646,32 @@
     "type": "course",
     "url": "https://docs.qgis.org/3.44/en/docs/training_manual/index.html",
     "verified_date": "2026-11-09"
+  },
+  {
+    "id": "wash-specialist-nigeria-nationals-united-nations-children",
+    "title": "WASH Specialist (Nigeria nationals)",
+    "organization": "United Nations Children's Fund (UNICEF)",
+    "type": "job",
+    "location": "Maiduguri, Borno State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Master's (or equivalent) in Public Health, Social Sciences, Behaviour Change Communication, Sanitary Engineering or related field; at least 5 years' relevant WASH programme experience; 1 year deployment in a developing country and at least one 3-month deployment in a humanitarian situation required. Nigerian nationals only. Female candidates encouraged.",
+    "deadline": "2026-12-03",
+    "url": "https://www.joshswaterjobs.com/jobs/399904/",
+    "source": "Josh's Water Jobs (full advert)",
+    "funding": "Paid role (UNICEF Temporary Appointment, NO-3 level)",
+    "experience": "Senior (5+ years, Master's required)",
+    "score": 80,
+    "summary": "Temporary Appointment WASH Specialist providing technical guidance and management support for UNICEF Nigeria's WASH programme: theory of change, programme coherence, evidence use, systems strengthening and results-based planning across development and humanitarian contexts.",
+    "tags": [
+      "WASH",
+      "water supply",
+      "sanitation",
+      "Maiduguri",
+      "UNICEF",
+      "humanitarian"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
   },
   {
     "deadline": "2026-12-24",
@@ -1183,6 +1314,32 @@
     "verified_date": "2026-11-26"
   },
   {
+    "id": "aradel-holdings-graduate-internship-programme-2027-aradel-holdings-plc",
+    "title": "Aradel Holdings Graduate Internship Programme 2027",
+    "organization": "Aradel Holdings Plc",
+    "type": "internship",
+    "location": "Lagos or Port Harcourt, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Bachelor's degree from a recognised university with at least Second Class Upper (2:1), or HND with Upper Credit; graduated less than one year before applying. Undergraduate track also open (300/400 level, 6 months). Monthly stipend (amount not stated). Registration window 26 Nov to 7 Dec 2026 per programme FAQ; apply via the official careers portal/Tally form. No application fee.",
+    "deadline": "2026-12-07",
+    "url": "https://pintern.net/job/aradel-holdings-graduate-internship-programme-2027-lagos/",
+    "source": "Pintern (full announcement; corroborated by multiple listings and programme FAQ)",
+    "funding": "Paid - monthly stipend (amount not stated)",
+    "experience": "Entry level (recent graduates, less than 1 year out)",
+    "score": 60,
+    "summary": "12-month graduate internship at a Nigerian integrated energy company (upstream, midstream, downstream, power and renewables): hands-on training, coaching and professional development in Lagos or Port Harcourt.",
+    "tags": [
+      "internship",
+      "energy",
+      "renewables",
+      "graduate",
+      "Lagos",
+      "Port Harcourt"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
+  },
+  {
     "id": "arua-early-career-research-fellowships-2027",
     "title": "ARUA Early Career Research Fellowships 2027",
     "organization": "African Research Universities Alliance (ARUA), funded by the Mastercard Foundation",
@@ -1211,6 +1368,82 @@
     "verified_date": "2026-11-26"
   },
   {
+    "id": "stagiaire-conseil-energie-climat-deloitte",
+    "title": "Stagiaire Conseil - Energie & Climat",
+    "organization": "Deloitte",
+    "type": "internship",
+    "location": "Dakar, Senegal",
+    "region": "Africa",
+    "eligibility": "Bac+5 (Master's level) in energy, environment or sustainable development; French working language, professional English also required; 6-month internship from November 2026; no citizenship restriction stated. Posted 1 week ago on LinkedIn, still accepting applications; no closing date stated.",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4491857597/",
+    "source": "LinkedIn (full posting)",
+    "funding": "Paid internship (amount not stated)",
+    "experience": "Student / recent graduate (Master's level)",
+    "score": 55,
+    "summary": "Energy and climate consulting internship in Dakar, working on decarbonisation, energy transition and climate strategy for clients in Senegal and West Africa.",
+    "tags": [
+      "internship",
+      "energy",
+      "climate",
+      "consulting",
+      "Dakar",
+      "French"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
+  },
+  {
+    "id": "intern-amo-2027-baker-hughes",
+    "title": "Intern - AMO - 2027",
+    "organization": "Baker Hughes",
+    "type": "internship",
+    "location": "Port Harcourt, Rivers State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Enrolled in or recently graduated with a Bachelor's/Master's in Engineering, GPA of at least 3.0/4.0, fluent English, able to legally work in Nigeria without sponsorship; NYSC completion certificate required. 12-month internship. Posted 2 days ago on LinkedIn, still accepting applications; no closing date stated.",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4495823870/",
+    "source": "LinkedIn (full posting)",
+    "funding": "Paid internship (amount not stated)",
+    "experience": "Student / recent graduate",
+    "score": 50,
+    "summary": "12-month Assembly, Maintenance and Overhaul internship in energy technology at Baker Hughes, Port Harcourt, with hands-on engineering, project and HS&E exposure.",
+    "tags": [
+      "internship",
+      "energy",
+      "engineering",
+      "Port Harcourt",
+      "Baker Hughes"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
+  },
+  {
+    "id": "internship-environmental-data-scientist-earthquakes-africa-specialty-risks",
+    "title": "Internship - Environmental Data Scientist (Earthquakes)",
+    "organization": "Africa Specialty Risks",
+    "type": "internship",
+    "location": "Johannesburg, South Africa (hybrid)",
+    "region": "Africa",
+    "eligibility": "Currently enrolled in a Bachelor's or Master's in Data Science, Environmental Sciences or a related field; Python, geospatial data and catastrophe-modelling skills; no citizenship restriction stated. Posted 2 days ago on LinkedIn, still accepting applications; no closing date stated.",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4495835146/",
+    "source": "LinkedIn (full posting)",
+    "funding": "Paid internship (amount not stated)",
+    "experience": "Student",
+    "score": 45,
+    "summary": "Internship building earthquake and flood hazard datasets and parametric insurance products for Africa, combining environmental science, GIS and data science.",
+    "tags": [
+      "internship",
+      "GIS",
+      "flood hazard",
+      "data science",
+      "environmental science"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
+  },
+  {
     "deadline": "2026-12-01",
     "eligibility": "Nigerian undergraduate students (Bachelor's, ND or HND) whose programme requires compulsory industrial experience (SIWES); a SIWES letter from the institution is required. Open to all disciplines; water and environmental students should seek a related-discipline placement.",
     "experience": "Undergraduate student (SIWES)",
@@ -1234,6 +1467,106 @@
     "type": "internship",
     "url": "https://www.linkedin.com/jobs/view/4488544592/",
     "verified_date": "2026-11-19"
+  },
+  {
+    "id": "program-officer-natural-resource-management-environmental-and-econom",
+    "title": "Program Officer - Natural Resource Management",
+    "organization": "Environmental and Economic Resource Centre (EERC)",
+    "type": "job",
+    "location": "Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Master's in Natural Resource Management, Environmental Management, Environmental Science, Forestry, Ecology, Biodiversity Conservation, Environmental Economics, Development Studies or a closely related discipline; minimum 5 years' progressively responsible experience in natural resource management, environmental conservation, environmental governance or sustainable land management; at least 3 years in programme/project design, proposal development and grant writing, planning, implementation, M&E and stakeholder engagement. Strong GIS skills for land-use mapping required. Apply by email to apply@eerce.org.",
+    "deadline": "2026-12-04",
+    "url": "https://eerce.org/careers-opening/",
+    "source": "EERC official careers page (full advert; also MyJobMag/HotNigerianJobs)",
+    "funding": "Paid role; salary not stated in the advert",
+    "experience": "Senior (5+ years, Master's required)",
+    "score": 42,
+    "summary": "Leads EERC's Natural Resource Conservation and Governance programme in Nigeria: biodiversity, ecosystem restoration, sustainable forest and land management and environmental governance research and projects, including community-based approaches involving women and young people.",
+    "tags": [
+      "natural resource management",
+      "environmental governance",
+      "GIS",
+      "ecosystem restoration",
+      "Nigeria"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
+  },
+  {
+    "id": "junior-carbon-technical-officer-burn",
+    "title": "Junior Carbon Technical Officer",
+    "organization": "BURN",
+    "type": "job",
+    "location": "Nairobi, Kenya",
+    "region": "Africa",
+    "eligibility": "No explicit degree or years of experience published on either the LinkedIn posting or BURN's application page; the work needs carbon reporting and design documents, emissions-reduction calculations, and familiarity with carbon standards (Gold Standard, VERRA, Article 6.2/6.4), VVB/registry reviews and SustainCERT. Full-time, on-site in Nairobi. BURN states it charges no fee at any stage. Qualified female candidates encouraged. Apply via BURN's site (burnmanufacturing.applytojob.com).",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4494164262/",
+    "source": "LinkedIn (full posting)",
+    "funding": "Paid role (full-time; amount not stated)",
+    "experience": "Mid level (per BURN application page; junior title)",
+    "score": 40,
+    "summary": "Junior carbon role supporting BURN's carbon offset projects for clean cookstoves: first-level drafting of carbon reports, emissions-reduction calculations, SOPs and review responses under the Carbon Technical Officer, keeping Gold Standard/VERRA project timelines and submissions on track.",
+    "tags": [
+      "carbon",
+      "climate",
+      "clean cooking",
+      "MRV",
+      "Nairobi"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
+  },
+  {
+    "id": "geographic-information-system-specialist-jamacada-mogadisho",
+    "title": "Geographic Information System Specialist",
+    "organization": "Jamacada Mogadisho",
+    "type": "job",
+    "location": "Mogadishu, Banaadir, Somalia",
+    "region": "Africa",
+    "eligibility": "Bachelor's in GIS, Geography, Geomatics, Environmental Science, Urban Planning or a related field; ArcGIS/QGIS, spatial analysis and data management; no experience years or citizenship restriction stated. Posted 1 day ago on LinkedIn, still accepting applications; no closing date stated.",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4496042493/",
+    "source": "LinkedIn (full posting)",
+    "funding": "Paid role (amount not stated)",
+    "experience": "Entry level (no experience amount stated)",
+    "score": 40,
+    "summary": "Full-time, on-site GIS role at an educational institution in Mogadishu, producing maps and geospatial analysis to support learning, research and community engagement.",
+    "tags": [
+      "GIS",
+      "geospatial",
+      "ArcGIS",
+      "QGIS",
+      "Mogadishu"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
+  },
+  {
+    "id": "towards-a-circular-water-future-university-of-bologna-bo",
+    "title": "Towards a Circular Water Future",
+    "organization": "University of Bologna / BOOST-IN (Horizon Europe), via BOOK Unibo Open Knowledge",
+    "type": "course",
+    "location": "Online",
+    "region": "Global",
+    "eligibility": "Open to all; no prerequisites; designed for young water professionals and students.",
+    "deadline": null,
+    "url": "https://book.unibo.it/courses/course-v1:UNIBO+BOOSTIN1+aa_25-26/about",
+    "source": "BOOK Unibo Open Knowledge (official course page)",
+    "funding": "Free (learning content free; certificate of accomplishment on 60% quiz pass)",
+    "experience": "Student / entry level",
+    "score": 37,
+    "summary": "Free MOOC on the circular water economy and water reuse: six modules covering reuse technologies, BOOST-IN case studies, business models and EU regulation, with video lectures, readings and quizzes.",
+    "tags": [
+      "course",
+      "water reuse",
+      "circular economy",
+      "MOOC",
+      "free"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
   },
   {
     "id": "haskoning-autocad-draftsman-lagos",
@@ -1261,5 +1594,30 @@
     ],
     "manual": true,
     "verified_date": "2026-11-26"
+  },
+  {
+    "id": "green-rise-west-africa-fellowship-2027-acumen-academy",
+    "title": "Green RISE West Africa Fellowship 2027",
+    "organization": "Acumen Academy, in partnership with the Mastercard Foundation",
+    "type": "fellowship",
+    "location": "Nigeria (hybrid; in-person immersives in Nigeria and Kenya)",
+    "region": "Africa",
+    "eligibility": "Entrepreneurs based and operating in Nigeria, Ghana, Liberia, Sierra Leone or The Gambia, leading a green enterprise tackling climate challenges and poverty, with at least 5 full-time employees, at least 5 years' professional experience, and demonstrable traction creating work for young rural women and youth under 35. Info session 2 Dec 2026. For operating entrepreneurs, not students/recent graduates.",
+    "deadline": "2026-12-22",
+    "url": "https://fellowship.acumenacademy.org/green-rise-west-africa-fellowship",
+    "source": "Acumen Academy (official fellowship portal)",
+    "funding": "Fully funded (Acumen covers all programme-related costs; not a cash grant)",
+    "experience": "Senior (established entrepreneurs only, 5+ years)",
+    "score": 33,
+    "summary": "Six-month leadership and enterprise-development fellowship for founders of established green businesses in West Africa, tackling climate challenges and poverty while creating work for young rural women and youth.",
+    "tags": [
+      "fellowship",
+      "green enterprise",
+      "climate",
+      "entrepreneurship",
+      "West Africa"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
   }
 ]
