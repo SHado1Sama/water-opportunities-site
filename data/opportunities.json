@@ -1,31 +1,5 @@
 [
   {
-    "id": "zoa-wash-project-officers-borno",
-    "title": "WASH Project Officers (3 positions)",
-    "organization": "ZOA Nigeria",
-    "type": "job",
-    "location": "Bama, Monguno and Jere LGAs, Borno State, Nigeria",
-    "region": "Nigeria",
-    "eligibility": "BSc/HND in Civil, Water Resources or Environmental Engineering, Public Health, Environmental Health or a related discipline; at least 1 year relevant WASH project experience; Hausa and/or Kanuri required; willingness to reside full-time at the duty station.",
-    "deadline": "2026-11-30",
-    "url": "https://yeshub.ng/wash-project-officers-at-zoa-nigeria/",
-    "source": "Yeshub (full advert; applications via ZOA's official cvselection.net link)",
-    "funding": "Attractive gross monthly salary",
-    "experience": "Entry level (1+ years WASH experience)",
-    "score": 100,
-    "summary": "Three officers (one per LGA) planning, implementing and monitoring WASH activities under a Nigeria Humanitarian Needs Fund project: water points, sanitation, drainage, waste management, water-quality monitoring and hygiene promotion; 10-month fixed-term contract.",
-    "tags": [
-      "WASH",
-      "water supply",
-      "sanitation",
-      "Borno",
-      "humanitarian",
-      "NGO"
-    ],
-    "manual": true,
-    "verified_date": "2026-11-26"
-  },
-  {
     "id": "wash-officer-no-1-temporary-appointment-129-days-united-nations-children",
     "title": "WASH Officer (NO-1), Temporary Appointment (129 days)",
     "organization": "United Nations Children's Fund (UNICEF) Nigeria",
@@ -207,33 +181,6 @@
     ],
     "manual": true,
     "verified_date": "2026-11-30"
-  },
-  {
-    "deadline": "2026-11-30",
-    "eligibility": "Above-average BSc (not more than 6 years old) in a relevant field; at least 2 years' work experience, mainly in the water sector; must NOT already hold a Master's degree; English via IELTS/TOEFL or a medium-of-instruction letter. Apply by email as a single PDF to the TropHEE office; DAAD makes the final decision.",
-    "experience": "Professional (2+ years in the water sector; Master's entry)",
-    "funding": "Fully funded - DAAD EPOS: EUR 992/month stipend plus health/accident/liability insurance contributions and a travel allowance",
-    "id": "daad-epos-trophee-msc-2027",
-    "location": "Darmstadt, Germany",
-    "manual": true,
-    "organization": "TU Darmstadt (DAAD EPOS programme)",
-    "region": "Global",
-    "score": 94,
-    "source": "TU Darmstadt, Institute of Applied Geosciences (official university page)",
-    "summary": "Two-year English-taught MSc in Tropical Hydrogeology and Environmental Engineering (hydrogeology or environmental engineering specialisation): integrated water management, hydrochemistry, drinking water, remote sensing/GIS and wastewater treatment modelling, starting October 2027. Accepts a medium-of-instruction letter instead of IELTS.",
-    "tags": [
-      "hydrogeology",
-      "environmental engineering",
-      "water resources",
-      "fully funded",
-      "masters",
-      "daad",
-      "scholarship"
-    ],
-    "title": "DAAD EPOS Scholarship - MSc Tropical Hydrogeology and Environmental Engineering (TropHEE)",
-    "type": "scholarship",
-    "url": "https://www.geo.tu-darmstadt.de/trophee/prospective_students_trophee/scholarship_trophee/index.en.jsp",
-    "verified_date": "2026-11-23"
   },
   {
     "deadline": "2027-01-03",
@@ -444,32 +391,6 @@
     "verified_date": "2026-11-26"
   },
   {
-    "deadline": "2026-12-01",
-    "eligibility": "Citizens of African countries; Bachelor's degree completed before 1 Dec 2026 (diploma uploaded); First Class Honours / GPA 80%+ required; English test results ready before the deadline. No separate scholarship form: apply for an eligible WUR MSc and eligible candidates are invited into ASP selection. Preference to applicants without a prior Master's.",
-    "experience": "Bachelor's degree (Master's entry)",
-    "funding": "Fully funded 2-year MSc: full tuition, living allowance, return travel, visa and health insurance for 24 months",
-    "id": "wageningen-africa-scholarship-programme-2027",
-    "location": "Wageningen, Netherlands",
-    "manual": true,
-    "organization": "Wageningen University & Research",
-    "region": "Global",
-    "score": 86,
-    "source": "Wageningen University & Research (official scholarships page)",
-    "summary": "Africa Scholarship Programme (ASP): invitation-based fully funded MSc for talented African students starting September 2027. Water and environment-relevant options include MSc Environmental Sciences, Water Technology, and Earth and Environment. The complete MSc application must be submitted before 1 December 2026.",
-    "tags": [
-      "scholarship",
-      "fully funded",
-      "masters",
-      "water technology",
-      "environmental sciences",
-      "africa"
-    ],
-    "title": "Africa Scholarship Programme (ASP) - Wageningen University & Research",
-    "type": "scholarship",
-    "url": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships",
-    "verified_date": "2026-11-23"
-  },
-  {
     "id": "ecosystem-based-adaptation-eba-sustainability-and-upscaling-specialist-united-nations-environme",
     "title": "Ecosystem-based Adaptation (EbA) Sustainability and Upscaling Specialist",
     "organization": "United Nations Environment Programme (UNEP)",
@@ -520,31 +441,6 @@
     "type": "course",
     "url": "https://www.classcentral.com/course/udemy-basic-hydrology-26715",
     "verified_date": "2026-11-19"
-  },
-  {
-    "deadline": "2026-11-30",
-    "eligibility": "Fresh graduate in Electrical Engineering, Electronics Engineering or a closely related field; bachelor's degree or HND; valid NYSC discharge or exemption certificate.",
-    "experience": "Entry level / fresh graduate",
-    "funding": "Paid role (full-time, onsite); structured training and mentorship on solar and renewable energy projects",
-    "id": "paras-energy-graduate-trainee-2026",
-    "location": "Nigeria (placements across the country)",
-    "manual": true,
-    "organization": "Paras Energy",
-    "region": "Nigeria",
-    "score": 84,
-    "source": "Study in Naija (full advert, official application form linked)",
-    "summary": "Graduate Trainee Programme for fresh Electrical/Electronics Engineering graduates at Paras Energy, focused on solar and renewable energy projects, with structured training, mentorship and hands-on project work. Full-time and onsite, with placements across Nigeria.",
-    "tags": [
-      "renewable energy",
-      "solar energy",
-      "graduate trainee",
-      "entry level",
-      "energy"
-    ],
-    "title": "Paras Energy Graduate Trainee Programme 2026 (Renewable Energy)",
-    "type": "graduate-trainee",
-    "url": "https://www.studyinnaija.com/2026/11/paras-energy-graduate-trainee-programme.html",
-    "verified_date": "2026-11-16"
   },
   {
     "deadline": "2026-12-08",
@@ -1442,31 +1338,6 @@
     ],
     "manual": true,
     "verified_date": "2026-11-30"
-  },
-  {
-    "deadline": "2026-12-01",
-    "eligibility": "Nigerian undergraduate students (Bachelor's, ND or HND) whose programme requires compulsory industrial experience (SIWES); a SIWES letter from the institution is required. Open to all disciplines; water and environmental students should seek a related-discipline placement.",
-    "experience": "Undergraduate student (SIWES)",
-    "funding": "Internship (3-12 months from February-March 2027; stipend not stated in the posting)",
-    "id": "chevron-nma-undergraduate-internship-jan2027",
-    "location": "Nigeria (on-site)",
-    "manual": true,
-    "organization": "Chevron Nigeria Limited (Chevron)",
-    "region": "Nigeria",
-    "score": 44,
-    "source": "LinkedIn job posting (employer posting; application via LinkedIn)",
-    "summary": "Chevron's NMA undergraduate (SIWES) internship, 3-12 months starting February-March 2027, with assignments related to the intern's discipline, shortlisting and aptitude tests. A general all-discipline energy programme, not water-specific: water and environmental engineering students can apply and should seek a placement in a related discipline (e.g. environment, water or facilities).",
-    "tags": [
-      "internship",
-      "siwes",
-      "energy",
-      "undergraduate",
-      "nigeria"
-    ],
-    "title": "NMA Undergraduate Internship - Jan 2027 (SIWES, Energy)",
-    "type": "internship",
-    "url": "https://www.linkedin.com/jobs/view/4488544592/",
-    "verified_date": "2026-11-19"
   },
   {
     "id": "program-officer-natural-resource-management-environmental-and-econom",
