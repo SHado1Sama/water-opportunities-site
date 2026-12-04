@@ -1709,14 +1709,14 @@
     "type": "internship",
     "location": "Johannesburg, South Africa (hybrid)",
     "region": "Africa",
-    "eligibility": "Currently enrolled in a Bachelor's or Master's in Data Science, Environmental Sciences or a related field; Python, geospatial data and catastrophe-modelling skills; no citizenship restriction stated. Posted 2 days ago on LinkedIn, still accepting applications; no closing date stated.",
+    "eligibility": "Currently enrolled in a Bachelor's or Master's program in data science, environmental sciences or a related curriculum (geophysics, applied mathematics, AI, physics, etc.); good Python coding experience required; experience with AI coding tools required; geodata and remotely sensed data experience is an asset. No citizenship, visa, work-authorization or sponsorship limit stated. LinkedIn showed Easy Apply open, actively reviewing applicants and over 100 applicants on 2026-12-04; no closing date stated.",
     "deadline": null,
     "url": "https://www.linkedin.com/jobs/view/4495835146/",
     "source": "LinkedIn (full posting)",
-    "funding": "Paid internship (amount not stated)",
+    "funding": "Pay not stated in the posting",
     "experience": "Student",
     "score": 45,
-    "summary": "Internship building earthquake and flood hazard datasets and parametric insurance products for Africa, combining environmental science, GIS and data science.",
+    "summary": "Internship building earthquake and flood hazard datasets and parametric insurance products for Africa, combining environmental science, GIS, reanalysis and satellite data, and AI-assisted pricing work.",
     "tags": [
       "internship",
       "GIS",
@@ -1725,7 +1725,7 @@
       "environmental science"
     ],
     "manual": true,
-    "verified_date": "2026-11-30"
+    "verified_date": "2026-12-04"
   },
   {
     "id": "program-officer-natural-resource-management-environmental-and-econom",
