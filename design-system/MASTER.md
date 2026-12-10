@@ -12,15 +12,16 @@ large text and essential UI boundaries 3:1.
 
 | Token | Value | Used for | Contrast (key pairs) |
 |---|---|---|---|
-| `--deep` | `#0e3b24` | Headings, header gradient, brand | 12.58:1 on white; white on it 12.58:1 |
-| `--deep-2` | `#082a19` | Header gradient start | white on it 15.9:1 |
-| `--blue` | `#1c7a44` | Links, header gradient end | 5.36:1 on white; 4.92:1 on `--bg`; white on it 5.36:1 |
-| `--teal` | `#35a06a` | Accents, secondary-button borders, hover borders | 3.29:1 on white (UI only, never body text) |
-| `--teal-dark` | `#14532d` | Primary buttons, focus outlines, active states | 9.11:1 on white; white on it 9.11:1 |
+| `--deep` | `#0e3b24` | Headings, header gradient, brand | 12.30:1 on `--card`; `--on-dark` on it 11.88:1 |
+| `--deep-2` | `#082a19` | Header gradient start | `--on-dark` on it 14.64:1 |
+| `--blue` | `#1c7a44` | Links, header gradient end | 5.25:1 on `--card`; 4.92:1 on `--bg`; `--on-dark` on it 5.07:1 |
+| `--teal` | `#35a06a` | Accents, secondary-button borders, hover borders | 3.22:1 on `--card` (UI only, never body text) |
+| `--teal-dark` | `#14532d` | Primary buttons, focus outlines, active states | 8.91:1 on `--card`; `--on-dark` on it 8.61:1 |
 | `--bg` | `#f3f6f3` | Page background | `--ink` on it 14.58:1 |
-| `--card` | `#ffffff` | Card and panel background | `--ink` on it 15.88:1 |
-| `--ink` | `#1c2420` | Body text | 15.88:1 on white; 14.58:1 on `--bg` |
-| `--muted` | `#52645a` | Secondary text, meta lines | 6.31:1 on white; 5.79:1 on `--bg`; 5.95:1 on `#f6f9f6` |
+| `--card` | `#fbfdfb` | Card and panel background (green-tinted paper; pure `#fff` retired by the sloplint 7a pass) | `--ink` on it 15.53:1 |
+| `--on-dark` | `#f4faf5` | Text on dark green (buttons, header, active pills) | 8.61:1 on `--teal-dark`; 5.07:1 on `--blue`; 11.88:1 on `--deep` |
+| `--ink` | `#1c2420` | Body text | 15.53:1 on `--card`; 14.58:1 on `--bg` |
+| `--muted` | `#52645a` | Secondary text, meta lines | 6.17:1 on `--card`; 5.79:1 on `--bg`; 5.95:1 on `#f6f9f6` |
 | `--line` | `#d8e2d9` | Decorative hairlines (card edges, dividers) | 1.33:1 on white, decorative only; cards also carry shadow separation |
 | `--line-strong` | `#5f7a68` | Form-control and small-button borders | 4.70:1 on white; 4.60:1 on `#fbfdfb` |
 | `--amber` | `#b7791f` | Bookmark/saved borders and icon accents | 3.64:1 on white (UI only) |
@@ -34,8 +35,13 @@ scholarship `#0e3b24` on `#cfe7d4` 9.60:1; fellowship `#3c5426` on `#e6edda`
 `#26356e` on `#eef2ff` 10.34:1. Deadline chip `--deep` on `#edf6ee` 11.39:1.
 
 Header text sits on the `--deep-2` to `--blue` gradient. Worst case is the
-`--blue` end: white 5.36:1; the "last updated" line at 0.96 opacity blends
-to about 5.09:1 there and higher across the rest of the gradient.
+`--blue` end: `--on-dark` 5.07:1; the "last updated" line at 0.96 opacity
+blends to about 4.81:1 there and higher across the rest of the gradient.
+
+Every colour and the font stack live in the `:root` token block (54 tokens
+added by the sloplint rule-48 pass); component rules reference tokens only.
+Icons are inline SVG symbols (sprite in each page shell, `stroke:
+currentColor`), replacing the earlier emoji icons.
 
 Focus indicator: 3px solid `--teal-dark` with 2px offset (8.25:1 to 9.11:1
 against light surfaces). Inputs add a `--teal-dark` border plus a soft ring;
@@ -126,6 +132,11 @@ Touch targets: interactive controls are at least 44px tall (inputs, selects,
 buttons, chips, nav links, bookmark 44x44, modal close 44x44, tracker steps,
 small buttons). Inline text links inside sentences keep normal text sizing.
 
+Sticky bars: the category nav sticks below the top nav, offset by
+`--topnav-h`, which `app.js` measures from the rendered top nav on load and
+resize (57px fallback). Type-group anchors use the same offset in
+`scroll-margin-top`.
+
 ## Site rules that must not break
 
 - Guard every optional element before wiring it; a missing element must
@@ -139,7 +150,7 @@ small buttons). Inline text links inside sentences keep normal text sizing.
 - Modals stay hidden on load; opening moves focus to the close button, Tab
   is trapped inside, Esc closes, and focus returns to the opener.
 
-## Floor checklist (audit of 10 Dec 2026, stamp 20261210a)
+## Floor checklist (audit of 10 Dec 2026, stamp 20261210b)
 
 | Floor item | Before | After |
 |---|---|---|
@@ -164,3 +175,38 @@ small buttons). Inline text links inside sentences keep normal text sizing.
 | SEO: JSON-LD WebSite on index | FAIL: absent | PASS |
 | Favicon | FAIL: none (browser 404) | PASS: `favicon.svg` |
 | Optional-element wiring guards | PARTIAL: core search/filter listeners and several vault lookups were unguarded | PASS: guarded throughout both scripts |
+
+## Sloplint pass (Hallmark, 10 Dec 2026)
+
+`sloplint.mjs --tier floor` before fixes: index 164 FAIL (rule 7a pure
+`#fff` x31, rule 48 literals outside tokens x109, rule 30a emoji icons x20,
+rule 20 missing stamp, rule 54 eyebrow, rule 56 double sticky `top: 0`,
+rule 67 tracked uppercase label), vault 148 FAIL. After fixes: **0 FAIL on
+both pages**, at floor tier and at full tier.
+
+How each rule was settled:
+
+- 7a: tint applied, no overrule. Pure `#fff` backgrounds became `--card`
+  (`#fbfdfb`) and text on dark green became `--on-dark` (`#f4faf5`). Every
+  affected contrast pair was re-measured and still passes (see the colour
+  table); the visual difference is a faint green warmth.
+- 48: all 109 literals lifted into `:root` tokens (54 new tokens including
+  `--font-sans`); component rules now reference `var()` only.
+- 30a: emoji icons replaced with inline SVG symbols (24x24, stroke
+  `currentColor`) in HTML and in both scripts' templates.
+- 20: Hallmark stamp comment is line 1 of `styles.css`.
+- 54 and 67: the eyebrow line above each h1 was cut; the h1 and tagline
+  already state the field, and the tracked uppercase label style went with
+  it.
+- 56: category nav offset by `--topnav-h` (measured in JS) so the two
+  sticky bars stack instead of overlapping.
+
+Deliberate overrules (3 WARN at full tier, recorded here with reasons):
+
+- Rule 3 side stripes: `.privacy-note` keeps its 5px left stripe (it marks
+  the privacy callout) and `.type-heading` keeps its 6px left stripe (the
+  stripe colour is the category colour code visitors use to tell sections
+  apart). Both are functional wayfinding, not decoration.
+- Rule 58 hero paragraph length: the 32-word tagline stays because it
+  carries scope facts a shorter line would drop (recent graduates, 30+
+  sources, daily checks, fit scoring).
