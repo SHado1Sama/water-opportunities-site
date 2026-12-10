@@ -201,7 +201,7 @@ async function renderTracker() {
   if (!host) return;
   const saved = loadIdSet(SAVED_KEY);
   if (!saved.size) {
-    host.innerHTML = `<div class="empty"><p class="empty-icon" aria-hidden="true">🔖</p>
+    host.innerHTML = `<div class="empty"><p class="empty-icon" aria-hidden="true"><svg><use href="#i-bookmark"/></svg></p>
       <p><strong>Nothing saved yet.</strong></p>
       <p>Tap the bookmark on any listing on the <a href="index.html">opportunities board</a> and it will appear here with its deadline and your progress.</p></div>`;
     return;
@@ -238,7 +238,7 @@ async function renderTracker() {
         <div class="tracker-info">
           <h3><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></h3>
           <p class="org">${esc(item.organization)}</p>
-          <p class="tracker-meta"><span class="${dueCls}"><span class="icon" aria-hidden="true">📅</span> ${esc(dueText)}</span>
+          <p class="tracker-meta"><span class="${dueCls}"><span class="icon" aria-hidden="true"><svg><use href="#i-calendar"/></svg></span> ${esc(dueText)}</span>
           <span class="status-badge status-${statusIdx}">${STATUSES[statusIdx]}</span></p>
         </div>
         <button type="button" class="btn secondary small" data-unsave="${esc(item.id)}">Remove</button>
