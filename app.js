@@ -72,6 +72,10 @@ const els = {
   controls: document.getElementById("controls"),
 };
 
+function icon(name) {
+  return `<span class="icon" aria-hidden="true"><svg><use href="#i-${name}"/></svg></span>`;
+}
+
 function escapeHtml(value) {
   return String(value == null ? "" : value)
     .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -94,7 +98,7 @@ function formatDate(deadline) {
 }
 
 function deadlineHtml(item) {
-  if (!item.deadline) return `<span class="due-chip"><span class="icon" aria-hidden="true">📅</span> Deadline: see listing</span>`;
+  if (!item.deadline) return `<span class="due-chip">${icon("calendar")} Deadline: see listing</span>`;
   const days = daysLeft(item.deadline);
   let label = `Closes ${formatDate(item.deadline)}`;
   if (days !== null) {
@@ -104,7 +108,7 @@ function deadlineHtml(item) {
     else label += ` · ${days} days left`;
   }
   const cls = days !== null && days <= 7 && days >= 0 ? "due-chip urgent" : "due-chip";
-  return `<span class="${cls}"><span class="icon" aria-hidden="true">📅</span> ${escapeHtml(label)}</span>`;
+  return `<span class="${cls}">${icon("calendar")} ${escapeHtml(label)}</span>`;
 }
 
 /* Derived facets: the data file has free-text level/funding/location, so the
@@ -184,21 +188,21 @@ function cardHtml(item, index) {
       </div>
       <button type="button" class="bookmark-btn${isSaved ? " saved" : ""}" data-save="${escapeHtml(item.id)}"
         aria-pressed="${isSaved}" aria-label="${isSaved ? "Remove bookmark for" : "Bookmark"} ${escapeHtml(item.title)}"
-        title="${isSaved ? "Saved. Tap to remove" : "Save this opportunity"}">${isSaved ? "🔖" : "📑"}</button>
+        title="${isSaved ? "Saved. Tap to remove" : "Save this opportunity"}">${icon("bookmark")}</button>
     </div>
     <h3><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a></h3>
     <p class="due-line">${deadlineHtml(item)}</p>
     <div class="facts">
-      <p class="fact"><span class="icon" aria-hidden="true">📍</span> <strong>${escapeHtml(item.location || "See listing")}</strong></p>
-      <p class="fact"><span class="icon" aria-hidden="true">💰</span> ${escapeHtml(item.funding || "See listing")}</p>
-      <p class="fact"><span class="icon" aria-hidden="true">🎓</span> ${escapeHtml(item.experience || "See listing")}</p>
+      <p class="fact">${icon("pin")} <strong>${escapeHtml(item.location || "See listing")}</strong></p>
+      <p class="fact">${icon("coin")} ${escapeHtml(item.funding || "See listing")}</p>
+      <p class="fact">${icon("cap")} ${escapeHtml(item.experience || "See listing")}</p>
     </div>
     <p class="summary">${escapeHtml(item.summary || "")}</p>
     ${tags}
     <p class="card-actions">
       <a class="apply" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${item.type === "course" ? "View course →" : "View &amp; apply →"}</a>
-      <button type="button" class="pack-btn" data-pack="${escapeHtml(item.id)}"><span class="icon" aria-hidden="true">📋</span> Application pack</button>
-      <button type="button" class="muse-btn" data-muse="${escapeHtml(item.id)}"><span class="icon" aria-hidden="true">🤖</span> Apply with Muse</button>
+      <button type="button" class="pack-btn" data-pack="${escapeHtml(item.id)}">${icon("clipboard")} Application pack</button>
+      <button type="button" class="muse-btn" data-muse="${escapeHtml(item.id)}">${icon("bot")} Apply with Muse</button>
     </p>
   </article>`;
 }
@@ -238,12 +242,12 @@ function sorted(items) {
 /* The board is arranged by category: one section per opportunity type. */
 const TYPE_ORDER = ["internship", "scholarship", "fellowship", "graduate-trainee", "job", "course"];
 const TYPE_HEADINGS = {
-  "internship": "🌱 Internships",
-  "scholarship": "🎓 Scholarships",
-  "fellowship": "🤝 Fellowships",
-  "graduate-trainee": "🚀 Graduate Trainee",
-  "job": "💼 Jobs",
-  "course": "📚 Courses & Training",
+  "internship": `${icon("leaf")} Internships`,
+  "scholarship": `${icon("cap")} Scholarships`,
+  "fellowship": `${icon("users")} Fellowships`,
+  "graduate-trainee": `${icon("rocket")} Graduate Trainee`,
+  "job": `${icon("briefcase")} Jobs`,
+  "course": `${icon("book")} Courses & Training`,
 };
 const TYPE_SUBTITLES = {
   "internship": "Placements and work experience in water, climate and environment.",
@@ -282,7 +286,14 @@ function render() {
   // fall back to All so the board never shows a blank section area.
   if (state.category !== "all" && !counts[state.category]) state.category = "all";
   els.results.innerHTML = groupedHtml(visible);
-  if (els.catNav) {
+  const topnavEl = document.querySelector(".topnav");
+function setTopnavHeight() {
+  if (topnavEl) document.documentElement.style.setProperty("--topnav-h", topnavEl.offsetHeight + "px");
+}
+setTopnavHeight();
+window.addEventListener("resize", setTopnavHeight);
+
+if (els.catNav) {
     const allChip = `<button type="button" class="cat-chip${state.category === "all" ? " active" : ""}" data-cat="all" aria-pressed="${state.category === "all"}">All <span class="cat-count">${visible.length}</span></button>`;
     els.catNav.innerHTML = allChip + keys.map(k =>
       `<button type="button" class="cat-chip${state.category === k ? " active" : ""}" data-cat="${k}" aria-pressed="${state.category === k}">${TYPE_HEADINGS[k]} <span class="cat-count">${counts[k]}</span></button>`).join("");
@@ -306,9 +317,9 @@ function render() {
   void els.count.offsetWidth;
   els.count.classList.add("pulse");
   if (els.savedBtn) {
-    els.savedBtn.textContent = state.saved.size
-      ? `${state.savedOnly ? "★" : "☆"} Saved only (${state.saved.size})`
-      : "☆ Saved only";
+    els.savedBtn.innerHTML = state.saved.size
+      ? `${icon("bookmark")} Saved only (${state.saved.size})`
+      : `${icon("bookmark")} Saved only`;
     els.savedBtn.classList.toggle("active", state.savedOnly);
     els.savedBtn.setAttribute("aria-pressed", String(state.savedOnly));
   }
