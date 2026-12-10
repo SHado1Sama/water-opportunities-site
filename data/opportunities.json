@@ -205,6 +205,30 @@
     "verified_date": "2026-12-07"
   },
   {
+    "id": "intern-department-of-africa-region-green-climate-fund-gcf",
+    "title": "Intern – Department of Africa Region",
+    "organization": "Green Climate Fund (GCF)",
+    "type": "internship",
+    "location": "Songdo, Incheon City, Republic of Korea",
+    "region": "Global",
+    "eligibility": "Currently enrolled in or completed a Master's or PhD in business, finance, climate change, sustainability, public policy or related fields; fluency in English essential, French an advantage for West Africa sub-region; work experience in at least one African country an advantage; nationals of developing countries strongly encouraged; internationally recruited interns receive visa support and round-trip airfare per GCF programme terms",
+    "deadline": "2027-01-03",
+    "url": "https://d2joq6sj09wk6y.cloudfront.net/jobs/1251910",
+    "source": "Impactpool (full GCF advert text; official portal jobs.greenclimate.fund job 3398 per search reporting)",
+    "funding": "Paid: US$1,600/month stipend, worldwide health insurance",
+    "experience": "Student/recent graduate (Master's/PhD enrolled or completed); no minimum years stated",
+    "score": 95,
+    "summary": "Six-month paid internship in GCF's Department of Africa Region supporting climate finance programming: assessment of funding proposals and readiness grants, portfolio management, country data and briefs for African countries.",
+    "tags": [
+      "climate finance",
+      "internship",
+      "Africa region",
+      "sustainability"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
+  },
+  {
     "id": "geotech-erasmus-mundus-scholarship-geospatial-technologies",
     "title": "GeoTech Erasmus Mundus Scholarship (MSc Geospatial Technologies)",
     "organization": "University of Münster, Universitat Jaume I, NOVA University Lisbon",
@@ -311,6 +335,30 @@
     "verified_date": "2026-12-07"
   },
   {
+    "id": "internship-accelerating-the-energy-transition-in-africa-engage-africa-eu-energy",
+    "title": "Internship: Accelerating the Energy Transition in Africa (ENGAGE) & Africa-EU Energy Partnership (AEEP)",
+    "organization": "GIZ (Deutsche Gesellschaft für Internationale Zusammenarbeit), GIZ AU Office",
+    "type": "internship",
+    "location": "Addis Ababa, Ethiopia",
+    "region": "Africa",
+    "eligibility": "Recent graduate of 2026 with a Bachelor's degree in Engineering, Environmental Science, Economics, Public Policy, Development Studies, Communications or a related discipline with a sustainable energy/power systems focus; fluent English. No nationality restriction stated in the advert; equal-opportunity employer statement. Based in Addis Ababa; relocation/visa support not stated in advert.",
+    "deadline": "2026-12-11",
+    "url": "https://www.giz-jobs.com/ethiopia-djibouti/?job=internship-127-2026-5146054ca2e8",
+    "source": "Full advert text on GeezJobs (GIZ Vacancy 127/2026), opened 2026-12-10; apply via official GIZ portal",
+    "funding": "6-month internship, 2 positions; stipend amount not stated in advert (board lists salary as negotiable)",
+    "experience": "Entry level (2026 graduates)",
+    "score": 92,
+    "summary": "Support the ENGAGE Africa Regional Window on regional electricity market development and power system planning, and the AEEP Secretariat on events, communications and knowledge products for the Africa-EU energy dialogue.",
+    "tags": [
+      "internship",
+      "energy transition",
+      "clean energy",
+      "climate"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
+  },
+  {
     "deadline": "2027-01-03",
     "eligibility": "Bachelor's degree in a relevant field (e.g. civil or environmental engineering, hydrology, geosciences, environmental sciences); Nigeria is a partner country, so the scholarship deadline is 3 January 2027. English test results can be uploaded until 1 February 2027.",
     "experience": "Student / recent graduate (Master's entry)",
@@ -336,6 +384,57 @@
     "type": "scholarship",
     "url": "https://www.floodriskmaster.org/scholarships",
     "verified_date": "2026-11-06"
+  },
+  {
+    "id": "watsan-back-office-specialist-msf-kenya",
+    "title": "WATSAN Back Office Specialist (Based in Kenya)",
+    "organization": "Médecins Sans Frontières (MSF OCBA)",
+    "type": "job",
+    "location": "Kenya",
+    "region": "Africa",
+    "eligibility": "Degree in civil engineering, environmental sciences, environmental health or public health engineering; minimum 3 years NGO Watsan experience (community and health-care-facility Watsan, emergency response, adult training facilitation, data management and reporting); experience in a support, advisory or coordination role covering several projects or countries; fluent English (Arabic, Spanish or French an asset). No nationality restriction stated in the advert; MSF OCBA states it promotes diversity and equal access to professional opportunities. Closes 13 December 2026 at 23:59 CET (23:59 WAT).",
+    "deadline": "2026-12-13",
+    "url": "https://careers.msf-applications.org/job/WATSAN-BACK-OFFICE-SPECIALIST-%28BASED-IN-KENYA%29/1378941557/",
+    "source": "MSF OCBA official careers page (full advert)",
+    "funding": "Paid role: EUR 41,137.24 annual gross (HQ-3b level); 1-year contract with possible extension, start February-March 2027",
+    "experience": "Mid-level (minimum 3 years NGO Watsan experience)",
+    "score": 90,
+    "summary": "HQ-based Watsan support role in MSF OCBA's LogTech Unit: technical advice to mobile support teams, sector technical watch, training materials, standardised Watsan documentation, workplan and indicator follow-up, and validation of Watsan products and kits for field operations.",
+    "tags": [
+      "WASH",
+      "WATSAN",
+      "water sanitation",
+      "humanitarian",
+      "Kenya"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
+  },
+  {
+    "id": "mastercard-foundation-scholars-program-at-sciences-po-2027-environmental-policy",
+    "title": "Mastercard Foundation Scholars Program at Sciences Po 2027 (Environmental Policy, Energy Transitions and Climate Masters)",
+    "organization": "Sciences Po Paris, in partnership with the Mastercard Foundation",
+    "type": "scholarship",
+    "location": "Paris, France",
+    "region": "Africa",
+    "eligibility": "Citizens of an African country (dual citizenship including a non-African country is not eligible), under 35 on 1 September 2026, with no master's degree held or in progress, applying to this programme for the first time. Applicants must hold or be completing a Bachelor's degree from a university on Sciences Po's reference institution list (Nigerian institutions listed include the University of Lagos, University of Ibadan, Obafemi Awolowo University, University of Nigeria Nsukka, University of Benin, University of Port Harcourt, University of Jos, Osun State University, Covenant University, Pan-Atlantic University, Lagos Business School and Nile University), or have completed a recognised bridge/mentoring programme with an approved partner, or hold current or past UNHCR refugee status. Sciences Po country minimum academic thresholds (about 70-80%) apply. Only eligible two-year master's programmes are covered, including the Master in Environmental Policy, Master in International Energy Transitions and the Paris Climate School Master in Ecological Transition, Risks and Governance. Eligible applicants are exempt from the Sciences Po application fee.",
+    "deadline": "2026-12-14",
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/mastercard-foundation-scholarships/faq/",
+    "source": "Sciences Po official Mastercard Foundation Scholars Program pages",
+    "funding": "Full scholarship for the two-year master's: tuition fees and living costs in Paris covered under Mastercard Foundation Scholars Program terms, with mentorship and leadership support. Application fee waived for eligible applicants.",
+    "experience": "Recent graduates and young professionals facing financial or other barriers to postgraduate study.",
+    "score": 90,
+    "summary": "Fully funded two-year master's scholarships in Paris for young Africans, covering field-relevant programmes in environmental policy, international energy transitions and ecological transition governance at one of Europe's leading social science universities.",
+    "tags": [
+      "scholarship",
+      "fully funded",
+      "environmental policy",
+      "energy transition",
+      "climate governance",
+      "Africans"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
   },
   {
     "deadline": "2026-12-21",
@@ -521,6 +620,55 @@
     "verified_date": "2026-12-03"
   },
   {
+    "id": "quality-control-officer-laboratory-ausxino-water-limited",
+    "title": "Quality Control Officer (Laboratory)",
+    "organization": "Ausxino Water Limited",
+    "type": "job",
+    "location": "Uyo, Akwa Ibom State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Laboratory water-quality testing competence (pH, TDS, turbidity and related parameters, equipment calibration, NAFDAC/SON standards); advert does not state a specific degree/experience threshold. Closes today 10 December 2026, no closing time stated, apply immediately.",
+    "deadline": "2026-12-10",
+    "url": "https://www.hotnigerianjobs.com/hotjobs/1000686/quality-control-officer-laboratory-at-ausxino-wate.html",
+    "source": "Hot Nigerian Jobs (full advert), cross-checked EntryLevel.ng and CareerNews",
+    "funding": "Salary N120,000-N150,000 monthly",
+    "experience": "Not specified in opened advert text",
+    "score": 88,
+    "summary": "Laboratory quality control officer for a packaged drinking water producer in Uyo: routine testing of raw and treated water, monitoring pH/TDS/turbidity, sampling across production stages, equipment calibration, records, NAFDAC/SON compliance and deviation reporting.",
+    "tags": [
+      "water quality",
+      "laboratory",
+      "water treatment",
+      "Uyo"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
+  },
+  {
+    "id": "wash-specialist-p3-unicef-malawi",
+    "title": "WASH Specialist (P-3), Lilongwe, Malawi",
+    "organization": "UNICEF Malawi (ESARO)",
+    "type": "job",
+    "location": "Lilongwe, Malawi",
+    "region": "Africa",
+    "eligibility": "Master's or equivalent in Public Health, Environment, Water Resources Management, Water Quality, Civil and Water Engineering, Hydrology or related field; 5 years relevant WASH experience; rural water supply engineering and solar-powered systems, sustainable water service delivery and asset management, government systems strengthening, climate-resilient WASH investment planning and performance-based service delivery experience required; proficiency in English required. International professional post: UNICEF states it encourages applications from all qualified candidates regardless of nationality, and host-country visa issuance for IP positions is facilitated by UNICEF. UNICEF does not charge a processing fee at any stage. Applications close 14 December 2026 (South Africa Standard Time).",
+    "deadline": "2026-12-14",
+    "url": "https://careers.pageuppeople.com/mob/671/ci/en-us/job/597384/wash-specialist-p3-ft-00072962-lilongwe-malawi-esar",
+    "source": "UNICEF official careers portal (Job no. 597384, full advert)",
+    "funding": "Paid UN P-3 fixed-term appointment with benefits package (amount not stated in advert)",
+    "experience": "Mid-level (5 years WASH experience)",
+    "score": 88,
+    "summary": "Technical leadership for UNICEF Malawi's WASH programme: planning, implementation, monitoring and evaluation of water, sanitation and hygiene programmes, climate-resilient WASH strategies and investment planning, government and partner capacity building, and emergency preparedness.",
+    "tags": [
+      "WASH",
+      "water supply",
+      "climate-resilient WASH",
+      "UNICEF",
+      "Malawi"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
+  },
+  {
     "id": "wasop-pillar-3-phd-scholarships-west-africa",
     "title": "WASOP Pillar 3 PhD Scholarships (West Africa Sustainable Ocean Programme)",
     "organization": "European Union Global Gateway (coordinated by IUCN, implemented by Ucoopia)",
@@ -596,6 +744,30 @@
     ],
     "manual": true,
     "verified_date": "2026-11-26"
+  },
+  {
+    "id": "technical-lead-engineering-econation-recycling-limited",
+    "title": "Technical Lead - Engineering",
+    "organization": "EcoNation Recycling Limited",
+    "type": "job",
+    "location": "Port Harcourt, Rivers State, Nigeria (oversight of collection centres nationwide)",
+    "region": "Nigeria",
+    "eligibility": "Nigeria-based role open to qualified candidates in Nigeria. Bachelor's degree in Engineering or related field; minimum 4 years supervisory/management experience in a plant, warehouse or recycling environment; knowledge of granulators, shredders, sink-float tanks, friction washers and water recycling systems.",
+    "deadline": "2026-12-15",
+    "url": "https://www.jobzilla.ng/jobs/technical-lead-engineering-at-econation-recycling-limited-356991",
+    "source": "Full advert opened on Jobzilla Nigeria 2026-12-10 (also MyJobNigeria)",
+    "funding": "Paid full-time, NGN 350,000-400,000 per month as advertised",
+    "experience": "4+ years plant/recycling supervision",
+    "score": 86,
+    "summary": "Oversee technical operations across PET plastic recycling collection centres nationwide: plant machinery installation, maintenance and repair, technical procurement, civil works, site inspections, production efficiency and workplace safety.",
+    "tags": [
+      "recycling",
+      "waste management",
+      "PET recycling",
+      "plant engineering"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
   },
   {
     "deadline": "2026-12-12",
@@ -676,6 +848,30 @@
     "verified_date": "2026-11-19"
   },
   {
+    "id": "environmental-health-officer-jos-university-teaching-hospital-juth",
+    "title": "Environmental Health Officer",
+    "organization": "Jos University Teaching Hospital (JUTH)",
+    "type": "job",
+    "location": "Jos, Plateau State, Nigeria (possible posting to JUTH facilities in Zamko/Gindini, Riyom or Federal Secretariat)",
+    "region": "Nigeria",
+    "eligibility": "Bachelor's degree in Environmental Health Science from a recognized university; NYSC certificate or exemption required; hard-copy application in sealed envelope to Director of Administration, JUTH P.M.B. 2076 Jos; more than one application disqualifies",
+    "deadline": "2026-12-16",
+    "url": "http://talentapply.io/jobs/environmental-health-officer-jos-university-teaching-hospital-1835465",
+    "source": "TalentApply (full JUTH advert text), corroborated by MedLocumJobs JUTH vacancies notice",
+    "funding": "Federal tertiary institution employment; salary grade not stated in advert",
+    "experience": "No years stated; degree + NYSC required (entry-level eligible)",
+    "score": 84,
+    "summary": "Environmental Health Officer post at a federal teaching hospital in Jos, open to Environmental Health Science graduates with NYSC discharge/exemption. Advert states requirements and application method; detailed duties not listed in the notice.",
+    "tags": [
+      "environmental health",
+      "sanitation",
+      "government",
+      "Plateau"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
+  },
+  {
     "deadline": null,
     "eligibility": "Open to BSc/MSc students in Chemical Engineering, Mechanical Engineering or Sustainable Energy; no nationality restriction stated. Based in the Netherlands; no stipend stated on the posting, so funding is unknown.",
     "experience": "BSc or MSc student in Chemical Engineering, Mechanical Engineering or Sustainable Energy",
@@ -699,6 +895,30 @@
     "type": "internship",
     "url": "https://startup.jobs/internships-biogas-host-group-6251013",
     "verified_date": "2026-11-23"
+  },
+  {
+    "id": "waste-management-recycling-manager-global-linkers-limited-recruiting-for-a-growi",
+    "title": "Waste Management & Recycling Manager",
+    "organization": "Global Linkers Limited (recruiting for a growing waste management and recycling company)",
+    "type": "job",
+    "location": "Lagos, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "BSc/HND in Environmental Science, Environmental Management, Chemical or Mechanical Engineering, Industrial Chemistry or related discipline; only candidates with relevant technical and practical waste/recycling experience should apply; EPR/PRO/LAWMA experience an added advantage",
+    "deadline": "2026-12-17",
+    "url": "https://www.hotnigerianjobs.com/hotjobs/1004831/waste-management-recycling-manager-at-a-growing-wa.html",
+    "source": "Hot Nigerian Jobs (full advert)",
+    "funding": "Competitive salary + performance bonus (amount not stated)",
+    "experience": "4-6 years' relevant experience in waste management, recycling or resource recovery; recycling plant set-up/management experience highly desirable",
+    "score": 82,
+    "summary": "Manager to establish and run a new recycling business in Lagos: waste identification/classification/segregation, recycling technology and machinery selection, plant set-up, SOPs and EHS standards, sourcing recyclable streams and off-takers, daily operations and environmental compliance.",
+    "tags": [
+      "waste management",
+      "recycling",
+      "circular economy",
+      "Lagos"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
   },
   {
     "deadline": "2026-12-31",
@@ -776,6 +996,31 @@
     ],
     "manual": true,
     "verified_date": "2026-12-07"
+  },
+  {
+    "deadline": "2026-12-10",
+    "eligibility": "Completed N4/ND in Electrical or Mechatronic Engineering or similar; no more than 1 year of work experience required. No nationality or work-authorisation restriction stated in the posting; South African work authorisation, visa and relocation terms are not addressed in the advert, confirm before applying. Closes today 10 December 2026, apply immediately.",
+    "experience": "Entry level (no more than 1 year of work experience)",
+    "funding": "Internship; stipend not stated in posting",
+    "id": "solar-plant-intern-globeleq-south-africa",
+    "location": "Boshof, De Aar, Soutpan and Droogfontein, South Africa (on-site)",
+    "manual": true,
+    "organization": "Globeleq",
+    "region": "Africa",
+    "score": 80,
+    "source": "LinkedIn (Globeleq posting, full description read 2026-12-10)",
+    "summary": "Support operations and maintenance of Globeleq solar plants in South Africa, including preventative maintenance and plant performance work across the Boshof, De Aar, Soutpan and Droogfontein sites.",
+    "tags": [
+      "internship",
+      "solar",
+      "renewable energy",
+      "plant operations",
+      "South Africa"
+    ],
+    "title": "Solar Plant Intern",
+    "type": "internship",
+    "url": "https://www.linkedin.com/jobs/view/4498172737/",
+    "verified_date": "2026-12-10"
   },
   {
     "deadline": "2026-12-24",
@@ -907,6 +1152,31 @@
     "verified_date": "2026-12-03"
   },
   {
+    "id": "environment-and-political-affairs-intern-unep-regional-office-for-europe-united",
+    "title": "Environment and Political Affairs Intern (UNEP Regional Office for Europe)",
+    "organization": "United Nations Environment Programme (UNEP)",
+    "type": "internship",
+    "location": "Geneva, Switzerland",
+    "region": "Global",
+    "eligibility": "Final-year Bachelor's, Master's or PhD students, or recent graduates of those programmes, in a field closely related to the internship (international relations/European studies, environmental law, political science or relevant studies). Fluent English required, French an advantage. IMPORTANT: only candidates holding, or able to hold before the start date, a valid visa or residence permit covering the full six-month internship in Switzerland are eligible. Unpaid: interns cover travel, visa, accommodation, health insurance and living costs.",
+    "deadline": "2026-12-17",
+    "url": "https://careers.un.org/jobSearchDescription/288957?language=en",
+    "source": "UN Careers (official posting, via UN job mirrors carrying the full advert)",
+    "funding": "Unpaid internship, 6 months. No UN fee at any stage.",
+    "experience": "None required; student or recent graduate level.",
+    "score": 78,
+    "summary": "Six-month internship supporting the UNEP Europe Office Director and Deputy Director in Geneva on environmental and climate policy research, monitoring of pan-European environmental policy, partnership building and communications.",
+    "tags": [
+      "internship",
+      "environmental policy",
+      "climate policy",
+      "UNEP",
+      "Geneva"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
+  },
+  {
     "deadline": null,
     "eligibility": "Open to learners worldwide; aimed at policymakers, technical staff, researchers, practitioners and students.",
     "experience": "All levels",
@@ -957,6 +1227,55 @@
     "type": "internship",
     "url": "https://lnkd.in/p/ehK-mrwW",
     "verified_date": "2026-11-18"
+  },
+  {
+    "id": "infrastructure-lead-project-flow-unops-iica-3-unhcr-united-nations-high-commissi",
+    "title": "Infrastructure Lead (Project Flow), UNOPS IICA-3",
+    "organization": "UNHCR (United Nations High Commissioner for Refugees), Technical Support Section",
+    "type": "job",
+    "location": "Homebased (HQ Geneva)",
+    "region": "Global",
+    "eligibility": "International contractor (UNOPS IICA-3, corresponding level P-4); no nationality restriction stated; remuneration may differ by residence of selected candidate. Degree in civil/water-sanitation/environmental engineering or water resource development; 9 years with undergraduate degree (8 with graduate, 7 with doctorate); essential: tender documents for water supply, review of engineering deliverables, multidisciplinary team leadership, design and implementation of at least 30 water supply systems; solar water pumping design desirable. Senior role.",
+    "deadline": "2026-12-15",
+    "url": "https://igojobs.org/jobs/infrastructure-lead-unhcr-c1fbcd60",
+    "source": "Full vacancy text opened via StandbyRoster (job 95113) and corroborated by IGO Jobs (Job Requisition JR2669927) and Impactpool, 2026-12-10",
+    "funding": "Paid UNOPS IICA-3 contract, full-time 40 hrs/week, 18 Jan 2027 to 31 Dec 2027 (fee not stated)",
+    "experience": "Senior: 7-9 years by degree level",
+    "score": 76,
+    "summary": "Manage the full lifecycle of Project Flow water supply and solarization projects (feasibility, hydraulic modelling, designs/BOQs, procurement, construction oversight, commissioning, O&M) across countries including Ethiopia, Mauritania, Rwanda and Sudan.",
+    "tags": [
+      "water supply",
+      "WASH infrastructure",
+      "solar pumping",
+      "UNHCR"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
+  },
+  {
+    "deadline": "2026-12-18",
+    "eligibility": "Bachelor's degree in Agriculture, Forestry, Social Sciences, Community Development or a related field; good spoken and written French and English required. No nationality restriction stated in the posting; visa and relocation terms are not addressed in the advert, confirm before applying. Closes 18 December 2026.",
+    "experience": "Entry level (Bachelor's degree; no minimum years stated)",
+    "funding": "Internship; stipend not stated in posting",
+    "id": "community-development-intern-awf-cameroon",
+    "location": "Campo, South Region, Cameroon",
+    "manual": true,
+    "organization": "African Wildlife Foundation (AWF)",
+    "region": "Africa",
+    "score": 76,
+    "source": "LinkedIn (AWF posting, full description read 2026-12-10)",
+    "summary": "Support community-based conservation in the Campo Ma'an landscape in Cameroon: agroforestry, nursery management, sustainable livelihoods and community engagement around protected areas.",
+    "tags": [
+      "internship",
+      "conservation",
+      "agroforestry",
+      "community development",
+      "Cameroon"
+    ],
+    "title": "Community Development Intern",
+    "type": "internship",
+    "url": "https://www.linkedin.com/jobs/view/4495475166/",
+    "verified_date": "2026-12-10"
   },
   {
     "deadline": null,
@@ -1037,6 +1356,30 @@
     "verified_date": "2026-11-19"
   },
   {
+    "id": "hse-officer-industrial-construction-equipment-installation-contractor-safety-giv",
+    "title": "HSE Officer (Industrial Construction, Equipment Installation & Contractor Safety)",
+    "organization": "Givanas Group of Companies",
+    "type": "job",
+    "location": "Ibadan, Oyo State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "HND or bachelor's in Occupational Health and Safety, Engineering, Environmental Science or related discipline; ISPON HSE Level 3, NEBOSH or equivalent; 4-6 years hands-on HSE on industrial construction/equipment installation; full-time on-site in Ibadan. MyJobMag listing expires 12 December 2026 (Hot Nigerian Jobs version states no closing date); treat 12 December as the operative expiry.",
+    "deadline": "2026-12-12",
+    "url": "https://www.hotnigerianjobs.com/hotjobs/1005283/hse-officer-industrial-construction-equipment-inst.html",
+    "source": "Hot Nigerian Jobs (full advert), cross-checked MyJobMag",
+    "funding": "Salary N400,000 gross monthly (MyJobMag range N400,000-N500,000/month)",
+    "experience": "4-6 years (MyJobMag); hands-on HSE on industrial construction/equipment installation with contractor monitoring, permit-to-work, risk assessments, inspections, incident reporting",
+    "score": 74,
+    "summary": "Hands-on HSE Officer overseeing health, safety and environmental compliance during construction, equipment installation and commissioning of a margarine plant in Ibadan: daily inspections, contractor method statements/PTW, high-risk work monitoring, incident investigation, spill response, waste handling and HSE reporting.",
+    "tags": [
+      "HSE",
+      "environmental compliance",
+      "construction safety",
+      "Ibadan"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
+  },
+  {
     "deadline": null,
     "eligibility": "Open to everyone; aimed especially at young professionals and students working on shared waters.",
     "experience": "All levels",
@@ -1059,6 +1402,31 @@
     "type": "course",
     "url": "https://gwpo-gwp.org/knowledge/courses-and-trainings/governance-for-transboundary-freshwater-security-mooc/",
     "verified_date": "2026-11-09"
+  },
+  {
+    "id": "unesco-ioc-internship-talent-pool-intergovernmental-oceanographic-commission-une",
+    "title": "UNESCO IOC Internship Talent Pool (Intergovernmental Oceanographic Commission)",
+    "organization": "UNESCO, Intergovernmental Oceanographic Commission (IOC)",
+    "type": "internship",
+    "location": "Headquarters, Field Offices and Institutes (multiple)",
+    "region": "Global",
+    "eligibility": "Age 20 or older. Currently enrolled in the 3rd/final year of a Bachelor's degree, OR enrolled in a Master's/PhD, OR completed a Bachelor's/Master's/PhD no more than 12 months before the internship agreement; or final-year/recently graduated technical/vocational students. Excellent command of English or French. This is a talent pool, not a specific opening: candidature stays valid 6 months and placement is not guaranteed. Interns finance their own travel, visas and health insurance.",
+    "deadline": "2026-12-31",
+    "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Intergovernmental-Oceanographic-Commission/1347790957/",
+    "source": "UNESCO Careers (official vacancy notice)",
+    "funding": "Unpaid: UNESCO does not remunerate interns. Limited workplace insurance provided; 2.5 days leave per month. Duration 1 to 6 months.",
+    "experience": "Student or recent graduate (within 12 months); no work experience required.",
+    "score": 72,
+    "summary": "Internship talent pool for UNESCO's Intergovernmental Oceanographic Commission, the UN body for ocean science and services: ocean observations, tsunami warnings, marine spatial planning, ocean acidification, blue carbon, marine pollution and the UN Decade of Ocean Science. Work spans programme support, research, data analysis, partnerships and communications.",
+    "tags": [
+      "internship",
+      "ocean science",
+      "marine",
+      "UNESCO",
+      "talent pool"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
   },
   {
     "deadline": null,
