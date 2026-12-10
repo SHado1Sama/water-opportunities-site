@@ -270,6 +270,7 @@ function groupedHtml(items) {
 }
 
 function render() {
+  if (!els.results || !els.empty) return;
   const visible = sorted(state.items.filter(matches));
   const counts = {};
   visible.forEach(it => {
@@ -295,8 +296,9 @@ function render() {
     state.category !== "all";
   markActiveFilters();
   const best = sorted(state.items.filter(i => (i.score || 0) >= BEST_MATCH_SCORE && matches(i)));
-  els.bestSection.hidden = best.length === 0;
-  els.bestList.innerHTML = best.slice(0, 6).map((item, i) => cardHtml(item, i)).join("");
+  if (els.bestSection) els.bestSection.hidden = best.length === 0;
+  if (els.bestList) els.bestList.innerHTML = best.slice(0, 6).map((item, i) => cardHtml(item, i)).join("");
+  if (!els.count) { return; }
   els.count.textContent = filtering
     ? ` — showing ${shownCount} of ${state.items.length} listings`
     : ` — ${state.items.length} listings`;
@@ -346,7 +348,7 @@ function clearFilters() {
   state.query = ""; state.type = "all"; state.region = "all"; state.level = "all";
   state.funding = "all"; state.deadline = "all"; state.mode = "all"; state.savedOnly = false;
   state.category = "all";
-  els.search.value = "";
+  if (els.search) els.search.value = "";
   [els.type, els.region, els.level, els.funding, els.deadline, els.mode].forEach(el => { if (el) el.value = "all"; });
   render();
 }
@@ -365,9 +367,9 @@ async function init() {
     state.items = await res.json();
   } catch (err) {
     if (els.loading) els.loading.hidden = true;
-    els.error.hidden = false;
-    els.bestSection.hidden = true;
-    els.lastUpdated.textContent = "unavailable";
+    if (els.error) els.error.hidden = false;
+    if (els.bestSection) els.bestSection.hidden = true;
+    if (els.lastUpdated) els.lastUpdated.textContent = "unavailable";
     return;
   }
   if (els.loading) els.loading.hidden = true;
@@ -376,13 +378,13 @@ async function init() {
     if (metaRes.ok) {
       const meta = await metaRes.json();
       const when = new Date(meta.updated_at);
-      els.lastUpdated.textContent = Number.isNaN(when.getTime())
+      if (els.lastUpdated) els.lastUpdated.textContent = Number.isNaN(when.getTime())
         ? meta.updated_at : when.toLocaleString();
-    } else {
+    } else if (els.lastUpdated) {
       els.lastUpdated.textContent = "unknown";
     }
   } catch (err) {
-    els.lastUpdated.textContent = "unknown";
+    if (els.lastUpdated) els.lastUpdated.textContent = "unknown";
   }
   render();
 }
@@ -551,15 +553,20 @@ function currentStoryKey() {
   return sel ? sel.value : undefined;
 }
 
+let lastFocused = null;
 function openPack(id) {
   packItem = state.items.find(i => i.id === id);
   if (!packItem) return;
+  lastFocused = document.activeElement;
   renderPack();
   if (packModal) packModal.hidden = false;
   const pc = document.getElementById("pack-close");
   if (pc) pc.focus();
 }
-function closePack() { if (packModal) packModal.hidden = true; }
+function closePack() {
+  if (packModal) packModal.hidden = true;
+  if (lastFocused && document.contains(lastFocused)) lastFocused.focus();
+}
 
 document.addEventListener("click", e => {
   const saveBtn = e.target.closest("[data-save]");
@@ -572,7 +579,21 @@ document.addEventListener("click", e => {
 const packCloseBtn = document.getElementById("pack-close");
 if (packCloseBtn) packCloseBtn.addEventListener("click", closePack);
 if (packModal) packModal.addEventListener("click", e => { if (e.target === packModal) closePack(); });
+function trapTab(modal, e) {
+  const focusables = Array.from(modal.querySelectorAll(
+    'a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])'))
+    .filter(el => el.offsetParent !== null || el === document.activeElement);
+  if (!focusables.length) return;
+  const first = focusables[0];
+  const last = focusables[focusables.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  else if (!modal.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+}
 document.addEventListener("keydown", e => {
+  const openModal = (packModal && !packModal.hidden) ? packModal
+    : (museModal && !museModal.hidden) ? museModal : null;
+  if (e.key === "Tab" && openModal) { trapTab(openModal, e); return; }
   if (e.key !== "Escape") return;
   if (packModal && !packModal.hidden) closePack();
   if (museModal && !museModal.hidden) closeMuse();
@@ -662,14 +683,15 @@ function renderMuse() {
     The brief exists only in this tab and on your clipboard: this site sends nothing anywhere.</p>`;
   const update = () => {
     const cb = document.getElementById("muse-include-vault");
-    document.getElementById("muse-brief-text").textContent =
+    const brief = document.getElementById("muse-brief-text");
+    if (brief) brief.textContent =
       buildAgentBrief(museItem, cb && cb.checked ? vault : null);
   };
   update();
   const cb = document.getElementById("muse-include-vault");
   if (cb) cb.addEventListener("change", update);
   const copyBtn = document.getElementById("muse-copy");
-  copyBtn.addEventListener("click", async () => {
+  if (copyBtn) copyBtn.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(document.getElementById("muse-brief-text").textContent);
       copyBtn.textContent = "Copied ✓";
@@ -683,12 +705,16 @@ function renderMuse() {
 function openMuse(id) {
   museItem = state.items.find(i => i.id === id);
   if (!museItem) return;
+  lastFocused = document.activeElement;
   renderMuse();
   if (museModal) museModal.hidden = false;
   const mc = document.getElementById("muse-close");
   if (mc) mc.focus();
 }
-function closeMuse() { if (museModal) museModal.hidden = true; }
+function closeMuse() {
+  if (museModal) museModal.hidden = true;
+  if (lastFocused && document.contains(lastFocused)) lastFocused.focus();
+}
 const museCloseBtn = document.getElementById("muse-close");
 if (museCloseBtn) museCloseBtn.addEventListener("click", closeMuse);
 if (museModal) museModal.addEventListener("click", e => { if (e.target === museModal) closeMuse(); });
@@ -700,7 +726,10 @@ if (els.catNav) {
     state.category = chip.getAttribute("data-cat") || "all";
     render();
     const heading = document.getElementById("all-heading");
-    if (heading) heading.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (heading) heading.scrollIntoView({
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      block: "start",
+    });
   });
 }
 if (els.results) {
@@ -713,14 +742,14 @@ if (els.results) {
 }
 
 let searchTimer = null;
-els.search.addEventListener("input", e => {
+if (els.search) els.search.addEventListener("input", e => {
   const value = e.target.value;
   clearTimeout(searchTimer);
   searchTimer = setTimeout(() => { state.query = value.trim().toLowerCase(); render(); }, 120);
 });
-els.type.addEventListener("change", e => { state.type = e.target.value; render(); });
-els.region.addEventListener("change", e => { state.region = e.target.value; render(); });
-els.sort.addEventListener("change", e => { state.sort = e.target.value; render(); });
+if (els.type) els.type.addEventListener("change", e => { state.type = e.target.value; render(); });
+if (els.region) els.region.addEventListener("change", e => { state.region = e.target.value; render(); });
+if (els.sort) els.sort.addEventListener("change", e => { state.sort = e.target.value; render(); });
 if (els.level) els.level.addEventListener("change", e => { state.level = e.target.value; render(); });
 if (els.funding) els.funding.addEventListener("change", e => { state.funding = e.target.value; render(); });
 if (els.deadline) els.deadline.addEventListener("change", e => { state.deadline = e.target.value; render(); });
