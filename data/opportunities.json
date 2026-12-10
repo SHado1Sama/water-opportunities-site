@@ -746,6 +746,32 @@
     "verified_date": "2026-11-26"
   },
   {
+    "id": "climate-resilient-inclusive-wash-uts",
+    "title": "Climate Resilient and Inclusive Water, Sanitation and Hygiene (WASH)",
+    "organization": "University of Technology Sydney, Institute for Sustainable Futures (UTS-ISF)",
+    "type": "course",
+    "location": "Online",
+    "region": "Global",
+    "eligibility": "Open to WASH practitioners, government staff with WASH responsibilities and students worldwide; self-paced online enrolment.",
+    "deadline": null,
+    "url": "https://climate-resilient-inclusive-wash.mn.co/collections/24821",
+    "source": "UTS Institute for Sustainable Futures short courses page",
+    "funding": "Free; completion certificate stated by UTS",
+    "experience": "WASH practitioners and students",
+    "score": 88,
+    "summary": "Free self-paced UTS-ISF course on the links between WASH, gender and social inclusion, and climate change, covering climate impacts on WASH at local level, equitable response in service delivery and institutional capacity for inclusive climate resilient WASH.",
+    "tags": [
+      "wash",
+      "climate adaptation",
+      "sanitation",
+      "hygiene",
+      "course",
+      "free"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-10"
+  },
+  {
     "id": "technical-lead-engineering-econation-recycling-limited",
     "title": "Technical Lead - Engineering",
     "organization": "EcoNation Recycling Limited",
@@ -998,31 +1024,6 @@
     "verified_date": "2026-12-07"
   },
   {
-    "deadline": "2026-12-10",
-    "eligibility": "Completed N4/ND in Electrical or Mechatronic Engineering or similar; no more than 1 year of work experience required. No nationality or work-authorisation restriction stated in the posting; South African work authorisation, visa and relocation terms are not addressed in the advert, confirm before applying. Closes today 10 December 2026, apply immediately.",
-    "experience": "Entry level (no more than 1 year of work experience)",
-    "funding": "Internship; stipend not stated in posting",
-    "id": "solar-plant-intern-globeleq-south-africa",
-    "location": "Boshof, De Aar, Soutpan and Droogfontein, South Africa (on-site)",
-    "manual": true,
-    "organization": "Globeleq",
-    "region": "Africa",
-    "score": 80,
-    "source": "LinkedIn (Globeleq posting, full description read 2026-12-10)",
-    "summary": "Support operations and maintenance of Globeleq solar plants in South Africa, including preventative maintenance and plant performance work across the Boshof, De Aar, Soutpan and Droogfontein sites.",
-    "tags": [
-      "internship",
-      "solar",
-      "renewable energy",
-      "plant operations",
-      "South Africa"
-    ],
-    "title": "Solar Plant Intern",
-    "type": "internship",
-    "url": "https://www.linkedin.com/jobs/view/4498172737/",
-    "verified_date": "2026-12-10"
-  },
-  {
     "deadline": "2026-12-24",
     "eligibility": "5-10 years of experience in ESG, HSE, compliance, environmental management, agriculture or construction environments; working knowledge of ISO 9001/14001/45001 and ESG/SDG frameworks; experience managing safety systems and compliance frameworks.",
     "experience": "Senior (5-10 years)",
@@ -1047,31 +1048,6 @@
     "title": "ESG, QHSE & Compliance Manager (Environmental Compliance)",
     "type": "job",
     "url": "https://www.hotnigerianjobs.com/hotjobs/982888/esg-qhse-compliance-manager-at-a-fastgrowing-agrib.html",
-    "verified_date": "2026-11-19"
-  },
-  {
-    "deadline": "2026-12-31",
-    "eligibility": "OND, HND, B.Eng., B.Tech. or equivalent in Electrical, Electronics, Physics/Electronics, Computer, Mechanical or Mechatronics Engineering or a related discipline; 3-5 years of relevant experience in solar installation, maintenance or renewable energy systems; hands-on experience with solar PV panels, inverters, lithium batteries and charge controllers.",
-    "experience": "3-5 years",
-    "funding": "Paid job (NGN 250,000-300,000 per month)",
-    "id": "solar-installation-engineer-technician-medaan",
-    "location": "Abuja, Port Harcourt (Rivers) and Lagos, Nigeria",
-    "manual": true,
-    "organization": "Medaan Engineering Services Limited (MESL)",
-    "region": "Nigeria",
-    "score": 80,
-    "source": "HotNigerianJobs (full advert; apply by email)",
-    "summary": "Hands-on renewable energy engineering role (3 openings) supporting solar power projects across Nigeria: solar PV installation, system sizing and load assessment, wiring and protection systems, troubleshooting, commissioning and preventive maintenance. 3-5 years of solar installation experience required.",
-    "tags": [
-      "renewable energy",
-      "solar",
-      "energy",
-      "nigeria",
-      "job"
-    ],
-    "title": "Solar Installation Engineer / Technician (Renewable Energy)",
-    "type": "job",
-    "url": "https://www.hotnigerianjobs.com/hotjobs/980478/solar-installation-engineer-technician-at-medaan-e.html",
     "verified_date": "2026-11-19"
   },
   {
