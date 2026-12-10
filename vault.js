@@ -114,6 +114,7 @@ function entryCard(kind, fields, entry, onChange, onRemove) {
 
 function renderEntries(vault) {
   const eduList = document.getElementById("education-list");
+  if (!eduList) return;
   eduList.innerHTML = "";
   vault.education.forEach((entry, i) => {
     eduList.appendChild(entryCard("education", EDUCATION_FIELDS, entry,
@@ -121,6 +122,7 @@ function renderEntries(vault) {
       () => { vault.education.splice(i, 1); persist(vault); renderEntries(vault); }));
   });
   const expList = document.getElementById("experience-list");
+  if (!expList) return;
   expList.innerHTML = "";
   vault.experience.forEach((entry, i) => {
     expList.appendChild(entryCard("experience", EXPERIENCE_FIELDS, entry,
@@ -134,15 +136,16 @@ function fillForm(vault) {
     const el = document.getElementById("p-" + f);
     if (el) el.value = vault.personal[f] || "";
   });
-  document.getElementById("skills").value = (vault.skills || []).join(", ");
-  document.getElementById("languages").value = (vault.languages || []).join(", ");
-  document.getElementById("link-github").value = vault.links.github || "";
-  document.getElementById("link-linkedin").value = vault.links.linkedin || "";
-  document.getElementById("link-portfolio").value = vault.links.portfolio || "";
-  document.getElementById("story-water").value = vault.stories.water || "";
-  document.getElementById("story-climate").value = vault.stories.climate || "";
-  document.getElementById("story-generic").value = vault.stories.generic || "";
-  document.getElementById("story-one_liner").value = vault.stories.one_liner || "";
+  const setVal = (id, val) => { const el = document.getElementById(id); if (el) el.value = val; };
+  setVal("skills", (vault.skills || []).join(", "));
+  setVal("languages", (vault.languages || []).join(", "));
+  setVal("link-github", vault.links.github || "");
+  setVal("link-linkedin", vault.links.linkedin || "");
+  setVal("link-portfolio", vault.links.portfolio || "");
+  setVal("story-water", vault.stories.water || "");
+  setVal("story-climate", vault.stories.climate || "");
+  setVal("story-generic", vault.stories.generic || "");
+  setVal("story-one_liner", vault.stories.one_liner || "");
   renderEntries(vault);
 }
 
@@ -273,33 +276,34 @@ function init() {
     const el = document.getElementById("p-" + f);
     if (el) el.addEventListener("input", () => { vault.personal[f] = el.value; persistSoon(vault); });
   });
-  document.getElementById("skills").addEventListener("input", e => {
+  const on = (id, ev, fn) => { const el = document.getElementById(id); if (el) el.addEventListener(ev, fn); };
+  on("skills", "input", e => {
     vault.skills = splitList(e.target.value); persistSoon(vault);
   });
-  document.getElementById("languages").addEventListener("input", e => {
+  on("languages", "input", e => {
     vault.languages = splitList(e.target.value); persistSoon(vault);
   });
   [["link-github", "github"], ["link-linkedin", "linkedin"], ["link-portfolio", "portfolio"]]
     .forEach(([id, key]) => {
-      document.getElementById(id).addEventListener("input", e => {
+      on(id, "input", e => {
         vault.links[key] = e.target.value; persistSoon(vault);
       });
     });
   [["story-water", "water"], ["story-climate", "climate"], ["story-generic", "generic"], ["story-one_liner", "one_liner"]]
     .forEach(([id, key]) => {
-      document.getElementById(id).addEventListener("input", e => {
+      on(id, "input", e => {
         vault.stories[key] = e.target.value; persistSoon(vault);
       });
     });
 
-  document.getElementById("add-education").addEventListener("click", () => {
+  on("add-education", "click", () => {
     vault.education.push({}); persist(vault); renderEntries(vault);
   });
-  document.getElementById("add-experience").addEventListener("click", () => {
+  on("add-experience", "click", () => {
     vault.experience.push({}); persist(vault); renderEntries(vault);
   });
 
-  document.getElementById("export-btn").addEventListener("click", () => {
+  on("export-btn", "click", () => {
     persist(vault);
     const blob = new Blob([JSON.stringify(vault, null, 2)], { type: "application/json" });
     const a = document.createElement("a");
@@ -309,7 +313,7 @@ function init() {
     URL.revokeObjectURL(a.href);
   });
 
-  document.getElementById("import-file").addEventListener("change", e => {
+  on("import-file", "change", e => {
     const file = e.target.files && e.target.files[0];
     if (!file) return;
     const reader = new FileReader();
@@ -336,14 +340,15 @@ function init() {
 
   renderTracker();
 
-  document.getElementById("clear-btn").addEventListener("click", () => {
+  on("clear-btn", "click", () => {
     if (!confirm("Clear your vault from this browser? Export first if you want a backup.")) return;
     localStorage.removeItem(VAULT_KEY);
     const fresh = blankVault();
     Object.keys(vault).forEach(k => delete vault[k]);
     Object.assign(vault, fresh);
     fillForm(vault);
-    document.getElementById("save-state").textContent = "Vault cleared";
+    const ss = document.getElementById("save-state");
+    if (ss) ss.textContent = "Vault cleared";
   });
 }
 
