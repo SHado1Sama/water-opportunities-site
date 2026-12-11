@@ -240,3 +240,14 @@ reveal and scrub (videoTime 5.84 at full scroll) checked in a range-capable
 local server, search and filters intact, mobile overflow 0. Note: scrub
 seeking needs HTTP range support, which GitHub Pages provides; a plain
 python http.server stalls seeks.
+
+## Page split (2026-12-11)
+
+At Iskeel's instruction the single page became three: index.html is the
+landing alone (bold hero, marquee, footer, CTAs onward), board.html carries
+the full opportunities board with a compact .page-header, and flood.html
+carries the scroll-scrubbed catchment clip plus a "Reading the layer"
+explainer (.flood-grid cards). landing.js owns the hero reveal, marquee and
+live count; flood.js owns the scrub with a controls fallback under reduced
+motion. Nav on every page: Opportunities, Flood layer, Saved Opportunities,
+Application Vault, About. Stamp 20261211f.
