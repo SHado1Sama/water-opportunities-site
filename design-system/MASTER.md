@@ -224,3 +224,19 @@ count counts up once on first load. Card hover carries a cursor-following
 radial glow (hover:hover and pointer:fine only). Asset stamp 20261211a.
 Verified: sloplint 0 FAIL, desktop reveal and filter re-render checked,
 reduced-motion mobile shows all cards with no overlay and no overflow.
+
+## Bold hero (2026-12-11, replaces the subtle header treatment)
+
+At Iskeel's correction the motion went to the tutorial's wavelength with
+nature and schematics instead of a human face: a full-viewport aerial river
+valley with a cursor spotlight revealing an aligned flood-model layer
+(inundation tint, contours, gauge markers, flow arrows), giant Archivo
+Black display type, a marquee, and a scroll-scrubbed catchment clip that
+pushes in while the flood layer fades over the terrain. Assets in assets/
+(river.jpg, river-flood.jpg, river-scrub.mp4, generated for this site).
+Mobile gets the static hero with top shade; reduced-motion hides the reveal
+and gives the clip controls. Stamp 20261211b. Verified: sloplint 0 FAIL,
+reveal and scrub (videoTime 5.84 at full scroll) checked in a range-capable
+local server, search and filters intact, mobile overflow 0. Note: scrub
+seeking needs HTTP range support, which GitHub Pages provides; a plain
+python http.server stalls seeks.
