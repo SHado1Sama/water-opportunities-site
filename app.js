@@ -286,6 +286,7 @@ function render() {
   // fall back to All so the board never shows a blank section area.
   if (state.category !== "all" && !counts[state.category]) state.category = "all";
   els.results.innerHTML = groupedHtml(visible);
+  if (window.__observeMotion) window.__observeMotion();
   const topnavEl = document.querySelector(".topnav");
 function setTopnavHeight() {
   if (topnavEl) document.documentElement.style.setProperty("--topnav-h", topnavEl.offsetHeight + "px");
@@ -309,6 +310,7 @@ if (els.catNav) {
   const best = sorted(state.items.filter(i => (i.score || 0) >= BEST_MATCH_SCORE && matches(i)));
   if (els.bestSection) els.bestSection.hidden = best.length === 0;
   if (els.bestList) els.bestList.innerHTML = best.slice(0, 6).map((item, i) => cardHtml(item, i)).join("");
+  if (window.__observeMotion) window.__observeMotion();
   if (!els.count) { return; }
   els.count.textContent = filtering
     ? ` — showing ${shownCount} of ${state.items.length} listings`
@@ -316,6 +318,7 @@ if (els.catNav) {
   els.count.classList.remove("pulse");
   void els.count.offsetWidth;
   els.count.classList.add("pulse");
+  if (window.__countUp) window.__countUp(state.items.length);
   if (els.savedBtn) {
     els.savedBtn.innerHTML = state.saved.size
       ? `${icon("bookmark")} Saved only (${state.saved.size})`
@@ -784,3 +787,75 @@ init();
 
 /* Board arranged by category with show/hide category tabs (2026-11-09):
    starts on All; tapping a category shows only that section. */
+
+/* Motion layer (2026-12-11): header spotlight + parallax grid, scroll-reveal
+   cards and section lines, count-up on first load, card cursor glow.
+   Everything is guarded: no fine pointer or reduced motion means the board
+   behaves exactly as before. */
+(function motionLayer() {
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+  const header = document.querySelector(".site-header");
+  if (header && finePointer && !reduceMotion) {
+    const fx = document.createElement("div");
+    fx.className = "header-fx";
+    fx.setAttribute("aria-hidden", "true");
+    header.prepend(fx);
+    let tx = 0.78, ty = 0.3, sx = tx, sy = ty, raf = null;
+    function frame() {
+      sx += (tx - sx) * 0.08; sy += (ty - sy) * 0.08;
+      fx.style.setProperty("--hx", (sx * 100).toFixed(2) + "%");
+      fx.style.setProperty("--hy", (sy * 100).toFixed(2) + "%");
+      fx.style.transform = "translate(" + ((sx - 0.5) * -16).toFixed(1) + "px," + ((sy - 0.5) * -16).toFixed(1) + "px)";
+      if (Math.abs(tx - sx) > 0.001 || Math.abs(ty - sy) > 0.001) raf = requestAnimationFrame(frame);
+      else raf = null;
+    }
+    header.addEventListener("pointermove", (e) => {
+      const r = header.getBoundingClientRect();
+      tx = (e.clientX - r.left) / r.width; ty = (e.clientY - r.top) / r.height;
+      if (!raf) raf = requestAnimationFrame(frame);
+    });
+  }
+
+  const results = document.getElementById("results");
+  if (results && finePointer && !reduceMotion) {
+    results.addEventListener("pointermove", (e) => {
+      const card = e.target.closest(".card");
+      if (!card) return;
+      const r = card.getBoundingClientRect();
+      card.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
+      card.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
+    }, { passive: true });
+  }
+
+  let io = null;
+  if (!reduceMotion && "IntersectionObserver" in window) {
+    document.documentElement.classList.add("js-motion");
+    io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) { en.target.classList.remove("pre"); en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.08 });
+  }
+  window.__observeMotion = function observeMotion() {
+    if (!io) return;
+    document.querySelectorAll(".card:not(.in):not(.pre), #results h2:not(.in):not(.pre), #best-heading:not(.in):not(.pre)").forEach((el) => {
+      el.classList.add("pre"); io.observe(el);
+    });
+  };
+
+  let counted = false;
+  window.__countUp = function countUp(total) {
+    if (counted || reduceMotion || !els.count || !total) return;
+    counted = true;
+    const start = performance.now(), dur = 750;
+    function tick(now) {
+      const p = Math.min((now - start) / dur, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      els.count.textContent = " — " + Math.round(total * eased) + " listings";
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  };
+})();
