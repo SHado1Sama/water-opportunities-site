@@ -1,99 +1,197 @@
 # Design System: Water & Environmental Engineering Opportunities Board
 
-Extracted from the live `styles.css` on 10 Dec 2026 during the design-floor
-audit. This file documents the tokens actually in use. When a token changes
-in `styles.css`, update this file in the same deploy.
+Current as of 11 Dec 2026, stamp `20261211g`. This file describes the site
+as it exists now: four pages (landing, board, flood, vault) sharing one
+stylesheet. It was re-issued on 11 Dec 2026 after an Elephant-Goldfish
+review found the previous version carried two contradictory systems (the
+10 Dec single-page tables plus 11 Dec appendices that never updated them).
+The 10 Dec audit history is preserved in the dated sections at the end;
+everything above those sections is the current normative system. When a
+token or rule changes in `styles.css`, update this file in the same deploy.
+
+## Pages and landmarks
+
+| Page | File | h1 treatment | Script |
+|---|---|---|---|
+| Landing | `index.html` | `.hero h1` display | `landing.js` |
+| Board | `board.html` | `.page-header h1` display | `app.js` |
+| Flood layer | `flood.html` | `.page-header h1` display | `flood.js` |
+| Vault | `vault.html` | `.site-header h1` (legacy compact) | `vault.js` |
+
+Every page has one h1, a skip link, `nav.topnav`, a `<main>` landmark and
+`footer.site-footer`. Nav on every page: Opportunities (`board.html`),
+Flood layer (`flood.html`), Saved Opportunities, Application Vault
+(`vault.html`), About (`board.html#about`). Each page carries its own
+title, description, canonical, Open Graph and Twitter cards; `robots.txt`,
+`sitemap.xml`, `favicon.svg` and `og.png` (1200x630) are shared. JSON-LD
+WebSite sits on the landing page.
 
 ## Colour tokens
 
-Forest green palette on a pale green-grey page. Contrast ratios are WCAG 2.x
-relative-luminance ratios measured 10 Dec 2026. Floors: body text 4.5:1,
-large text and essential UI boundaries 3:1.
+Forest green palette on a pale green-grey page. Contrast ratios are WCAG
+2.x relative-luminance ratios. Floors: body text 4.5:1, large text and
+essential UI boundaries 3:1. "Essential" means a boundary a visitor must
+perceive to operate a control (form fields, toggles, buttons); card edges
+and dividers are decorative because cards also separate by shadow and
+spacing, so `--line` is exempt and must never be used as a control border.
+
+### Core tokens
 
 | Token | Value | Used for | Contrast (key pairs) |
 |---|---|---|---|
 | `--deep` | `#0e3b24` | Headings, header gradient, brand | 12.30:1 on `--card`; `--on-dark` on it 11.88:1 |
-| `--deep-2` | `#082a19` | Header gradient start | `--on-dark` on it 14.64:1 |
-| `--blue` | `#1c7a44` | Links, header gradient end | 5.25:1 on `--card`; 4.92:1 on `--bg`; `--on-dark` on it 5.07:1 |
-| `--teal` | `#35a06a` | Accents, secondary-button borders, hover borders | 3.22:1 on `--card` (UI only, never body text) |
+| `--deep-2` | `#082a19` | Header gradient start, hero headline ink and stroke | `--on-dark` on it 14.64:1; 14.23:1 on `--bg` |
+| `--blue` | `#1c7a44` | Links, header gradient end. Name kept from v1; the value is green | 5.25:1 on `--card`; 4.92:1 on `--bg`; `--on-dark` on it 5.07:1 |
+| `--teal` | `#35a06a` | Accents, hover borders | 3.22:1 on `--card` (UI only, never body text) |
 | `--teal-dark` | `#14532d` | Primary buttons, focus outlines, active states | 8.91:1 on `--card`; `--on-dark` on it 8.61:1 |
 | `--bg` | `#f3f6f3` | Page background | `--ink` on it 14.58:1 |
-| `--card` | `#fbfdfb` | Card and panel background (green-tinted paper; pure `#fff` retired by the sloplint 7a pass) | `--ink` on it 15.53:1 |
-| `--on-dark` | `#f4faf5` | Text on dark green (buttons, header, active pills) | 8.61:1 on `--teal-dark`; 5.07:1 on `--blue`; 11.88:1 on `--deep` |
+| `--card` | `#fbfdfb` | Card and panel background (pure `#fff` retired 10 Dec) | `--ink` on it 15.53:1 |
+| `--on-dark` | `#f4faf5` | Text on dark green | 8.61:1 on `--teal-dark`; 5.07:1 on `--blue`; 11.88:1 on `--deep` |
 | `--ink` | `#1c2420` | Body text | 15.53:1 on `--card`; 14.58:1 on `--bg` |
-| `--muted` | `#52645a` | Secondary text, meta lines | 6.17:1 on `--card`; 5.79:1 on `--bg`; 5.95:1 on `#f6f9f6` |
-| `--line` | `#d8e2d9` | Decorative hairlines (card edges, dividers) | 1.33:1 on white, decorative only; cards also carry shadow separation |
-| `--line-strong` | `#5f7a68` | Form-control and small-button borders | 4.70:1 on white; 4.60:1 on `#fbfdfb` |
+| `--muted` | `#52645a` | Secondary text, meta lines | 6.17:1 on `--card`; 5.79:1 on `--bg`; 5.95:1 on `--facts-bg` |
+| `--line` | `#d8e2d9` | Decorative hairlines only, never control borders | 1.33:1 on white, decorative exemption above |
+| `--line-strong` | `#5f7a68` | All control borders (inputs, toggles, small buttons) | 4.70:1 on white; 4.60:1 on `--card` |
 | `--amber` | `#b7791f` | Bookmark/saved borders and icon accents | 3.64:1 on white (UI only) |
-| `--amber-text` | `#8a5a12` | Amber when it is text (saved-state labels) | 5.91:1 on white; 5.48:1 on `#fdf6e3` |
-| `--red` | `#b3261e` | Urgent deadlines, danger buttons | 6.54:1 on white; 5.72:1 on `#fdecea` |
+| `--amber-text` | `#8a5a12` | Amber when it is text | 5.91:1 on white; 5.48:1 on `--saved-bg` |
+| `--red` | `#b3261e` | Urgent deadlines, danger buttons | 6.54:1 on white; 5.72:1 on `--urgent-bg` |
+| `--focus-ring` | `rgba(20, 83, 45, .22)` | 3px soft ring on focused inputs, always with the outline | decorative supplement, outline carries the floor |
+| `--modal-scrim` | `rgba(8, 42, 25, .55)` | Modal backdrop | n/a |
 
-Badge pairs (all pass 4.5:1): internship `#14532d` on `#ddefe2` 7.60:1;
-scholarship `#0e3b24` on `#cfe7d4` 9.60:1; fellowship `#3c5426` on `#e6edda`
-7.03:1; graduate-trainee `#17573a` on `#d9ecdd` 6.91:1; job `#37473c` on
-`#e3e8e3` 7.95:1; senior `#455a64` on `#eceff1` 6.27:1. Muse button
-`#26356e` on `#eef2ff` 10.34:1. Deadline chip `--deep` on `#edf6ee` 11.39:1.
+Dark-surface text on `.page-header` and `.site-header` sits on the
+`--deep-2` to `--blue` gradient. Worst case is the `--blue` end:
+`--on-dark` 5.07:1; `.last-updated` at 0.96 opacity blends to 4.81:1
+there; `.tagline` at 0.95 opacity is 4.75:1; `.header-link:hover` at 0.95
+opacity plus a 2px underline is 4.75:1 (raised from 0.85 on 11 Dec, which
+was 4.15:1 and below the floor).
 
-Header text sits on the `--deep-2` to `--blue` gradient. Worst case is the
-`--blue` end: `--on-dark` 5.07:1; the "last updated" line at 0.96 opacity
-blends to about 4.81:1 there and higher across the rest of the gradient.
+### Hero tokens (landing)
 
-Every colour and the font stack live in the `:root` token block (54 tokens
-added by the sloplint rule-48 pass); component rules reference tokens only.
-Icons are inline SVG symbols (sprite in each page shell, `stroke:
-currentColor`), replacing the earlier emoji icons.
+| Token | Value | Used for |
+|---|---|---|
+| `--hero-river` | `#19b5e6` | OPPORTUNITY line fill. Fill alone is 2.19:1 on `--bg`, below the large-text floor; the line is display type at 52px minimum with a 2px `--deep-2` stroke (`paint-order: stroke fill`, stroke 14.23:1 on `--bg`) and a deep shadow, which is what makes it legible. Never use `--hero-river` for unstroked text |
+| `--hero-gold` | `#ffb020` | Retired hero colour, kept in `:root` only; do not use |
+| `--hero-gold-shadow` | `rgba(8, 42, 25, .55)` | Hero headline shadow (name predates the river-blue choice) |
+| `--hero-shade-88/55/0` | `rgba(243, 246, 243, .88/.55/0)` | Shade gradient over the photo so `--ink` tagline and `--deep` meta text keep body contrast; stops at 0/38/66% desktop, 0/58/100% mobile |
+| `--hero-card` | `rgba(251, 253, 251, .92)` | Ghost CTA and hint pill background over the photo |
 
-Focus indicator: 3px solid `--teal-dark` with 2px offset (8.25:1 to 9.11:1
-against light surfaces). Inputs add a `--teal-dark` border plus a soft ring;
-the outline is never removed.
+### Badge, type and status tokens
+
+Badges (text on tint, all pass 4.5:1): internship `--teal-dark` on
+`--badge-green-bg #ddefe2` 7.60:1; scholarship `--deep` on
+`--badge-scholar-bg #cfe7d4` 9.60:1; fellowship `--badge-fellow-ink
+#3c5426` on `--badge-fellow-bg #e6edda` 7.03:1; graduate-trainee
+`--badge-trainee-ink #17573a` on `--badge-trainee-bg #d9ecdd` 6.91:1; job
+`--badge-job-ink #37473c` on `--badge-job-bg #e3e8e3` 7.95:1; senior
+`--badge-senior-ink #455a64` on `--badge-senior-bg #eceff1` 6.27:1. Muse
+button `--muse-ink #26356e` on `--muse-bg #eef2ff` 10.34:1. Deadline chip
+`--deep` on `--wash #edf6ee` 11.39:1.
+
+Type-heading stripes (6px left stripe plus tinted band; the heading text
+itself is `--deep` on `--type-heading-bg #f2f7f2` at 11.6:1, so the stripe
+is a redundant colour code, never the only signal; each stripe still
+clears the 3:1 UI floor on its band): internship `--type-internship
+#43a047` 3.05:1; scholarship `--type-scholarship #7b5ea7` on
+`--type-scholarship-bg #f3effa` 4.63:1; fellowship `--type-fellowship
+#00897b` on `--type-fellowship-bg #e9f5f3` 3.87:1; graduate-trainee
+`--type-trainee #b45f06` on `--type-trainee-bg #fdf3e7` 4.18:1 (darkened
+11 Dec from `#ef8f2c`, which was 2.22:1); job `--type-job #546e7a` on
+`--type-job-bg #eff3f5` 4.84:1; course `--type-course #4456a8` on
+`--type-course-bg #edf0fa` 5.87:1.
+
+Tracker statuses: `--status-1-ink #4a5d23` on `--status-1-bg #eef3e2`
+6.44:1; `--ink` on `--status-3-bg #bfe0cc` 11.15:1.
+
+Remaining tokens are surfaces and washes with no text of their own:
+`--wash-nav`, `--wash-cat`, `--facts-bg`, `--avatar-bg`, `--avatar-line`,
+`--chip-line`, `--urgent-line`, `--badge-bg`, `--badge-line`,
+`--saved-bg`, `--danger-hover-bg`, `--muse-line`, `--muse-hover-bg`,
+`--card-hover-line`, `--entry-line`, `--code-bg`, `--spot`,
+`--glow-teal-10`, `--selection-bg`, `--best-tint`, `--header-glow`,
+`--header-grid`. Text placed on any of them must be re-measured before
+shipping.
+
+Every colour and both font stacks live in the `:root` block; component
+rules reference tokens for colour (radii, spacing and timings remain
+literals, which is fine and not a sloplint violation). Icons are inline
+SVG symbols (sprite in each page shell, `currentColor`; most paths stroke,
+a few filled shapes use `fill="currentColor" stroke="none"`).
+
+Focus indicator: `:focus-visible` gets 3px solid `--teal-dark` with 2px
+offset. Inputs, selects and textareas on focus get a `--teal-dark`
+border, `box-shadow: 0 0 0 3px var(--focus-ring)`, and the same 3px
+outline at 1px offset. The outline is never removed anywhere.
 
 ## Type scale
 
-Font: Inter (400, 600, 700, 800) with system fallbacks, `display=swap`.
-Base 16px, line-height 1.55. Headings use `text-wrap: balance`; body text
-uses `text-wrap: pretty`. Counts, dates and scores use
-`font-variant-numeric: tabular-nums` (`.listing-count`, `.last-updated`,
-`.due-chip`, `.type-count`, `.cat-count`, `.badge.score`, `.save-state`).
+Fonts: Inter (400, 600, 700, 800) via `--font-sans` for everything except
+display headings, which use `--font-display` (Archivo Black, then Archivo,
+then Inter). Base 16px, line-height 1.55. Headings `text-wrap: balance`;
+body `text-wrap: pretty`. Counts, dates and scores use tabular numerals
+(`.listing-count`, `.last-updated`, `.due-chip`, `.type-count`,
+`.cat-count`, `.badge.score`, `.save-state`).
 
 | Role | Size | Weight | Notes |
 |---|---|---|---|
-| h1 (page) | clamp(1.5rem, 3.4vw, 2rem) | 800 | letter-spacing -0.01em |
-| h2 (section) | 1.32rem (1.22rem under 760px) | 700 | `--deep`, trailing rule |
+| Hero h1 (landing) | clamp(52px, 9.5vw, 132px), 11.5vw under 720px | display | uppercase, line-height 1.0, max-width 10ch desktop |
+| Page h1 (board, flood) | clamp(34px, 5.5vw, 64px) | display | uppercase, line-height 1.05 |
+| Section display h2 (scrub, flood explainer) | clamp(34px, 5.5vw, 64px) | display | no trailing rule |
+| Vault h1 (legacy `.site-header`) | clamp(1.5rem, 3.4vw, 2rem) | 800 | letter-spacing -0.01em |
+| h2 (board sections) | 1.32rem (1.22rem under 760px) | 700 | `--deep`, trailing rule that grows on reveal |
 | Type heading | 1.45rem | 700 | category bands |
 | Card title h3 | 1.14rem | 700 | line-height 1.32 |
+| Flood card h3 | 1.15rem | 700 | |
 | Tracker title h3 | 1.05rem | 700 | |
+| Hero tagline | clamp(17px, 2.2vw, 21px) | 400 | `--ink`, max-width 520px |
 | Body | 1rem | 400 | |
 | Card summary | 0.96rem | 400 | |
 | Meta / facts | 0.90 to 0.94rem | 400/600 | `--muted`, strong parts `--ink` |
+| Marquee | 20px | display | uppercase |
+| Hero hint pill | 14px | 700 | desktop only, hidden under 720px |
 | Badges / chips | 0.78 to 0.90rem | 700 | pill shapes |
-| Eyebrow | 0.78rem | 700 | uppercase, letter-spacing 0.1em |
 | Control labels | 0.85rem | 700 | `--deep` |
 
-## Spacing scale
+There is no eyebrow role; it was cut on 10 Dec and the class does not
+exist.
 
-Rem-based, 4px root steps in practice: 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6,
-0.7, 0.85, 0.9, 1.0, 1.1, 1.15, 1.25, 1.4, 1.6, 1.7, 1.8, 2.4. Page gutter:
-`.wrap` max-width 1080px, padding 0 1rem. Card grid gap 1.1rem. Interactive
-neighbours sit at least 0.5rem (8px) apart.
+## Spacing
+
+Board and vault use rem spacing. The values in use cluster on a rough
+0.05rem grain (0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.62, 0.7, 0.72, 0.78,
+0.85, 0.88, 0.9, 0.95, 0.98, 1.0, 1.1, 1.15, 1.25, 1.4, 1.6, 1.7, 1.8, 2.2,
+2.4); there are no spacing tokens, so treat the list as the house grain,
+not an enforced scale. Roles that matter: card padding 1.1rem/1.15rem,
+card grid gap 1.1rem, section margins 1.6 to 1.8rem, control gaps 0.5 to
+0.85rem, interactive neighbours at least 0.5rem apart. Page gutter: `.wrap`
+max-width 1080px, padding 0 1rem.
+
+Hero and flood layers use px spacing on a wider measure: `.hero-copy`
+max-width 1280px, padding 120px 24px 80px (112px top under 720px); marquee
+padding 16px 0, track gap 48px; scrub section padding 80px 0 24px; flood
+explainer padding 56px 0 72px (40px/56px under 720px), flood grid gap
+16px, flood card padding 20px; page-header padding 2.2rem 0 2rem (1.6rem/
+1.4rem under 720px).
 
 ## Radii
 
-Concentric rule: nested radii shrink as surfaces nest inward (inner radius
-is the outer radius minus the inset between the two edges, floored at a
-small value so inner blocks keep a soft corner).
+Nested surfaces shrink inward. The working rule is a fixed ladder, not a
+computed subtraction (the old "outer minus inset" formula never produced
+the table; the ladder below is the rule):
 
 | Surface | Radius |
 |---|---|
-| Cards, controls panel, vault blocks, privacy notes, empty state | 16px (`--radius`) |
+| Cards, controls panel, vault blocks, privacy notes, empty state, flood cards, scrub video | 16px (`--radius`) |
 | Modal card | 18px |
-| Inputs, selects, buttons, bookmark button | 10px (`--radius-sm`) |
-| Organisation avatar | 12px (inside 16px card) |
-| Facts panel inside card | 9px |
-| Pack block inside modal | 12px |
-| Pack text inside pack block | 8px |
-| Entry card inside vault block | 12px |
-| Vault inputs | 9px |
-| Chips, badges, category pills, nav pills | 999px |
+| Organisation avatar, pack block, entry card, footer contact | 12px |
+| Inputs, selects, buttons, bookmark button, type heading | 10px (`--radius-sm`) |
+| Facts panel, vault inputs | 9px |
+| Pack text | 8px |
+| Story-switch select | 6px |
+| Inline code | 5px |
+| h2 trailing rule | 2px |
+| Chips, badges, pills, nav pills, hero CTAs, hint pill, meter | 999px |
+
+New nested surface: pick the next ladder step below its parent, minimum
+5px. Never 99px; pills are 999px.
 
 ## Shadows
 
@@ -101,153 +199,261 @@ Layered, low-opacity, tinted with the deep green. Elevation comes from
 shadow first; borders stay 1px hairlines.
 
 - `--shadow-sm`: `0 1px 2px rgba(14, 59, 36, .05)` (cards at rest, panels)
-- `--shadow-lg`: `0 4px 10px rgba(14, 59, 36, .07), 0 14px 28px rgba(14, 59, 36, .09)` (card hover, modal)
+- `--shadow-lg`: `0 4px 10px rgba(14, 59, 36, .07), 0 14px 28px rgba(14, 59, 36, .09)` (card hover, modal, scrub video)
+
+Card hover changes `box-shadow` and `border-color` instantly while the
+lift animates; that snap is intended (transitions animate transform and
+opacity only).
 
 ## Motion
 
+Easings: `--ease: cubic-bezier(.2, .7, .3, 1)` and
+`--ease-spring: cubic-bezier(.34, 1.4, .64, 1)`.
+
 - Buttons and pressable pills: `transform .18s ease-out, opacity .18s
-  ease-out`; press feedback `scale(0.97)`. Transitions animate transform and
-  opacity only.
-- Cards: `transform .2s ease-out, opacity .2s ease-out`; entry animation
-  `card-in .24s` (opacity + 7px rise, staggered by `--d`, capped 270ms).
+  ease-out`; press feedback `scale(0.97)`. `.btn-hero` uses `--ease`.
+- Cards: base transition `transform .2s ease-out, opacity .2s ease-out`;
+  hover lifts 2px. Scroll reveal (motion layer): under `html.js-motion`,
+  `.card.pre` starts at opacity 0, translateY(16px) scale(.985), and
+  `.card.in` transitions opacity .45s `--ease` and transform .45s
+  `--ease-spring`, delayed by `--d` which `app.js` sets to
+  `min(index * 45, 270)` ms. There is no `card-in` keyframe; the reveal
+  transition is the entry animation. Cards only get `.pre` when JS motion
+  is active, so no-JS and reduced-motion visitors see everything.
+- h2 trailing rule grows from scaleX(0) to 1 over .6s `--ease` with a .1s
+  delay when the heading reveals.
+- Card cursor glow: radial gradient 260px at `--mx/--my`, opacity .25s,
+  only under `(hover: hover) and (pointer: fine)`.
 - Modal entry: `pack-in .18s`. Count pulse: `.25s` opacity.
-- `--ease: cubic-bezier(.2, .7, .3, 1)` for keyframe animations.
-- `prefers-reduced-motion: reduce` removes all transitions and animations,
-  restores instant scrolling, and neutralises hover/press transforms. The
-  category-chip scroll uses `behavior: "auto"` under reduced motion.
+- Marquee: 26s linear infinite, translateX 0 to -50%; `landing.js` builds
+  the track from seven words (Internships, Scholarships, Fellowships,
+  Graduate trainee, Jobs, Free courses, Checked daily) repeated four times
+  so the -50% loop is seamless; pauses on hover and focus-within; the
+  strip is `aria-hidden`.
+- Listing count-up: 750ms, runs once when data lands.
+- `prefers-reduced-motion: reduce` kills all transitions and animations,
+  restores instant scrolling, hides the hero reveal layer, un-stickies the
+  scrub, and neutralises hover/press transforms including `.btn-hero`
+  (added 11 Dec). JS checks the same query before arming reveals, the
+  spotlight or the scrub, and the scrub video gains native controls.
 
-## Breakpoints
+### Hero reveal (landing)
 
-One breakpoint plus fluid layout:
+Two aligned images (`assets/river.jpg` 2048x1152 base,
+`assets/river-flood.jpg` 2096x1184 flood-model layer) stack with
+`object-fit: cover`, `object-position: 68% 40%` (72% 30% under 720px).
+`landing.js` draws a radial-gradient mask on a canvas each frame: radius
+320px, stops 0 and 0.4 at alpha 1, 0.6 at 0.75, 0.75 at 0.4, 0.88 at 0.12,
+1 at 0. Cursor position is smoothed toward the target at 0.09 per frame.
+The reveal layer starts at opacity 0 under `.js-motion` and only arms
+after the first valid frame, so it never flashes fully visible. Fine
+pointer and no reduced motion only; touch and reduced-motion visitors get
+the static base image with the shade.
+
+### Scrub (flood page)
+
+`.scrub-wrap` is 240vh tall; `.scrub-sticky` sticks at
+`calc(var(--topnav-h, 57px) + 16px)`. `flood.js` maps scroll progress
+through the wrap (clamped 0 to 1) to `video.currentTime = progress *
+duration` and fills `.meter i` to the same percentage. The clip
+(`assets/river-scrub.mp4`, 6s) pushes in while the flood layer fades over
+the terrain. Seeking needs HTTP range support, which GitHub Pages
+provides; a plain `python3 -m http.server` stalls seeks, so test scrub
+pages against a range-capable server. Under 720px or reduced motion the
+wrap collapses to auto height, the sticky releases, and the video gets
+controls.
+
+## Breakpoints and sticky bars
+
+Two width breakpoints plus fluid layout:
 
 - Card grid: `repeat(auto-fill, minmax(min(320px, 100%), 1fr))`, so cards
   never force horizontal scroll at 320px.
-- `max-width: 760px`: single-column controls with a Filters toggle, nav
-  links scroll horizontally inside the bar, single-column cards and vault
-  grid, tighter modal padding.
+- `max-width: 760px` (board and vault): single-column controls with a
+  Filters toggle, nav links scroll horizontally inside the bar,
+  single-column cards and vault grid, tighter modal padding, h2 1.22rem.
+- `max-width: 720px` (hero, page-header, flood): hero headline 11.5vw with
+  no max-width, image anchor 72% 30%, vertical shade, copy top-aligned
+  with 112px top padding, hint pill hidden, scrub un-stuck, flood grid
+  single column.
+- `(hover: hover) and (pointer: fine)`: card cursor glow.
 - `html, body { overflow-x: clip }` as a backstop; verified no page-level
   horizontal scroll at 320, 390, 768, 1024 and 1440px.
 
-Touch targets: interactive controls are at least 44px tall (inputs, selects,
-buttons, chips, nav links, bookmark 44x44, modal close 44x44, tracker steps,
-small buttons). Inline text links inside sentences keep normal text sizing.
+Touch targets: interactive controls are at least 44px tall (inputs,
+selects, buttons, chips, nav links, bookmark 44x44, modal close 44x44,
+tracker steps, small buttons, hero CTAs 52px). One approved exception:
+the vault's Muse toggle checkbox renders 20x20px inside a full-width
+clickable label row that meets the target; the label is the target.
+Inline text links inside sentences keep normal text sizing.
 
-Sticky bars: the category nav sticks below the top nav, offset by
-`--topnav-h`, which `app.js` measures from the rendered top nav on load and
-resize (57px fallback). Type-group anchors use the same offset in
-`scroll-margin-top`.
+Sticky bars: `.topnav` sticks at top 0. The category nav sticks below it,
+offset by `--topnav-h`. Every page's script measures the rendered top nav
+on load and resize and sets `--topnav-h` (`app.js` on the board;
+`landing.js` and `flood.js` carry the same guarded snippet since 11 Dec).
+Fallback is 57px everywhere. The vault page has no offset sticky bar, so
+`vault.js` does not set it. Type-group
+anchors use `scroll-margin-top: calc(var(--topnav-h, 57px) + 64px)`; the
+extra 64px is the category nav's height, so anchored sections land below
+both sticky bars, not under them.
+
+## Data contracts
+
+`data/opportunities.json` is a bare JSON array of listing objects. Fields
+(all present on every item except `deadline`, which may be null):
+
+| Field | Type | Meaning |
+|---|---|---|
+| `id` | string | slug, unique, stable across updates |
+| `title` | string | listing title |
+| `organization` | string | employer or funder |
+| `type` | string | one of internship, scholarship, fellowship, graduate-trainee, job, course, senior |
+| `location` | string | city, country as printed on the card |
+| `region` | string | filter region (Africa, Europe, Global, and so on) |
+| `eligibility` | string | who can apply, plain text |
+| `deadline` | string or null | ISO date `YYYY-MM-DD`, null when rolling |
+| `url` | string | official application or advert link |
+| `source` | string | where the listing was verified |
+| `funding` | string | pay or funding terms, plain text |
+| `experience` | string | experience level wording |
+| `summary` | string | one or two sentence card summary |
+| `tags` | string array | filter and search tags |
+| `score` | int | fit score, sort order only, no cutoff |
+| `verified_date` | string | ISO date the listing was last verified |
+| `manual` | bool | true when added by a sweep run rather than the daily updater |
+
+`data/last_update.json` carries `updated_at` (ISO timestamp) and drives
+the "Last updated" line and the listing count on the landing and board
+pages. The daily updater retires expired listings, so the live count
+moves; pages always read the live files, never a hardcoded number.
+
+Card rendering (`app.js`): title, organisation avatar (initials), type
+badge, deadline chip (urgent styling at 7 days or fewer; the deadline filter offers a 14-day window), score badge, summary,
+facts panel (location, funding, experience), eligibility, tags, source and
+verified date, Apply link, bookmark toggle, and the tracker control.
+Filters: free-text search, type chips with counts, region, funding,
+experience, deadline window, saved-only toggle, sort. Bookmarks and
+tracker state persist in `localStorage`. The detail modal carries the full
+listing, the Apply-with-Muse pack, focus trap, Esc close, click-outside
+close, and focus return to the opener.
 
 ## Site rules that must not break
 
 - Guard every optional element before wiring it; a missing element must
   never stop the page starting.
-- Fresh `?v=` stamp on every stylesheet and script URL in both page shells
-  on every deploy.
-- `[hidden] { display: none !important; }` stays: JS hides elements via the
-  `hidden` property and class `display` rules must never override it.
-- Data file shapes are fixed (`data/opportunities.json` is a bare array of
-  listing objects; `data/last_update.json` carries `updated_at`).
-- Modals stay hidden on load; opening moves focus to the close button, Tab
-  is trapped inside, Esc closes, and focus returns to the opener.
+- Fresh `?v=` stamp on every stylesheet and script URL in all four page
+  shells on every deploy.
+- `[hidden] { display: none !important; }` stays: JS hides elements via
+  the `hidden` property and class `display` rules must never override it.
+- Data shapes above are fixed; verify the top-level JSON shape before
+  pushing data, and render-check the page after deploy (a read-back check
+  is not a render check).
+- Modals stay hidden on load; opening moves focus to the close button,
+  Tab is trapped inside, Esc closes, focus returns to the opener.
+- Colour literals live in `:root` only. New text on a tint gets its
+  contrast measured before shipping.
+- Run sloplint (floor tier) and the unslop advisory checker before
+  deploys; both must stay clean or carry a recorded overrule below.
 
-## Floor checklist (audit of 10 Dec 2026, stamp 20261210b)
+## Floor checklist (re-audited 11 Dec 2026, stamp 20261211g)
 
-| Floor item | Before | After |
-|---|---|---|
-| Body text contrast at least 4.5:1 | FAIL: amber saved text 3.64:1; header "last updated" about 4.35:1 at the gradient end | PASS: `--amber-text` 5.91:1; header line 0.96 opacity, about 5.09:1 worst case |
-| Large text / UI contrast at least 3:1 | FAIL: form-control borders 1.33:1; focus outline 3.02:1 on page bg | PASS: `--line-strong` 4.70:1; focus outline `--teal-dark` 8.25:1+ |
-| Visible keyboard focus, no bare `outline: none` | FAIL: input `:focus` rules removed the outline (computed `none`) | PASS: 3px `--teal-dark` outline on `:focus-visible` and input focus |
-| Full keyboard operability (filters, search, modal) | PARTIAL: modal had Esc and initial focus but no Tab trap and no focus return | PASS: trap, Esc, click-outside, focus returns to opener; filters and search are native controls |
-| `prefers-reduced-motion` | PARTIAL: CSS covered, JS smooth scroll did not | PASS: CSS neutralises motion; JS scroll switches to instant |
-| No horizontal scroll 320 to 428px | PASS (verified 320/390) | PASS (re-verified) |
-| Touch targets 44px, 8px spacing | PARTIAL: bookmark 42px desktop, modal close 40px, small buttons 38px, tracker steps 40px, story select 38px, nav gap 4.8px | PASS: all raised to 44px; nav and tracker gaps 8px |
-| Semantic HTML: one h1, landmarks, alt text, labels | PASS with one nit: two `<label for>` pointed at buttons | PASS: those are now styled spans; buttons carry their own text |
-| Media dimensions prevent layout shift | PASS: no raster images; avatar fixed 42x42 | PASS: avatar also `aspect-ratio: 1`; `img, video` guard added |
-| `text-wrap: balance` / `pretty` | FAIL: absent | PASS |
-| Tabular numerals on counts and dates | FAIL: absent | PASS |
-| Press feedback `scale(0.97)`, 150 to 250ms ease-out, transform/opacity only | PARTIAL: scale(0.98), transitions also animated colours and shadows | PASS |
-| Concentric nested radii | PASS in spirit (radii already shrink inward) | PASS: facts 9px, pack text 8px, rule documented |
-| Layered low-opacity shadows over heavy borders | PASS | PASS (unchanged) |
-| SEO: unique title/description per page | PASS | PASS |
-| SEO: Open Graph + Twitter cards | FAIL: absent | PASS: both pages, shared `og.png` (1200x630) |
-| SEO: canonical URLs | FAIL: absent | PASS |
-| SEO: `robots.txt` + `sitemap.xml` | FAIL: absent | PASS |
-| SEO: JSON-LD WebSite on index | FAIL: absent | PASS |
-| Favicon | FAIL: none (browser 404) | PASS: `favicon.svg` |
-| Optional-element wiring guards | PARTIAL: core search/filter listeners and several vault lookups were unguarded | PASS: guarded throughout both scripts |
+| Floor item | State |
+|---|---|
+| Body text contrast at least 4.5:1 | PASS: core pairs in the tables; header hover raised to 4.75:1 on 11 Dec; hero text sits on the shade gradient, worst case `--ink` over shade-55 blends above 7:1 |
+| Large text / UI contrast at least 3:1 | PASS: control borders `--line-strong` 4.60:1+ (the three toggle buttons moved off `--line` on 11 Dec); type stripes all 3.05:1+ after the trainee darkening; hero river line legible via stroke, documented above |
+| Visible keyboard focus, no bare `outline: none` | PASS: 3px `--teal-dark` outline; inputs add border plus ring |
+| Full keyboard operability | PASS: native controls; modal trap, Esc, focus return; skip links on all pages |
+| `prefers-reduced-motion` | PASS: CSS kills motion and neutralises press transforms incl. hero CTAs; JS gates reveals, spotlight and scrub; scrub video gets controls |
+| No horizontal scroll 320 to 428px | PASS: verified 320/390/768/1024/1440 after the split |
+| Touch targets 44px, 8px spacing | PASS with the one documented vault checkbox exception (label is the target) |
+| Semantic HTML | PASS: one h1, nav/main/footer landmarks on all four pages (landing gained `<main>` on 11 Dec), labels on controls |
+| Media dimensions prevent layout shift | PASS: hero images are absolutely positioned cover layers; avatar fixed 42x42 with aspect-ratio; `img, video` guard |
+| `text-wrap: balance` / `pretty` | PASS |
+| Tabular numerals on counts and dates | PASS |
+| Press feedback `scale(0.97)`, 150 to 250ms ease-out, transform/opacity only | PASS |
+| Concentric nested radii | PASS: ladder documented above |
+| Layered low-opacity shadows | PASS |
+| SEO per page | PASS: unique title/description, canonical, OG + Twitter, robots, sitemap (all four pages), JSON-LD on landing, favicon |
 
-## Sloplint pass (Hallmark, 10 Dec 2026)
+## Sloplint and unslop passes
 
-`sloplint.mjs --tier floor` before fixes: index 164 FAIL (rule 7a pure
-`#fff` x31, rule 48 literals outside tokens x109, rule 30a emoji icons x20,
-rule 20 missing stamp, rule 54 eyebrow, rule 56 double sticky `top: 0`,
-rule 67 tracked uppercase label), vault 148 FAIL. After fixes: **0 FAIL on
-both pages**, at floor tier and at full tier.
+Sloplint (Hallmark) floor tier: 0 FAIL on all pages (10 Dec pass, re-run
+clean after the 11 Dec split and again at stamp 20261211g). Rule glosses
+for maintainers without the Hallmark rulebook: 7a pure `#fff` backgrounds;
+48 colour literals outside `:root`; 30a emoji used as icons; 20 missing
+Hallmark stamp comment (line 1 of `styles.css`); 54 eyebrow labels; 56
+double sticky bars at `top: 0`; 67 tracked uppercase micro-labels; 3 side
+stripes; 58 hero paragraph length. Re-run with
+`node ~/workspace/custom-skills/hallmark/scripts/sloplint.mjs --tier floor`
+against each HTML file.
 
-How each rule was settled:
+Deliberate overrules, recorded with reasons:
 
-- 7a: tint applied, no overrule. Pure `#fff` backgrounds became `--card`
-  (`#fbfdfb`) and text on dark green became `--on-dark` (`#f4faf5`). Every
-  affected contrast pair was re-measured and still passes (see the colour
-  table); the visual difference is a faint green warmth.
-- 48: all 109 literals lifted into `:root` tokens (54 new tokens including
-  `--font-sans`); component rules now reference `var()` only.
-- 30a: emoji icons replaced with inline SVG symbols (24x24, stroke
-  `currentColor`) in HTML and in both scripts' templates.
-- 20: Hallmark stamp comment is line 1 of `styles.css`.
-- 54 and 67: the eyebrow line above each h1 was cut; the h1 and tagline
-  already state the field, and the tracked uppercase label style went with
-  it.
-- 56: category nav offset by `--topnav-h` (measured in JS) so the two
-  sticky bars stack instead of overlapping.
-
-Deliberate overrules (3 WARN at full tier, recorded here with reasons):
-
-- Rule 3 side stripes: `.privacy-note` keeps its 5px left stripe (it marks
+- Rule 3 side stripes: `.privacy-note` keeps its 5px left stripe (marks
   the privacy callout) and `.type-heading` keeps its 6px left stripe (the
-  stripe colour is the category colour code visitors use to tell sections
-  apart). Both are functional wayfinding, not decoration.
+  category colour code, always paired with the heading text). Functional
+  wayfinding, not decoration.
 - Rule 58 hero paragraph length: the 32-word tagline stays because it
   carries scope facts a shorter line would drop (recent graduates, 30+
   sources, daily checks, fit scoring).
 
-## Motion layer (2026-12-11)
+Unslop advisory checker (`~/workspace/custom-skills/unslop/scripts/
+unslop-check.mjs`, copy-level signs sloplint does not gate): Water site
+clean, 0 findings, 11 Dec 2026.
 
-Added from the motion-websites skill at Iskeel's instruction. Header: cursor
-spotlight glow plus 48px parallax grid on a JS-injected .header-fx overlay,
-smoothed at 0.08 per frame, fine-pointer only. Cards: scroll-reveal via
-IntersectionObserver, .pre to .in with a spring ease
-(cubic-bezier(.34,1.4,.64,1), 0.45s) and the existing --d stagger; hidden
-state scoped under html.js-motion so no-JS and reduced-motion visitors see
-everything. Section heading rules grow from the left on reveal. Listing
-count counts up once on first load. Card hover carries a cursor-following
-radial glow (hover:hover and pointer:fine only). Asset stamp 20261211a.
-Verified: sloplint 0 FAIL, desktop reveal and filter re-render checked,
-reduced-motion mobile shows all cards with no overlay and no overflow.
+## Dated history
 
-## Bold hero (2026-12-11, replaces the subtle header treatment)
+### Design-floor audit (10 Dec 2026, stamp 20261210b)
 
-At Iskeel's correction the motion went to the tutorial's wavelength with
-nature and schematics instead of a human face: a full-viewport aerial river
-valley with a cursor spotlight revealing an aligned flood-model layer
-(inundation tint, contours, gauge markers, flow arrows), giant Archivo
-Black display type, a marquee, and a scroll-scrubbed catchment clip that
-pushes in while the flood layer fades over the terrain. Assets in assets/
-(river.jpg, river-flood.jpg, river-scrub.mp4, generated for this site).
-Mobile gets the static hero with top shade; reduced-motion hides the reveal
-and gives the clip controls. Stamp 20261211b. Verified: sloplint 0 FAIL,
-reveal and scrub (videoTime 5.84 at full scroll) checked in a range-capable
-local server, search and filters intact, mobile overflow 0. Note: scrub
-seeking needs HTTP range support, which GitHub Pages provides; a plain
-python http.server stalls seeks.
+Sloplint before fixes: index 164 FAIL (rule 7a pure `#fff` x31, rule 48
+literals x109, rule 30a emoji icons x20, rule 20 stamp, rule 54 eyebrow,
+rule 56 double sticky, rule 67 tracked label), vault 148 FAIL. Fixes:
+amber text 3.64:1 to 5.91:1 (`--amber-text`), form borders 1.33:1 to
+4.70:1 (`--line-strong`), focus outline to 8.25:1+, modal Tab trap and
+focus return, reduced-motion JS scroll instant, all touch targets to
+44px, `#fff` tinted to `--card`/`--on-dark` with pairs re-measured, 54
+tokens lifted into `:root`, emoji icons replaced with inline SVG, eyebrow
+cut, category nav offset by measured `--topnav-h`, SEO pass (OG, Twitter,
+canonical, robots, sitemap, JSON-LD, favicon). Result: 0 FAIL both pages
+at floor and full tier; 67 listings rendering; live-verified.
 
-## Page split (2026-12-11)
+### Motion layer (11 Dec 2026, stamp 20261211a, superseded same day)
 
-At Iskeel's instruction the single page became three: index.html is the
-landing alone (bold hero, marquee, footer, CTAs onward), board.html carries
-the full opportunities board with a compact .page-header, and flood.html
-carries the scroll-scrubbed catchment clip plus a "Reading the layer"
-explainer (.flood-grid cards). landing.js owns the hero reveal, marquee and
-live count; flood.js owns the scrub with a controls fallback under reduced
-motion. Nav on every page: Opportunities, Flood layer, Saved Opportunities,
-Application Vault, About. Stamp 20261211f.
+Subtle treatment: header spotlight glow plus 48px parallax grid on a
+JS-injected `.header-fx` overlay (still in the CSS for `.site-header`,
+used by the vault page), scroll-reveal cards, count-up, card cursor glow.
+Iskeel rejected it as off-wavelength; the bold hero replaced it on the
+landing. The card reveal, count-up and cursor glow survive on the board.
+
+### Bold hero (11 Dec 2026, stamps 20261211b to 20261211e)
+
+Full-viewport aerial river valley, cursor spotlight revealing the aligned
+flood-model layer, Archivo Black display type, marquee, scroll-scrubbed
+catchment clip. Hero word colour went green to gold (`20261211c`) to
+bright river blue (`20261211e`) at Iskeel's word; `--hero-gold` remains in
+`:root` unused. Verified: sloplint 0 FAIL, reveal and scrub checked in a
+range-capable local server (videoTime 5.84 at full scroll), mobile
+overflow 0.
+
+### Page split (11 Dec 2026, stamp 20261211f)
+
+Single page became landing, board and flood pages plus the vault.
+`landing.js` owns the hero reveal, marquee and live count; `flood.js`
+owns the scrub with a controls fallback under reduced motion. A malformed
+script tag in the first split build was caught in local render testing
+and fixed before deploy. Live count read 79 on deploy day (the daily
+updater had retired two listings that morning).
+
+### MASTER re-issue (11 Dec 2026, stamp 20261211g)
+
+An Elephant-Goldfish review of this file found 4 Blockers, 10 Majors and
+5 Nits: two contradictory systems, 69 undocumented tokens, no build spec,
+and a stale floor PASS. Fixes shipped with this re-issue: tables rewritten
+against the live CSS and JS (both breakpoints, three h1 treatments, real
+reveal mechanics, hero/scrub/marquee parameters, listing schema, component
+contracts); all tokens documented with measured pairings; CSS corrections
+(trainee stripe darkened to 4.18:1, toggle borders to `--line-strong`,
+header-link hover to 4.75:1, `.btn-hero` press neutralised under reduced
+motion, scrub sticky fallback unified at 57px, meter radius 999px);
+`landing.js`/`flood.js` now measure `--topnav-h`; landing gained a
+`<main>` landmark. Floor checklist re-audited above.
