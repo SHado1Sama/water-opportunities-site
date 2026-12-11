@@ -1,6 +1,6 @@
 # Design System: Water & Environmental Engineering Opportunities Board
 
-Current as of 11 Dec 2026, stamp `20261211g`. This file describes the site
+Current as of 11 Dec 2026, stamp `20261211h`. This file describes the site
 as it exists now: four pages (landing, board, flood, vault) sharing one
 stylesheet. It was re-issued on 11 Dec 2026 after an Elephant-Goldfish
 review found the previous version carried two contradictory systems (the
@@ -68,10 +68,10 @@ was 4.15:1 and below the floor).
 
 | Token | Value | Used for |
 |---|---|---|
-| `--hero-river` | `#19b5e6` | OPPORTUNITY line fill. Fill alone is 2.19:1 on `--bg`, below the large-text floor; the line is display type at 52px minimum with a 2px `--deep-2` stroke (`paint-order: stroke fill`, stroke 14.23:1 on `--bg`) and a deep shadow, which is what makes it legible. Never use `--hero-river` for unstroked text |
+| `--hero-river` | `#0b6fae` | OPPORTUNITY line fill. Deepened 11 Dec (taste patch) from `#19b5e6`: fill is 4.95:1 on `--bg` and about 3.07:1 against mid-tone photo ground, clearing the 3:1 large-text floor on fill alone; the line also carries a 2px `--deep-2` stroke (3px under 720px, `paint-order: stroke fill`) and a deep shadow. Still never use it for unstroked small text |
 | `--hero-gold` | `#ffb020` | Retired hero colour, kept in `:root` only; do not use |
 | `--hero-gold-shadow` | `rgba(8, 42, 25, .55)` | Hero headline shadow (name predates the river-blue choice) |
-| `--hero-shade-88/55/0` | `rgba(243, 246, 243, .88/.55/0)` | Shade gradient over the photo so `--ink` tagline and `--deep` meta text keep body contrast; stops at 0/38/66% desktop, 0/58/100% mobile |
+| `--hero-shade-88/55/0` | `rgba(243, 246, 243, .88/.55/0)` | Shade gradient over the photo so `--ink` tagline and `--deep` meta text keep body contrast; stops at 0/38/66% desktop, 0/70/100% mobile |
 | `--hero-card` | `rgba(251, 253, 251, .92)` | Ghost CTA and hint pill background over the photo |
 
 ### Badge, type and status tokens
@@ -355,7 +355,7 @@ close, and focus return to the opener.
 - Run sloplint (floor tier) and the unslop advisory checker before
   deploys; both must stay clean or carry a recorded overrule below.
 
-## Floor checklist (re-audited 11 Dec 2026, stamp 20261211g)
+## Floor checklist (re-audited 11 Dec 2026, stamp 20261211h)
 
 | Floor item | State |
 |---|---|
@@ -365,7 +365,7 @@ close, and focus return to the opener.
 | Full keyboard operability | PASS: native controls; modal trap, Esc, focus return; skip links on all pages |
 | `prefers-reduced-motion` | PASS: CSS kills motion and neutralises press transforms incl. hero CTAs; JS gates reveals, spotlight and scrub; scrub video gets controls |
 | No horizontal scroll 320 to 428px | PASS: verified 320/390/768/1024/1440 after the split |
-| Touch targets 44px, 8px spacing | PASS with the one documented vault checkbox exception (label is the target) |
+| Touch targets 44px, 8px spacing | PASS with the one documented vault checkbox exception (label is the target); brand link raised to 44px 11 Dec |
 | Semantic HTML | PASS: one h1, nav/main/footer landmarks on all four pages (landing gained `<main>` on 11 Dec), labels on controls |
 | Media dimensions prevent layout shift | PASS: hero images are absolutely positioned cover layers; avatar fixed 42x42 with aspect-ratio; `img, video` guard |
 | `text-wrap: balance` / `pretty` | PASS |
@@ -457,3 +457,18 @@ header-link hover to 4.75:1, `.btn-hero` press neutralised under reduced
 motion, scrub sticky fallback unified at 57px, meter radius 999px);
 `landing.js`/`flood.js` now measure `--topnav-h`; landing gained a
 `<main>` landmark. Floor checklist re-audited above.
+
+### Taste patch (11 Dec 2026, stamp 20261211h)
+
+From the Taste Skill smoke test of the landing page: `--hero-river`
+deepened to `#0b6fae` (fill 4.95:1 on `--bg`, about 3.07:1 on mid-tone
+photo ground; 3px stroke under 720px; mobile shade extended to 70%);
+`.hero .last-updated` sits on a solid `--hero-card` chip so the dynamic
+count clears 4.5:1 over the photo; `.brand` min-height 44px; nav links
+become a scroll strip from 920px down (tablet wrap fixed); short-screen
+hero (max-height 700px) tightens so the primary CTA sits inside the first
+screen at 320x640 (measured bottom 608px); footer links gain a visible
+focus ground. The marquee and cursor reveal remain Iskeel's directed
+motion choices, recorded as known deviations from taste guidance.
+Verified with Playwright CLI at 390, 320x640 and 834 widths, console
+clean, sloplint clean.
