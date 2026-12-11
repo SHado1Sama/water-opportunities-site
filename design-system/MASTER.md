@@ -210,3 +210,17 @@ Deliberate overrules (3 WARN at full tier, recorded here with reasons):
 - Rule 58 hero paragraph length: the 32-word tagline stays because it
   carries scope facts a shorter line would drop (recent graduates, 30+
   sources, daily checks, fit scoring).
+
+## Motion layer (2026-12-11)
+
+Added from the motion-websites skill at Iskeel's instruction. Header: cursor
+spotlight glow plus 48px parallax grid on a JS-injected .header-fx overlay,
+smoothed at 0.08 per frame, fine-pointer only. Cards: scroll-reveal via
+IntersectionObserver, .pre to .in with a spring ease
+(cubic-bezier(.34,1.4,.64,1), 0.45s) and the existing --d stagger; hidden
+state scoped under html.js-motion so no-JS and reduced-motion visitors see
+everything. Section heading rules grow from the left on reveal. Listing
+count counts up once on first load. Card hover carries a cursor-following
+radial glow (hover:hover and pointer:fine only). Asset stamp 20261211a.
+Verified: sloplint 0 FAIL, desktop reveal and filter re-render checked,
+reduced-motion mobile shows all cards with no overlay and no overflow.
