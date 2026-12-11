@@ -1,3 +1,12 @@
+// Keep sticky offsets honest on pages without app.js: measure the top nav.
+(function () {
+  var nav = document.querySelector(".topnav");
+  if (!nav) return;
+  function setH() { document.documentElement.style.setProperty("--topnav-h", nav.offsetHeight + "px"); }
+  setH();
+  window.addEventListener("resize", setH);
+})();
+
 /* Flood layer page (2026-12-11 page split): scroll-scrubbed catchment
    clip. Reduced-motion visitors get normal video controls instead. */
 (function floodScrub() {
