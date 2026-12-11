@@ -1,3 +1,12 @@
+// Keep sticky offsets honest on pages without app.js: measure the top nav.
+(function () {
+  var nav = document.querySelector(".topnav");
+  if (!nav) return;
+  function setH() { document.documentElement.style.setProperty("--topnav-h", nav.offsetHeight + "px"); }
+  setH();
+  window.addEventListener("resize", setH);
+})();
+
 /* Landing page (2026-12-11 page split): flood-model cursor reveal,
    marquee, live listing count. Guarded like the board motion layer. */
 (function landing() {
