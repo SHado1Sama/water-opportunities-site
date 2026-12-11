@@ -859,3 +859,68 @@ init();
     requestAnimationFrame(tick);
   };
 })();
+
+/* Bold hero layer (2026-12-11): flood-model cursor reveal, marquee,
+   scroll-scrubbed catchment clip. Guarded like the motion layer. */
+(function boldHero() {
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  const hero = document.getElementById("hero");
+  const reveal = document.getElementById("heroReveal");
+  if (!reduce && fine && hero && reveal) {
+    reveal.classList.add("armed");
+    const canvas = document.createElement("canvas");
+    const ctx = canvas.getContext("2d");
+    const target = { x: -9999, y: -9999 }, smooth = { x: -9999, y: -9999 };
+    const R = 320;
+    function resize() { canvas.width = hero.clientWidth; canvas.height = hero.clientHeight; }
+    resize(); window.addEventListener("resize", resize);
+    hero.addEventListener("pointermove", (e) => {
+      const r = hero.getBoundingClientRect();
+      target.x = e.clientX - r.left; target.y = e.clientY - r.top;
+      if (smooth.x < -9000) { smooth.x = target.x; smooth.y = target.y; }
+    });
+    hero.addEventListener("pointerleave", () => { target.x = -9999; target.y = -9999; });
+    (function frame() {
+      smooth.x += (target.x - smooth.x) * 0.09;
+      smooth.y += (target.y - smooth.y) * 0.09;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      if (smooth.x > -9000) {
+        const g = ctx.createRadialGradient(smooth.x, smooth.y, 0, smooth.x, smooth.y, R);
+        g.addColorStop(0, "rgba(255,255,255,1)"); g.addColorStop(0.4, "rgba(255,255,255,1)");
+        g.addColorStop(0.6, "rgba(255,255,255,0.75)"); g.addColorStop(0.75, "rgba(255,255,255,0.4)");
+        g.addColorStop(0.88, "rgba(255,255,255,0.12)"); g.addColorStop(1, "rgba(255,255,255,0)");
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(smooth.x, smooth.y, R, 0, Math.PI * 2); ctx.fill();
+      }
+      const url = canvas.toDataURL();
+      reveal.style.webkitMaskImage = 'url("' + url + '")';
+      reveal.style.maskImage = 'url("' + url + '")';
+      requestAnimationFrame(frame);
+    })();
+  }
+  const track = document.getElementById("marqueeTrack");
+  if (track) {
+    const words = ["Internships", "Scholarships", "Fellowships", "Graduate trainee", "Jobs", "Free courses", "Checked daily"];
+    track.innerHTML = words.concat(words).concat(words).concat(words).map((w) => "<span>" + w + "</span>").join("");
+  }
+  const wrap = document.getElementById("scrubWrap");
+  const video = document.getElementById("scrubVideo");
+  const meter = document.getElementById("meterFill");
+  if (!reduce && wrap && video) {
+    let ticking = false;
+    function scrub() {
+      const r = wrap.getBoundingClientRect();
+      const total = wrap.offsetHeight - window.innerHeight;
+      const done = Math.min(Math.max(-r.top, 0), total);
+      const p = total > 0 ? done / total : 0;
+      if (video.duration) video.currentTime = p * video.duration;
+      if (meter) meter.style.width = (p * 100).toFixed(1) + "%";
+      ticking = false;
+    }
+    window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(scrub); } }, { passive: true });
+    video.addEventListener("loadedmetadata", scrub);
+    scrub();
+  } else if (video) {
+    video.setAttribute("controls", "");
+  }
+})();
