@@ -1,5 +1,57 @@
 [
   {
+    "id": "wash-officer-care-initiative-maiduguri",
+    "title": "Water, Sanitation and Hygiene (WASH) Officer",
+    "organization": "CARE Initiative",
+    "type": "job",
+    "location": "Maiduguri, Borno State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Bachelor's degree in Water Resources Management, Civil Engineering, Environmental Health, Public Health, Environmental Science or a related discipline; minimum 3 years of relevant WASH programming experience, preferably humanitarian or development. No nationality restriction or application fee stated in the full advert. Closes today, 14 December 2026.",
+    "deadline": "2026-12-14",
+    "url": "https://www.myjobmag.com/job/water-sanitation-and-hygiene-wash-officer-care",
+    "source": "MyJobMag full advert, posted 10 December 2026, opened 14 December 2026",
+    "funding": "Not stated in the advert",
+    "experience": "Mid level (3 years WASH programming)",
+    "score": 100,
+    "summary": "Coordinates and monitors WASH work in Maiduguri: safe water supply planning, field assessments, free residual chlorine and turbidity monitoring, water point rehabilitation, sanitation and hygiene promotion, infrastructure supervision against specifications, and Sphere standards for water quantity, quality and sanitation coverage.",
+    "tags": [
+      "wash",
+      "sanitation",
+      "water quality",
+      "hygiene promotion",
+      "borno",
+      "ngo"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
+  },
+  {
+    "id": "wash-assistant-care-initiative-gubio",
+    "title": "WASH Assistant",
+    "organization": "CARE Initiative",
+    "type": "job",
+    "location": "Maiduguri, Borno State, Nigeria, field work in Gubio LGA",
+    "region": "Nigeria",
+    "eligibility": "Minimum OND, HND or Bachelor's degree in Environmental Health, Public Health, Water Resources Management, Civil Engineering, Environmental Science, Community Development or a related discipline; 1 to 2 years of relevant WASH, hygiene promotion, community mobilisation or humanitarian field experience. Hausa and Kanuri fluency highly desirable and regular field visits within Gubio LGA required, stated plainly. No application fee stated. Closes today, 14 December 2026.",
+    "deadline": "2026-12-14",
+    "url": "https://www.myjobmag.com/job/wash-assistant-care",
+    "source": "MyJobMag full advert, posted 10 December 2026, opened 14 December 2026",
+    "funding": "Not stated in the advert",
+    "experience": "Entry level (1-2 years)",
+    "score": 100,
+    "summary": "Field-level WASH support in Gubio communities under the WASH Officer: hygiene promotion and household visits, monitoring of water points, boreholes, hand pumps and latrines, water quality monitoring support, hygiene kit distributions and community WASH committees.",
+    "tags": [
+      "wash",
+      "sanitation",
+      "hygiene promotion",
+      "entry level",
+      "borno",
+      "ngo"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
+  },
+  {
     "id": "young-professional-officer-water-resources-management-fao-cairo",
     "title": "Young Professional Officer (Water Resources Management), P-1",
     "organization": "FAO, Regional Office for the Near East and North Africa (RNE)",
@@ -180,6 +232,55 @@
     "verified_date": "2026-12-07"
   },
   {
+    "id": "unicef-senior-adviser-wash-p5-nairobi-2026",
+    "title": "Senior Adviser WASH - Humanitarian and Resilience (P-5), Global Programme Division, Nairobi",
+    "organization": "UNICEF",
+    "type": "job",
+    "location": "Nairobi, Kenya",
+    "region": "Africa",
+    "eligibility": "International, all nationalities; master's engineering/environmental science/water resources; fluent English.",
+    "deadline": "2026-12-16",
+    "url": "https://ingojobs.com/job/senior-adviser-wash-humanitarian-and-resilience-p-5-ft-00133995-global-programme-division-water-sanitation-and-hygiene-coe-nairobi-kenya/",
+    "source": "INGO Jobs (full UNICEF advert)",
+    "funding": "Paid P-5 fixed-term",
+    "experience": "Senior, 10+ years humanitarian WASH",
+    "score": 95,
+    "summary": "Senior leadership strengthening humanitarian WASH preparedness, emergency response and resilience from UNICEF's Nairobi Centre of Excellence.",
+    "tags": [
+      "WASH",
+      "humanitarian",
+      "resilience",
+      "senior"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
+  },
+  {
+    "id": "ihe-delft-just-water-phd-2027",
+    "title": "PhD Candidate JUST-WATER: Water Resilience and Climate Adaptation",
+    "organization": "IHE Delft Institute for Water Education",
+    "type": "fellowship",
+    "location": "Delft, Netherlands",
+    "region": "Global",
+    "eligibility": "International applicants with hydrology, water resources, climate, environmental science or related background; no nationality restriction stated",
+    "deadline": "2026-12-30",
+    "url": "https://join.un-ihe.org/vacancy-publication/phd-candidate-just-water",
+    "source": "Official IHE Delft vacancy page",
+    "funding": "Fully funded PhD position, Horizon Europe JUST-WATER, Dutch university employment terms",
+    "experience": "Student / early-career researcher, MSc level",
+    "score": 95,
+    "summary": "Four-year funded PhD on water risk and resilience across the water-energy-food-ecosystems nexus under the Horizon Europe JUST-WATER project, registered also at Wageningen University. No application fee stated. Deadline corrected to 30 December 2026, not 23 December.",
+    "tags": [
+      "water",
+      "hydrology",
+      "climate adaptation",
+      "PhD",
+      "fully funded"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
+  },
+  {
     "id": "intern-department-of-africa-region-green-climate-fund-gcf",
     "title": "Intern – Department of Africa Region",
     "organization": "Green Climate Fund (GCF)",
@@ -283,6 +384,31 @@
     "verified_date": "2026-12-03"
   },
   {
+    "id": "gis-basics-geomatix-academy",
+    "title": "GIS, the basics",
+    "organization": "Geomatix Academy (Geomatix, Abuja, Nigeria)",
+    "type": "course",
+    "location": "Online",
+    "region": "Nigeria",
+    "eligibility": "Open to all; free account required. Works on phone or laptop, no laptop needed.",
+    "deadline": null,
+    "url": "https://academy.geomatix.ng",
+    "source": "Official Geomatix Academy page, opened 2026-12-14",
+    "funding": "Free basics course (NGN 0): lessons, 10-question quiz and verifiable certificate all free, no card or trial. 5 lessons, about 36 minutes. Intermediate Geomatix courses are paid and are not this listing.",
+    "experience": "None required",
+    "score": 95,
+    "summary": "Short hands-on Nigerian course on GIS basics: map layers, data and first steps in QGIS, including stacking layers to find which schools are safe from floods. Pass the quiz to earn a named certificate with an ID/QR code anyone can verify online.",
+    "tags": [
+      "GIS",
+      "QGIS",
+      "Nigeria",
+      "flood mapping",
+      "certificate"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
+  },
+  {
     "id": "hsec-intern-environmental-social-ess-africa",
     "title": "HSEC Intern (Environmental & Social)",
     "organization": "ESS (Environmental & Social Sustainability)",
@@ -308,6 +434,54 @@
     ],
     "manual": true,
     "verified_date": "2026-12-07"
+  },
+  {
+    "id": "wfp-technical-project-coordinator-anticipatory-action-tanzania-2026",
+    "title": "Technical Project Coordinator, Anticipatory Action & Disaster Preparedness (SC-9)",
+    "organization": "World Food Programme (WFP), Tanzania",
+    "type": "job",
+    "location": "Dar es Salaam, Tanzania, travel to Kigoma/Katavi/Rukwa/Dodoma",
+    "region": "Africa",
+    "eligibility": "No nationality restriction stated; master's Environmental Science/DRM/Climate/Hydrology or first degree plus 2 years.",
+    "deadline": "2026-12-16",
+    "url": "https://jobafrica.ng/jobs/38688-technical-project-coordinator-anticipatory-action-disaster-preparedness-wfp",
+    "source": "JobAfrica (full WFP advert)",
+    "funding": "Paid SC-9, 12 months",
+    "experience": "Mid-level 3-5 years",
+    "score": 92,
+    "summary": "Coordinate DG ECHO anticipatory action for flood-exposed Lake Tanganyika communities, including flood forecasting, river/lake monitoring and trigger development with water authorities.",
+    "tags": [
+      "flood forecasting",
+      "early warning",
+      "climate",
+      "hydrology"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
+  },
+  {
+    "id": "unfccc-intern-adaptation-wim-excom-remote-2026",
+    "title": "Intern - Adaptation Division, Response Subdivision, WIM ExCom Workstream",
+    "organization": "UNFCCC (United Nations Climate Change)",
+    "type": "internship",
+    "location": "Remote",
+    "region": "Remote",
+    "eligibility": "Enrolled in or completed within 12 months a graduate programme or final year Bachelor's; no nationality restriction; own computer/internet.",
+    "deadline": "2026-12-18",
+    "url": "https://unfccc.int/secretariat/employment/recruitment",
+    "source": "UNFCCC recruitment (official, 26/Intern33)",
+    "funding": "Unpaid",
+    "experience": "Student / recent graduate, 6 openings",
+    "score": 92,
+    "summary": "Six remote internships supporting climate loss and damage, Warsaw International Mechanism, adaptation planning and stakeholder engagement, 3-6 months from January 2027. No fee.",
+    "tags": [
+      "climate adaptation",
+      "loss and damage",
+      "remote",
+      "UNFCCC"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
   },
   {
     "deadline": "2027-01-03",
@@ -571,6 +745,54 @@
     "verified_date": "2026-12-03"
   },
   {
+    "id": "totalenergies-hse-intern-renewables-cape-town-2026",
+    "title": "HSE Intern - Renewables (Cape Town)",
+    "organization": "TotalEnergies Renewables Southern Africa",
+    "type": "internship",
+    "location": "Cape Town, South Africa",
+    "region": "Africa",
+    "eligibility": "Recent graduates Bachelor's/Diploma in OHS, Environmental Management/Health, Safety Management or related; no formal work experience required; no citizenship or existing SA work-rights requirement stated.",
+    "deadline": null,
+    "url": "https://jobs.totalenergies.com/en_US/careers/JobDetail/HSE-Intern-Renewables-Cape-Town/86198",
+    "source": "TotalEnergies careers (official)",
+    "funding": "Unknown (not stated)",
+    "experience": "Entry-level / recent graduate",
+    "score": 90,
+    "summary": "Rolling HSE internship across renewable-energy project development, construction and operations: inspections, contractor HSE, risk assessment and environmental management. Whole official advert checked, no solar or PV content.",
+    "tags": [
+      "HSE",
+      "renewable energy",
+      "environmental management",
+      "South Africa"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
+  },
+  {
+    "id": "deloitte-africa-talent-sustainability-graduate-programme-2026",
+    "title": "Africa Talent by Deloitte - Sustainability Graduate Programme 2026 (Johannesburg, 6 Months Contract)",
+    "organization": "Deloitte (Africa Talent by Deloitte)",
+    "type": "internship",
+    "location": "Johannesburg, South Africa",
+    "region": "Africa",
+    "eligibility": "Completing/completed Bachelor's in environmental sciences, engineering or sustainability, under 6 months experience; Africa Talent recruits across Sub-Saharan Africa, no single-citizenship requirement stated.",
+    "deadline": null,
+    "url": "https://jobs.smartrecruiters.com/Deloitte6/744000071532835-africa-talent-by-deloitte-sustainability-graduate-programme-2026-jhb-6-months-contract",
+    "source": "SmartRecruiters (Deloitte employer posting)",
+    "funding": "Unknown, 6-month contract",
+    "experience": "Entry-level graduate",
+    "score": 89,
+    "summary": "Rolling six-month sustainability graduate contract: client projects, research and assurance for CSRD/ESG compliance, possible junior consultant conversion. Deloitte states no recruitment fees.",
+    "tags": [
+      "sustainability",
+      "ESG",
+      "graduate",
+      "Africa"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
+  },
+  {
     "id": "wash-specialist-p3-unicef-malawi",
     "title": "WASH Specialist (P-3), Lilongwe, Malawi",
     "organization": "UNICEF Malawi (ESARO)",
@@ -594,6 +816,29 @@
     ],
     "manual": true,
     "verified_date": "2026-12-10"
+  },
+  {
+    "id": "hrd-gender-climate-community-development-officer-nigeria-2026",
+    "title": "Gender, Climate and Community Development Officer",
+    "organization": "HRD Solutions",
+    "type": "job",
+    "location": "Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Bachelor's Gender/Environmental/Development Studies or related; relevant gender, climate or community experience.",
+    "deadline": "2026-12-16",
+    "url": "https://www.ngocareerlink.com/jobs/gender-climate-and-community-development-officer",
+    "source": "NGO Career Link (full advert)",
+    "funding": "Paid",
+    "experience": "Entry to mid-level",
+    "score": 88,
+    "summary": "Integrate gender, climate resilience and community participation into development programmes, including climate adaptation and sustainable agriculture. No solar component.",
+    "tags": [
+      "climate adaptation",
+      "gender",
+      "Nigeria"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
   },
   {
     "id": "wasop-pillar-3-phd-scholarships-west-africa",
@@ -699,6 +944,32 @@
     "verified_date": "2026-12-10"
   },
   {
+    "id": "ess-es-intern-gabon-2026",
+    "title": "E&S Intern (Gabon)",
+    "organization": "ESS (Environmental & Social Sustainability)",
+    "type": "internship",
+    "location": "Gabon (project areas)",
+    "region": "Africa",
+    "eligibility": "Bachelor's or final-year student in Environmental Science, Social Sciences, Sustainability or related; good French required, English an advantage; Gabonese context a plus, not a citizenship requirement.",
+    "deadline": null,
+    "url": "https://builtin.com/job/e-s-intern/12225862",
+    "source": "Built In",
+    "funding": "Unknown",
+    "experience": "Student / recent graduate",
+    "score": 88,
+    "summary": "Rolling environmental and social internship: baseline data, ESMP compliance, stakeholder engagement and environmental monitoring of water, waste and biodiversity to IFC standards. Distinct from the board's HSEC Intern (different posting, Gabon project-based, French-led).",
+    "tags": [
+      "ESG",
+      "Gabon",
+      "French",
+      "ESMP",
+      "water",
+      "waste"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
+  },
+  {
     "id": "technical-lead-engineering-econation-recycling-limited",
     "title": "Technical Lead - Engineering",
     "organization": "EcoNation Recycling Limited",
@@ -721,6 +992,30 @@
     ],
     "manual": true,
     "verified_date": "2026-12-10"
+  },
+  {
+    "id": "circular-innovation-lab-circular-economy-research-intern-remote-2026",
+    "title": "Circular Economy Research Internship - UN & EU Horizon Europe Projects (Remote)",
+    "organization": "Circular Innovation Lab ApS",
+    "type": "internship",
+    "location": "Fully remote",
+    "region": "Remote",
+    "eligibility": "Students/early-career in sustainability, environmental science, economics, policy, law or engineering; strong English; no nationality/EU-residence restriction stated.",
+    "deadline": null,
+    "url": "https://thehub.io/jobs/6a4969bd802ebccfe84e49cd",
+    "source": "The Hub",
+    "funding": "Unpaid",
+    "experience": "Student / early career",
+    "score": 86,
+    "summary": "Rolling 6-month remote research internship for a UN circular economy project and BELOOP Horizon Europe work package. December 2026 or January 2027 start, no fee.",
+    "tags": [
+      "circular economy",
+      "sustainability",
+      "remote",
+      "waste"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
   },
   {
     "deadline": "2026-12-17",
@@ -774,6 +1069,31 @@
     "verified_date": "2026-11-19"
   },
   {
+    "id": "quality-compliance-intern-health-safety-jsk-2026",
+    "title": "Quality Compliance Intern (Health and Safety)",
+    "organization": "JSK Consulting Group (JSK Recruitment Edge, for a telecommunications client)",
+    "type": "internship",
+    "location": "Victoria Island, Lagos, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Recent graduates with Bachelor's degree or HND in Civil, Electrical, Mechanical, Electronics or Telecommunications Engineering, Occupational Health and Safety, Environmental Science or related discipline; 1-2 years relevant experience an advantage; must support site work in Lagos. No nationality restriction stated.",
+    "deadline": null,
+    "url": "https://www.myjobmag.com/job/quality-compliance-intern-health-and-safety-jsk-consulting-group",
+    "source": "MyJobMag",
+    "funding": "Paid: NGN 200,000-300,000/month stated on MyJobMag; 6 months",
+    "experience": "Entry level / recent graduate; 1-2 years an advantage",
+    "score": 85,
+    "summary": "Six-month health, safety and environmental internship supporting safety inspections, hazard identification, risk assessments, HSE reporting, toolbox talks and PPE monitoring across offices and telecommunications project sites. Posted 10 Dec 2026; MyJobMag expiry not specified, so deadline is rolling/not stated in the full advert opened.",
+    "tags": [
+      "HSE",
+      "environmental",
+      "health and safety",
+      "internship",
+      "Lagos"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
+  },
+  {
     "id": "environmental-health-officer-jos-university-teaching-hospital-juth",
     "title": "Environmental Health Officer",
     "organization": "Jos University Teaching Hospital (JUTH)",
@@ -821,6 +1141,31 @@
     "type": "internship",
     "url": "https://startup.jobs/internships-biogas-host-group-6251013",
     "verified_date": "2026-11-23"
+  },
+  {
+    "id": "partners-innovation-senior-green-hydrogen-expert-2026",
+    "title": "Senior Green Hydrogen Expert - Sub-Saharan Africa",
+    "organization": "Partners for Innovation (GET.invest Finance Catalyst)",
+    "type": "job",
+    "location": "Sub-Saharan Africa based, no requirement to be based in Kenya",
+    "region": "Africa",
+    "eligibility": "Open to candidates based across Sub-Saharan Africa; master's equivalent; at least 15 years energy/infrastructure including 5 years green hydrogen/PtX, at least 10 years in sub-Saharan Africa; English C2. Apply by email quoting Green Hydrogen Expert before 14 Dec 2026 17:00 CET (17:00 WAT).",
+    "deadline": "2026-12-14",
+    "url": "https://www.linkedin.com/jobs/view/4494105238/",
+    "source": "LinkedIn full advert (employer posting)",
+    "funding": "Paid contract, 4-8 days/month, monthly against timesheets",
+    "experience": "Senior, 15+ years",
+    "score": 82,
+    "summary": "Senior transaction advice on green hydrogen and Power-to-X mandates under GET.invest Finance Catalyst, covering export hubs, industrial decarbonisation, e-fuels, storage and related water infrastructure. Non-solar energy transition role closing today 14 December 2026 at 17:00 CET.",
+    "tags": [
+      "green hydrogen",
+      "energy transition",
+      "PtX",
+      "Africa",
+      "senior"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
   },
   {
     "id": "waste-management-recycling-manager-global-linkers-limited-recruiting-for-a-growi",
@@ -1610,6 +1955,31 @@
     ],
     "manual": true,
     "verified_date": "2026-11-26"
+  },
+  {
+    "id": "sv-ned-nysc-graduate-programme-hse-stream-2026",
+    "title": "NYSC Graduate Programme 2026/27 - HSE & Regulatory Compliance stream (HSE Officer Trainee)",
+    "organization": "SV-NED Group (SV-NED Energy Ltd)",
+    "type": "graduate-trainee",
+    "location": "Lagos, Abuja or Nasarawa, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "RESTRICTED: NYSC certificate 2022-2026 or currently serving corps member only; minimum Second Class Lower (2:2) or HND Lower Credit; course must match department - for HSE stream: Environmental Science, Safety, Chemical Engineering or Industrial Chemistry; willing to work in Lagos, Abuja or Nasarawa. Application free, no fee at any stage.",
+    "deadline": "2026-12-14",
+    "url": "https://careers.svnedgroup.com/",
+    "source": "SV-NED Group careers (official)",
+    "funding": "Stipend: monthly allowance during 12-week training; amount not stated",
+    "experience": "Entry level graduate trainee",
+    "score": 65,
+    "summary": "Official advert closing today 14 Dec 2026 (extended). Ten-department NYSC graduate programme; the on-field stream is HSE & Regulatory Compliance with HSE Officer Trainee and Compliance Associate entry roles. 12 weeks training three days a week with FIIRO and NASENI, co-certification and possible placement. Other departments are off-field, apply only to the matching HSE stream.",
+    "tags": [
+      "HSE",
+      "environmental science",
+      "NYSC",
+      "graduate trainee",
+      "CNG"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-14"
   },
   {
     "id": "imsoglo-erasmus-mundus-msc",
