@@ -27,6 +27,30 @@
     "verified_date": "2026-12-07"
   },
   {
+    "id": "cmcc-early-career-researcher-coastal-hazard-nigeria-remote-2026",
+    "title": "Early Career Researcher - Environmental Scientist - Coastal Hazard (cod. 12859)",
+    "organization": "CMCC Foundation (Euro-Mediterranean Center on Climate Change)",
+    "type": "job",
+    "location": "Full remote, based in Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Must be based in Nigeria; advanced degree in coastal, marine or climate science; coastal observing/modelling and hazard data experience; English proficiency",
+    "deadline": "2026-12-31",
+    "url": "https://cmccfoundation.applytojob.com/apply/jobs/details/IQkYZFS7w0",
+    "source": "CMCC Foundation careers (official)",
+    "funding": "Paid, EUR 8,000-10,000 gross/year, 12 months",
+    "experience": "Early career",
+    "score": 100,
+    "summary": "Leads BEACONSplus pilot in Nigeria: coastal hazard/vulnerability assessment, shoreline erosion mapping, nature-based solutions, fully remote from Nigeria.",
+    "tags": [
+      "coastal hazard",
+      "climate adaptation",
+      "Nigeria",
+      "remote"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
+  },
+  {
     "id": "msc-waves-erasmus-mundus",
     "title": "Erasmus Mundus Joint Master - MSc WAVES (Water Vulnerability Engineering in Spatial Sciences)",
     "organization": "Erasmus Mundus Joint Master - MSc WAVES (University of Twente, University of Padova, University of Ljubljana)",
@@ -228,6 +252,31 @@
     "verified_date": "2026-12-07"
   },
   {
+    "id": "eta-remote-internship-programme-2027",
+    "title": "Energy Transition Africa (ETA) Remote Internship Programme 2027",
+    "organization": "Energy Transition Africa (ETA)",
+    "type": "internship",
+    "location": "Remote, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Nigerian nationals residing in Nigeria, first degree, no more than 2 years full-time experience; ~20 hrs/week, 6 months from 1 Feb 2027; no fee",
+    "deadline": "2027-01-10",
+    "url": "https://jobs.smartyacad.com/energy-transition-africa-eta-remote-internship-programme-2027/",
+    "source": "Dixcover Hub (full advert)",
+    "funding": "Stipend (internship allowance)",
+    "experience": "Entry level / recent graduate",
+    "score": 95,
+    "summary": "Six-month part-time remote internship in clean-energy transition research/policy or communications across African electricity markets. Non-solar.",
+    "tags": [
+      "energy transition",
+      "clean energy",
+      "climate",
+      "remote",
+      "Nigeria"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
+  },
+  {
     "id": "gem-erasmus-mundus-scholarship-geo-information-earth-observation",
     "title": "GEM Erasmus Mundus Scholarship (MSc Geo-Information Science and Earth Observation for Environmental Modelling and Management)",
     "organization": "GEM Consortium: University of Twente ITC, Lund University, UCLouvain, University of Tartu",
@@ -304,6 +353,30 @@
     ],
     "manual": true,
     "verified_date": "2026-12-14"
+  },
+  {
+    "id": "global-challenges-for-water-in-agriculture-wapor",
+    "title": "Global Challenges for Water in Agriculture (WaPOR)",
+    "organization": "FAO with IHE Delft Institute for Water Education",
+    "type": "course",
+    "location": "Online",
+    "region": "Global",
+    "eligibility": "Young/mid-career professionals; basic Python recommended",
+    "deadline": null,
+    "url": "https://www.fao.org/in-action/remote-sensing-for-water-productivity/news-and-events/news/news-detail/new-online-course-explores-global-water-challenges-in-agriculture-using-wapor-data/en",
+    "source": "FAO",
+    "funding": "Free, including certificate",
+    "experience": "Beginner to intermediate",
+    "score": 95,
+    "summary": "Self-paced, year-round, about 40 hours using WaPOR data for water challenges in agriculture. Participation free, enrol any time, certificate on completion.",
+    "tags": [
+      "WaPOR",
+      "remote sensing",
+      "water productivity",
+      "certificate"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
   },
   {
     "id": "hsec-intern-environmental-social-ess-africa",
@@ -406,6 +479,78 @@
     "type": "scholarship",
     "url": "https://www.floodriskmaster.org/scholarships",
     "verified_date": "2026-11-06"
+  },
+  {
+    "id": "climate-curve-constellations-fellowship-spring-2027",
+    "title": "Climate Curve Constellations Fellowship, Spring 2027",
+    "organization": "Climate Curve",
+    "type": "fellowship",
+    "location": "Remote, worldwide",
+    "region": "Remote",
+    "eligibility": "Students and recent graduates worldwide (degree within past 2 years typical), except US-sanctioned countries; choose a non-solar host placement; 12-14 weeks remote",
+    "deadline": "2027-01-03",
+    "url": "https://vacancybridge.com/fellowships/climate-curve-constellations/",
+    "source": "VacancyBridge full listing, cross-checked official Climate Curve FAQ",
+    "funding": "US$1,000 stipend on completion",
+    "experience": "Student / recent graduate",
+    "score": 92,
+    "summary": "Remote climate fellowship placements with host organisations in research, sustainability, waste/circular economy, biochar/anaerobic digestion and climate data.",
+    "tags": [
+      "climate",
+      "sustainability",
+      "fellowship",
+      "remote"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
+  },
+  {
+    "id": "grenfin-erasmus-mundus-joint-master-in-greening-energy-market-and-finance-2027-2",
+    "title": "GrEnFIn Erasmus Mundus Joint Master in Greening Energy Market and Finance 2027-2028",
+    "organization": "University of Bologna / LMU Munich / Université Paris Dauphine-PSL",
+    "type": "scholarship",
+    "location": "Italy, Germany, France",
+    "region": "Global",
+    "eligibility": "EU and non-EU candidates; first degree in mathematics, physics, economics, statistics, IT or engineering; English B2",
+    "deadline": "2027-01-07",
+    "url": "https://greening-energy-market-finance-emjm.eu/news/call-for-applications-2027-2028",
+    "source": "Official programme page",
+    "funding": "Fully funded Erasmus Mundus scholarship: tuition plus monthly allowance",
+    "experience": "Student / recent graduate",
+    "score": 92,
+    "summary": "Two-year Erasmus Mundus master in sustainable energy markets and finance, open to non-EU applicants until 7 Jan 2027 11:00 CET. Scholarships cover tuition and a monthly allowance; no application fee stated.",
+    "tags": [
+      "energy",
+      "climate",
+      "Erasmus Mundus",
+      "fully funded"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
+  },
+  {
+    "id": "unicef-wash-specialist-safe-sustainable-water-p4-nairobi-2026",
+    "title": "WASH Specialist (Safe and Sustainable Water), P-4",
+    "organization": "UNICEF, Global Programme Division",
+    "type": "job",
+    "location": "Nairobi, Kenya",
+    "region": "Africa",
+    "eligibility": "All nationalities; master's in environmental/water engineering, water resources, hydrology or related; closes TODAY 17 Dec 23:55 EAT / 21:55 WAT",
+    "deadline": "2026-12-17",
+    "url": "https://careers.pageuppeople.com/671/ci/en-us/job/597347",
+    "source": "UNICEF Careers (official, job 597347)",
+    "funding": "Paid, fixed-term P-4",
+    "experience": "Senior, 8+ years WASH",
+    "score": 90,
+    "summary": "Technical lead supporting UNICEF offices on safe, sustainable, climate-resilient water services.",
+    "tags": [
+      "WASH",
+      "water supply",
+      "climate resilience",
+      "UNICEF"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
   },
   {
     "deadline": "2026-12-21",
@@ -662,6 +807,30 @@
     "verified_date": "2026-12-14"
   },
   {
+    "id": "ccsz-gis-intern-zambia-2026",
+    "title": "GIS Intern (3 Months)",
+    "organization": "Community Climate Solutions Zambia Limited",
+    "type": "internship",
+    "location": "Lusaka, Zambia (on-site)",
+    "region": "Africa",
+    "eligibility": "Recent graduate, bachelor's in Geography, Environmental Science, Data Science or related; no nationality restriction stated; visa/relocation not stated",
+    "deadline": "2026-12-20",
+    "url": "https://www.greatzambiajobs.com/jobs/job-detail/job-gis-intern-internship---3-months-internshipopportunities-job-at-community-climate-solutions-zambia-limited-117567",
+    "source": "Great Zambia Jobs (full advert)",
+    "funding": "Not stated",
+    "experience": "Entry level",
+    "score": 88,
+    "summary": "GIS intern mapping households, project areas and community forest zones, processing satellite/GPS data for climate projects.",
+    "tags": [
+      "GIS",
+      "climate",
+      "environment",
+      "Zambia"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
+  },
+  {
     "id": "wasop-pillar-3-phd-scholarships-west-africa",
     "title": "WASOP Pillar 3 PhD Scholarships (West Africa Sustainable Ocean Programme)",
     "organization": "European Union Global Gateway (coordinated by IUCN, implemented by Ucoopia)",
@@ -791,6 +960,30 @@
     "verified_date": "2026-12-14"
   },
   {
+    "id": "fao-irrigation-rural-infrastructure-engineer-p4-rome-2026",
+    "title": "Irrigation and Rural Infrastructure Engineer, P-4",
+    "organization": "FAO Investment Centre (West and Central Africa Service)",
+    "type": "job",
+    "location": "Rome, Italy (serving West and Central Africa)",
+    "region": "Global",
+    "eligibility": "International; master's irrigation/agricultural water; English proficiency C plus second FAO language intermediate B; closes TODAY 17 Dec 23:59 Rome",
+    "deadline": "2026-12-17",
+    "url": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602357",
+    "source": "FAO Jobs (official, vacancy 2602357)",
+    "funding": "Paid, fixed-term 2 years P-4",
+    "experience": "Senior, 7+ years",
+    "score": 86,
+    "summary": "Designs/supervises irrigation, drainage and rural infrastructure investments across West and Central Africa.",
+    "tags": [
+      "irrigation",
+      "drainage",
+      "water resources",
+      "FAO"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
+  },
+  {
     "id": "circular-innovation-lab-circular-economy-research-intern-remote-2026",
     "title": "Circular Economy Research Internship - UN & EU Horizon Europe Projects (Remote)",
     "organization": "Circular Innovation Lab ApS",
@@ -813,6 +1006,29 @@
     ],
     "manual": true,
     "verified_date": "2026-12-14"
+  },
+  {
+    "id": "milsat-geospatial-intern-nigeria",
+    "title": "Intern, Geospatial Team",
+    "organization": "Milsat Technologies",
+    "type": "internship",
+    "location": "Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Nigerian applicants pursuing/recently holding Bachelor's in GIS, Geography, Geoinformatics, Surveying or related; ArcGIS/QGIS familiarity. Advert live with Easy Apply 17 Dec, no deadline stated, confirm still open",
+    "deadline": null,
+    "url": "https://api.jobberman.com/listings/intern-pg8mnr",
+    "source": "Jobberman (full advert)",
+    "funding": "Not stated",
+    "experience": "Student / entry level",
+    "score": 86,
+    "summary": "Spatial data collection/cleaning, maps, geoportals and visualisations for government, infrastructure and public health projects.",
+    "tags": [
+      "GIS",
+      "geospatial",
+      "Nigeria"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
   },
   {
     "deadline": "2026-12-17",
@@ -838,6 +1054,31 @@
     "type": "graduate-trainee",
     "url": "https://www.hotnigerianjobs.com/hotjobs/998277/trainee-renewable-energy-technician-at-olak-techno.html",
     "verified_date": "2026-12-03"
+  },
+  {
+    "id": "fao-rne-internship-pool-2026",
+    "title": "Call for Expression of Interest - Internship Programme for Near East and North Africa (RNE)",
+    "organization": "Food and Agriculture Organization of the United Nations (FAO)",
+    "type": "internship",
+    "location": "Various locations, Near East and North Africa",
+    "region": "Africa",
+    "eligibility": "Nationals of FAO Members including Nigerians, aged 21-30, enrolled undergraduate/graduate or recent graduate in field relevant to FAO incl. water, environment, climate; 3-11 months pool",
+    "deadline": "2026-12-31",
+    "url": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2601984&lang=en&tz=GMT&tzname=UTC",
+    "source": "FAO official jobs portal vacancy 2601984",
+    "funding": "Monthly stipend if not sponsored",
+    "experience": "Student / recent graduate",
+    "score": 85,
+    "summary": "Regional internship pool for FAO RNE offices; assignment set by hiring office, relevant to water, environment and climate work.",
+    "tags": [
+      "water",
+      "environment",
+      "climate",
+      "FAO",
+      "North Africa"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
   },
   {
     "deadline": null,
@@ -915,6 +1156,30 @@
     "verified_date": "2026-12-10"
   },
   {
+    "id": "unfccc-capacity-building-intern-2027",
+    "title": "Intern - Means of Implementation Division, Capacity-building Unit (26/Intern40)",
+    "organization": "UNFCCC (United Nations Climate Change)",
+    "type": "internship",
+    "location": "Remote, worldwide",
+    "region": "Remote",
+    "eligibility": "Enrolled in or completed within 12 months final year Bachelor's or graduate programme; environmental sciences/development related preferred; own laptop/internet; 6 months, 2 openings",
+    "deadline": "2027-01-03",
+    "url": "https://unfccc.int/secretariat/employment/recruitment",
+    "source": "UNFCCC official recruitment page and full advert",
+    "funding": "Unpaid",
+    "experience": "Student / recent graduate",
+    "score": 84,
+    "summary": "Supports Paris Committee on Capacity-building, Durban Forum, Youth4Capacity and climate capacity-building research and events.",
+    "tags": [
+      "climate",
+      "capacity building",
+      "remote",
+      "UNFCCC"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
+  },
+  {
     "deadline": null,
     "eligibility": "Open to BSc/MSc students in Chemical Engineering, Mechanical Engineering or Sustainable Energy; no nationality restriction stated. Based in the Netherlands; no stipend stated on the posting, so funding is unknown.",
     "experience": "BSc or MSc student in Chemical Engineering, Mechanical Engineering or Sustainable Energy",
@@ -962,6 +1227,30 @@
     ],
     "manual": true,
     "verified_date": "2026-12-10"
+  },
+  {
+    "id": "unfccc-mitigation-data-intern-2026",
+    "title": "Intern - Mitigation Division, Data Service Unit",
+    "organization": "UNFCCC (United Nations Climate Change)",
+    "type": "internship",
+    "location": "Remote",
+    "region": "Remote",
+    "eligibility": "Enrolled in or completed within 12 months graduate programme or final year first degree; computer/data science, AI/ML or related; own laptop/internet",
+    "deadline": "2026-12-20",
+    "url": "https://www.impactpool.org/jobs/1251662",
+    "source": "Impactpool (full UNFCCC advert)",
+    "funding": "Unpaid",
+    "experience": "Student / recent graduate",
+    "score": 82,
+    "summary": "4-6 month remote internship applying LLM/ML tools to climate mitigation data, NDCs and reporting.",
+    "tags": [
+      "climate",
+      "mitigation",
+      "data",
+      "remote"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
   },
   {
     "deadline": "2026-12-31",
@@ -1220,6 +1509,54 @@
     "verified_date": "2026-12-10"
   },
   {
+    "id": "undp-lao-pdr-programme-knowledge-intern-2026",
+    "title": "Intern - Programme and Knowledge Management Support, NRM/CC/DRR Unit",
+    "organization": "UNDP Lao PDR",
+    "type": "internship",
+    "location": "Vientiane, Lao People's Democratic Republic (on-site)",
+    "region": "Global",
+    "eligibility": "International incl. Nigerians, no nationality restriction stated; enrolled/recent Bachelor's/Master's in Climate Change, Environmental Science or related; unpaid, intern covers travel/visa/living",
+    "deadline": "2026-12-21",
+    "url": "https://ingojobs.com/job/intern-programme-and-knowledge-management-support/",
+    "source": "INGO Jobs full advert, official UNDP vacancy 35350",
+    "funding": "Unpaid",
+    "experience": "Student / recent graduate",
+    "score": 76,
+    "summary": "6-month internship supporting Natural Resources Management, Climate Change and Disaster Risk Reduction programme work.",
+    "tags": [
+      "climate",
+      "environment",
+      "disaster risk reduction",
+      "UNDP"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
+  },
+  {
+    "id": "anrml-graduate-trainee-land-surveying-2026",
+    "title": "Graduate Engineer Trainee (Land Surveying)",
+    "organization": "African Natural Resources and Mines Limited (ANRML)",
+    "type": "graduate-trainee",
+    "location": "Gujeni, Kaduna State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Fresh graduates; Bachelor's/HND in Surveying and Geoinformatics, Geomatics or related; site travel required",
+    "deadline": "2026-12-25",
+    "url": "https://www.jobzilla.ng/jobs/graduate-engineer-trainee-land-surveying-at-african-natural-resources-and-mines-limited-364736",
+    "source": "Jobzilla Nigeria (full advert)",
+    "funding": "Not stated",
+    "experience": "Entry level / fresh graduate",
+    "score": 76,
+    "summary": "Practical training in land/engineering surveying, Total Station/GPS-GNSS, setting-out and survey data processing.",
+    "tags": [
+      "GIS",
+      "surveying",
+      "geoinformatics",
+      "Nigeria"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
+  },
+  {
     "deadline": null,
     "eligibility": "Open to everyone worldwide through a free IHE Delft OpenCourseWare account, year-round.",
     "experience": "Beginner",
@@ -1420,6 +1757,32 @@
     "type": "course",
     "url": "https://www.pok.polimi.it/course/view.php?id=203",
     "verified_date": "2026-11-23"
+  },
+  {
+    "id": "wateraid-bauchi-eoi-evaluation-2026-12-17",
+    "title": "Expression of Interest: DP World Bauchi End-of-Project Evaluation (Consultant/Firm)",
+    "organization": "WaterAid Nigeria",
+    "type": "job",
+    "location": "Bauchi State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Individual lead consultant with team or consulting firm; team leader needs a master's in public health, development studies, social sciences, economics, statistics, WASH or related field and at least 7 years leading evaluations, including WASH evaluations. No nationality restriction stated. No application fee stated.",
+    "deadline": "2026-12-17",
+    "url": "https://publicprocurement.org/wateraid-nigeria-expression-of-interest-dp-world-bauchi-end-of-project-evaluation/",
+    "source": "Public Procurement NG (full EOI text) full advert, opened 17 December 2026",
+    "funding": "Paid consultancy, maximum 20 days; financial proposal required, amount not stated.",
+    "experience": "Senior: at least 7 years evaluation experience for team leader.",
+    "score": 70,
+    "summary": "URGENT: closes 5:00 pm WAT today, Thu 17 Dec 2026. Independent end-of-project evaluation of the DP World-funded Increasing Access to Sustainable Climate Resilient WASH for Women in Bauchi State project (2023-2026), assessing relevance, effectiveness, value for money, impact and sustainability. Email technical and financial proposals, CVs, two sample reports and references to procurementng@wateraid.org with subject 'EOI - DP World Bauchi End-of-Project Evaluation'. No application fee stated.",
+    "tags": [
+      "wash",
+      "consultancy",
+      "evaluation",
+      "bauchi",
+      "climate-resilient",
+      "urgent"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
   },
   {
     "deadline": "2026-12-31",
