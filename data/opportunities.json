@@ -1,32 +1,5 @@
 [
   {
-    "id": "young-professional-officer-water-resources-management-fao-cairo",
-    "title": "Young Professional Officer (Water Resources Management), P-1",
-    "organization": "FAO, Regional Office for the Near East and North Africa (RNE)",
-    "type": "graduate-trainee",
-    "location": "Cairo, Egypt",
-    "region": "Africa",
-    "eligibility": "FAO Young Professionals Programme: nationals of non- and under-represented member countries, with priority to developing-country nationals; Nigerians can apply. Age 32 or younger at 31 December 2026. Master's in water resources, agricultural water management, irrigation, environmental sciences, natural resource management, or agricultural or civil engineering, plus 1 year of relevant experience. Working knowledge of English (level C) plus intermediate knowledge (level B) of another FAO language (Arabic, Chinese, French, Russian or Spanish) is required. Two-year fixed term.",
-    "deadline": "2026-12-22",
-    "url": "https://igojobs.org/jobs/young-professional-officer-water-resources-management-fao-5fffc32a",
-    "source": "FAO vacancy 2602416, via IGO Jobs (full advert)",
-    "funding": "Paid role (UN P-1 salary and benefits package)",
-    "experience": "Entry professional (1 year relevant experience)",
-    "score": 100,
-    "summary": "Early-career water post supporting FAO's Regional Water Scarcity Initiative: integrated water resources management, water allocation, accounting and productivity, groundwater, non-conventional water resources, the water-energy-food-ecosystems nexus, drought and climate resilience, and geospatial and Earth observation work.",
-    "tags": [
-      "water resources",
-      "IWRM",
-      "groundwater",
-      "young professionals",
-      "FAO",
-      "Cairo",
-      "entry level"
-    ],
-    "manual": true,
-    "verified_date": "2026-12-07"
-  },
-  {
     "id": "cmcc-early-career-researcher-coastal-hazard-nigeria-remote-2026",
     "title": "Early Career Researcher - Environmental Scientist - Coastal Hazard (cod. 12859)",
     "organization": "CMCC Foundation (Euro-Mediterranean Center on Climate Change)",
@@ -935,30 +908,6 @@
       "rolling"
     ],
     "region": "Nigeria",
-    "manual": true,
-    "verified_date": "2026-12-21"
-  },
-  {
-    "id": "imagine1day-wash-officer-ethiopia-2026",
-    "title": "WASH Officer",
-    "organization": "Imagine1day International Organization",
-    "type": "job",
-    "location": "Megale Woreda, Kilbeti Zone, Ethiopia",
-    "region": "Africa",
-    "eligibility": "Bachelor's water/hydraulic/civil engineering, environmental health or related; Afar Af and Amharic desirable; no nationality restriction stated",
-    "deadline": "2026-12-22",
-    "url": "https://www.ethiongojobs.com/wash-officer-vacancy-at-imagine1day-ethiopia/amp/",
-    "source": "Ethio NGO Jobs (full advert)",
-    "funding": "Paid",
-    "experience": "Mid-level, 3+ years WASH",
-    "score": 85,
-    "summary": "Six-month emergency WASH role: water supply, sanitation, hygiene, water quality, latrines, solid waste.",
-    "tags": [
-      "WASH",
-      "sanitation",
-      "water supply",
-      "Ethiopia"
-    ],
     "manual": true,
     "verified_date": "2026-12-21"
   },
@@ -2226,30 +2175,5 @@
     ],
     "manual": true,
     "verified_date": "2026-11-26"
-  },
-  {
-    "id": "green-rise-west-africa-fellowship-2027-acumen-academy",
-    "title": "Green RISE West Africa Fellowship 2027",
-    "organization": "Acumen Academy, in partnership with the Mastercard Foundation",
-    "type": "fellowship",
-    "location": "Nigeria (hybrid; in-person immersives in Nigeria and Kenya)",
-    "region": "Africa",
-    "eligibility": "Entrepreneurs based and operating in Nigeria, Ghana, Liberia, Sierra Leone or The Gambia, leading a green enterprise tackling climate challenges and poverty, with at least 5 full-time employees, at least 5 years' professional experience, and demonstrable traction creating work for young rural women and youth under 35. Info session 2 Dec 2026. For operating entrepreneurs, not students/recent graduates.",
-    "deadline": "2026-12-22",
-    "url": "https://fellowship.acumenacademy.org/green-rise-west-africa-fellowship",
-    "source": "Acumen Academy (official fellowship portal)",
-    "funding": "Fully funded (Acumen covers all programme-related costs; not a cash grant)",
-    "experience": "Senior (established entrepreneurs only, 5+ years)",
-    "score": 33,
-    "summary": "Six-month leadership and enterprise-development fellowship for founders of established green businesses in West Africa, tackling climate challenges and poverty while creating work for young rural women and youth.",
-    "tags": [
-      "fellowship",
-      "green enterprise",
-      "climate",
-      "entrepreneurship",
-      "West Africa"
-    ],
-    "manual": true,
-    "verified_date": "2026-11-30"
   }
 ]
