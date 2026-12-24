@@ -328,6 +328,81 @@
     "verified_date": "2026-12-17"
   },
   {
+    "id": "eh-infrastructure-officer-irc-sokoto",
+    "title": "EH Infrastructure Officer (Environmental Health / WASH)",
+    "organization": "International Rescue Committee (IRC)",
+    "type": "job",
+    "location": "Sokoto, Sokoto State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "BSc/HND in Civil, Electrical, Water Resources, Building or Mechanical Engineering, Hydrogeology, Geology or Geophysics; 3-5 years relevant WASH programme experience in low-income, hard-to-reach areas. Hausa and English required.",
+    "deadline": "2026-12-27",
+    "url": "https://ingojobs.com/job/eh-infrastructure-officer/",
+    "source": "INGO Jobs (full advert, IRC requisition JR00006521)",
+    "funding": "Paid role (salary not stated in the advert)",
+    "experience": "Mid level (3-5 years)",
+    "score": 94,
+    "summary": "Leads the hardware side of IRC water, sanitation and shelter work in Sokoto communities and IDP camps: designs, BOQs, tender documents, construction supervision and WASH committee training. Reports to the EH/WASH Manager.",
+    "tags": [
+      "WASH",
+      "environmental health",
+      "water infrastructure",
+      "sanitation",
+      "Sokoto",
+      "humanitarian"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "google-earth-engine-for-water-resources-management",
+    "title": "Google Earth Engine for Water Resources Management",
+    "organization": "Spatial Thoughts",
+    "type": "course",
+    "location": "Online",
+    "region": "Global",
+    "eligibility": "Intermediate; familiarity with remote sensing",
+    "deadline": null,
+    "url": "https://spatialthoughts.com/courses/gee-for-water-resources-management/",
+    "source": "Spatial Thoughts",
+    "funding": "Free; no certification",
+    "experience": "Beginner to intermediate",
+    "score": 94,
+    "summary": "27 hours of material, surface water mapping and water-resources workflows in Earth Engine, free to study at your own pace. No certification or mentoring.",
+    "tags": [
+      "Google Earth Engine",
+      "remote sensing",
+      "surface water",
+      "GIS"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "queen-elizabeth-commonwealth-scholarships-2027-28-cycle-1",
+    "title": "Queen Elizabeth Commonwealth Scholarships 2027-28 Cycle 1 (incl. MSc Integrated Catchment and Water Resources Management, Lesotho)",
+    "organization": "Association of Commonwealth Universities (ACU)",
+    "type": "scholarship",
+    "location": "Lesotho (water MSc); also Eswatini, Jamaica, Kenya, Uganda hosts",
+    "region": "Africa",
+    "eligibility": "Commonwealth citizens incl. Nigerians, minimum 2:1 undergraduate; study in a Commonwealth country other than your own; only listed courses eligible; submit both QECS and university admission applications",
+    "deadline": "2027-01-13",
+    "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships",
+    "source": "Official ACU page",
+    "funding": "Fully funded: tuition, living stipend, return flights, arrival allowance",
+    "experience": "Student / recent graduate",
+    "score": 93,
+    "summary": "Two-year fully funded master's in a low or middle-income Commonwealth country, Cycle 1 closing 13 January 2027 at 15:00 UTC. The water route is the MSc Integrated Catchment and Water Resources Management at the National University of Lesotho; other listed field courses include MSc Conservation Ecology (Eswatini). Apply for both the QECS scholarship and university admission.",
+    "tags": [
+      "water resources",
+      "catchment management",
+      "Commonwealth",
+      "fully funded",
+      "Africa"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
+  },
+  {
     "id": "hsec-intern-environmental-social-ess-africa",
     "title": "HSEC Intern (Environmental & Social)",
     "organization": "ESS (Environmental & Social Sustainability)",
@@ -378,6 +453,32 @@
     ],
     "manual": true,
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "waste-management-coordinator-ii-scruples-lagos",
+    "title": "Waste Management Coordinator II",
+    "organization": "Scruples Resource Limited (SRL)",
+    "type": "job",
+    "location": "Lagos, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Degree or diploma in Applied Sciences, Environmental Management or equivalent, with experience in environmental and/or waste management, contractor supervision and operation or monitoring of waste facilities and landfills.",
+    "deadline": "2026-12-29",
+    "url": "https://www.hotnigerianjobs.com/hotjobs/1008372/waste-management-coordinator-ii-at-scruples-resour.html",
+    "source": "Hot Nigerian Jobs (full advert)",
+    "funding": "Paid contract role (salary not stated in the advert)",
+    "experience": "Experienced (years not stated)",
+    "score": 92,
+    "summary": "Contract role overseeing planning, coordination and monitoring of solid and liquid waste management for upstream/downstream operations. Supervises third-party waste contractors and ensures compliance with waste handling, storage and disposal laws.",
+    "tags": [
+      "waste management",
+      "solid waste",
+      "liquid waste",
+      "landfill",
+      "environmental compliance",
+      "Lagos"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
   },
   {
     "deadline": "2027-01-03",
@@ -453,6 +554,31 @@
     ],
     "manual": true,
     "verified_date": "2026-12-17"
+  },
+  {
+    "id": "wash-officer-wazobia-humanitarian-foundation",
+    "title": "WASH Officer",
+    "organization": "Wazobia Humanitarian Foundation (WHF)",
+    "type": "job",
+    "location": "Borno, Yobe and Adamawa States, Nigeria (field travel)",
+    "region": "Nigeria",
+    "eligibility": "Bachelor's degree or HND in Water Resources, Civil or Environmental Engineering, Environmental Health, Public Health, Water and Sanitation, Hydrology or a related discipline; minimum 3 years relevant WASH or humanitarian/development experience.",
+    "deadline": "2026-12-28",
+    "url": "https://ngojobsite.com/wash-officer-at-wazobia-humanitarian-foundation-whf/",
+    "source": "NGOJobsite (full advert)",
+    "funding": "Paid role (salary not stated in the advert); recruitment is free",
+    "experience": "Mid level (minimum 3 years)",
+    "score": 90,
+    "summary": "WASH Officer supporting planning, implementation, supervision and monitoring of water supply, sanitation and hygiene activities across Borno, Yobe and Adamawa, including water point construction supervision and water quality monitoring.",
+    "tags": [
+      "WASH",
+      "water supply",
+      "sanitation",
+      "Borno",
+      "humanitarian"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
   },
   {
     "deadline": "2027-01-03",
@@ -686,6 +812,57 @@
     "verified_date": "2026-12-07"
   },
   {
+    "id": "water-engineer-zamfara-rural-water-supply",
+    "title": "Water Engineer (Directorate for Rural Water Supply)",
+    "organization": "Zamfara State Government",
+    "type": "job",
+    "location": "Zamfara State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Relevant bachelor's degree, HND, ND, diploma or recognised technical qualification, subject to the specific requirements of the post on the state recruitment portal. State recruitment; check the portal for any indigene requirement before applying.",
+    "deadline": "2026-12-31",
+    "url": "https://www.myjobmag.com/job/water-engineer-zamfara-state-government",
+    "source": "MyJobMag (full advert); Zamfara State E-Recruitment Portal",
+    "funding": "Paid role (salary not stated in the advert)",
+    "experience": "Entry level / not stated",
+    "score": 88,
+    "summary": "Full-time Water Engineer post in Zamfara State's Directorate for Rural Water Supply, part of an 18-position rural water supply recruitment. Applications are through the Zamfara State E-Recruitment Portal.",
+    "tags": [
+      "water engineer",
+      "rural water supply",
+      "state government",
+      "Zamfara",
+      "entry level"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "renaissance-internship-programme-2027",
+    "title": "2027 Renaissance Internship Programme (SIWES)",
+    "organization": "Renaissance Africa Energy Company Limited",
+    "type": "internship",
+    "location": "Nigeria (location not stated in advert)",
+    "region": "Nigeria",
+    "eligibility": "Nigerian citizens only; full-time undergraduate students in Nigeria or abroad with institutional SIWES/IT authorisation and CGPA 3.5 or above. Eligible fields include Engineering, Geosciences and Pure & Applied Sciences / Environmental Sciences.",
+    "deadline": "2027-01-17",
+    "url": "https://renaissanceafricacom.careers.flair.hr/positions/a2dTY000009LXevYAG",
+    "source": "Renaissance Africa Energy careers portal (official advert)",
+    "funding": "Not stated in the advert; no fee at any stage",
+    "experience": "Student (undergraduate SIWES)",
+    "score": 88,
+    "summary": "SIWES internship with an integrated Nigerian energy company, with practical assignments, mentorship and HSSE awareness across functional areas. Intakes start February, June and September 2027.",
+    "tags": [
+      "internship",
+      "SIWES",
+      "energy",
+      "environmental science",
+      "engineering",
+      "Nigeria"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
+  },
+  {
     "deadline": "2027-03-15",
     "eligibility": "Any nationality; must be academically admitted to IHE Delft's 12-month MSc in Water and Sustainable Development (tracks: Water and Health; Water, Food and Energy; Water Resources and Ecosystems Health; Water Hazards, Risks and Climate). The candidate must be nominated by a local Rotary Club in their home community, which submits the form, CV and admission letter. IHE Delft MSc admission must be secured by 1 March 2027.",
     "experience": "Bachelor's degree (Master's entry)",
@@ -814,6 +991,32 @@
     "verified_date": "2026-12-21"
   },
   {
+    "id": "internship-water-processing-water-circularity-danone-france-2027",
+    "title": "Internship - Water Processing & Water Circularity Engineer (Jan/Feb 2027 start)",
+    "organization": "Danone",
+    "type": "internship",
+    "location": "France (on-site)",
+    "region": "Global",
+    "eligibility": "Final-year engineering student in water, process or environmental engineering. No citizenship restriction stated in the posting; confirm French internship-convention and visa requirements before applying. Start January/February 2027.",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4489628622/",
+    "source": "LinkedIn Jobs (employer posting, full description)",
+    "funding": "Paid internship (EUR 1,300-1,500 per month as listed)",
+    "experience": "Student (final-year engineering)",
+    "score": 88,
+    "summary": "Water processing and water circularity internship on reuse projects, process optimisation and reducing water consumption in production. Rolling applications ahead of the January/February 2027 start.",
+    "tags": [
+      "water treatment",
+      "water reuse",
+      "circularity",
+      "process engineering",
+      "internship",
+      "france"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
+  },
+  {
     "id": "hydrometeorologist-mosra-delta-kogi",
     "title": "Hydrometeorologist",
     "organization": "Mosra Energy Limited",
@@ -838,6 +1041,33 @@
     ],
     "manual": true,
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "intern-sustainability-environment-medtech-europe-brussels-2027",
+    "title": "Intern Sustainability & Environment",
+    "organization": "MedTech Europe",
+    "type": "internship",
+    "location": "Brussels, Belgium (hybrid)",
+    "region": "Global",
+    "eligibility": "University degree (including Environmental Sciences), fluent English, eligible to work as a trainee in Belgium; diploma holders not linked to an internship programme. No EU-citizenship restriction stated in the posting; confirm trainee work eligibility before applying. One-year full-time internship; CV and motivation letter required.",
+    "deadline": "2027-01-04",
+    "url": "https://www.linkedin.com/jobs/view/4500149521/",
+    "source": "LinkedIn Jobs (employer posting, full description)",
+    "funding": "Paid internship (remunerated, plus lunch vouchers, internet/phone compensation and travel reimbursement; amount not stated)",
+    "experience": "Entry level (degree required, no experience specified)",
+    "score": 86,
+    "summary": "One-year sustainability and environment internship monitoring EU policy on circular economy, waste and product rules, clean energy and climate. Prepares briefings and policy summaries and supports the Sustainability and Environment team.",
+    "tags": [
+      "sustainability",
+      "environmental policy",
+      "circular economy",
+      "waste",
+      "climate",
+      "internship",
+      "brussels"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
   },
   {
     "id": "circular-innovation-lab-circular-economy-research-intern-remote-2026",
@@ -910,6 +1140,32 @@
     "region": "Nigeria",
     "manual": true,
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "shell-nigeria-siwes-internship-programme",
+    "title": "Student Industrial Training and Internship Programme (SIWES)",
+    "organization": "Shell Companies in Nigeria",
+    "type": "internship",
+    "location": "Nigeria (placement location not stated in advert)",
+    "region": "Nigeria",
+    "eligibility": "Nigerian citizens enrolled full-time in an undergraduate programme at a university or polytechnic in Nigeria, with school authorisation for industrial training. Minimum CGPA 3.5/5.0 (university) or 3.0/4.0 (polytechnic). Eligible courses include Engineering, Geosciences and Sciences (Pure Science and Environmental). No closing date published; rolling application.",
+    "deadline": null,
+    "url": "https://www.shell.com.ng/careers/students-and-graduates/student-industrial-training-and-internship-program.html",
+    "source": "Shell Nigeria (official programme page)",
+    "funding": "Not stated in the advert",
+    "experience": "Student (undergraduate SIWES)",
+    "score": 86,
+    "summary": "SIWES industrial training placement with Shell Companies in Nigeria for engineering, geoscience and environmental science students, working directly with experienced professionals. Apply online via the official programme page; only successful applicants are contacted.",
+    "tags": [
+      "internship",
+      "SIWES",
+      "engineering",
+      "environmental science",
+      "geosciences",
+      "Nigeria"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
   },
   {
     "id": "fao-rne-internship-pool-2026",
@@ -1037,6 +1293,30 @@
     "verified_date": "2026-12-17"
   },
   {
+    "id": "acep-nextgen-cohort12-2027",
+    "title": "Next Generation Resource Governance Leaders Program (NextGen) Cohort 12",
+    "organization": "Africa Centre for Energy Policy (ACEP)",
+    "type": "internship",
+    "location": "Accra, Ghana",
+    "region": "Africa",
+    "eligibility": "Young Africans aged up to 32; degree certificates, essay and reference required; stipend, accommodation and return ticket for international participants per programme reports, confirm on official page",
+    "deadline": "2027-01-18",
+    "url": "https://acep.africa/nextgen/apply",
+    "source": "ACEP official application page",
+    "funding": "Stipend (amount not stated)",
+    "experience": "Entry level / young professional",
+    "score": 84,
+    "summary": "Three-month energy and extractive resource governance, policy research and leadership internship for young Africans.",
+    "tags": [
+      "energy policy",
+      "resource governance",
+      "sustainability",
+      "Ghana"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
+  },
+  {
     "deadline": null,
     "eligibility": "Open to BSc/MSc students in Chemical Engineering, Mechanical Engineering or Sustainable Energy; no nationality restriction stated. Based in the Netherlands; no stipend stated on the posting, so funding is unknown.",
     "experience": "BSc or MSc student in Chemical Engineering, Mechanical Engineering or Sustainable Energy",
@@ -1060,6 +1340,31 @@
     "type": "internship",
     "url": "https://startup.jobs/internships-biogas-host-group-6251013",
     "verified_date": "2026-11-23"
+  },
+  {
+    "id": "undrr-early-warning-expert-uganda-2026",
+    "title": "Early Warning Expert - Uganda",
+    "organization": "United Nations Office for Disaster Risk Reduction (UNDRR)",
+    "type": "job",
+    "location": "Kampala, Uganda (home-based, duty station Nairobi)",
+    "region": "Africa",
+    "eligibility": "International consultancy; master's disaster risk reduction, meteorology, climatology, geomatics, hydrology or hydrogeology (or bachelor's +2 years); fluent English; 5+ years early warning",
+    "deadline": "2026-12-27",
+    "url": "https://ingojobs.com/job/early-warning-expert-uganda/",
+    "source": "INGO Jobs full advert, UN job ID 288719",
+    "funding": "Paid consultancy, 12 months",
+    "experience": "Senior, 5+ years early warning",
+    "score": 82,
+    "summary": "Supports Uganda impact-based Early Warning/Early Action system and Water at the Heart of Climate Action coordination; flood/hydrometeorological hazard assessment.",
+    "tags": [
+      "early warning",
+      "flood",
+      "hydrology",
+      "climate",
+      "Uganda"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
   },
   {
     "deadline": "2026-12-31",
@@ -1086,6 +1391,30 @@
     "type": "job",
     "url": "https://www.hotnigerianjobs.com/hotjobs/984060/recycling-officer-at-mirahub-limited-remote.html",
     "verified_date": "2026-11-23"
+  },
+  {
+    "id": "unfccc-adaptation-leg-nap-intern-2027",
+    "title": "Intern - Adaptation Division, LEG/NAP Unit (26/Intern44)",
+    "organization": "UNFCCC (United Nations Climate Change)",
+    "type": "internship",
+    "location": "Bonn, Germany (on-site, may continue remote)",
+    "region": "Global",
+    "eligibility": "Enrolled/completed within 12 months final-year Bachelor or graduate programme in environmental policy, international development or related; fluent English; German permit may limit on-site to 3 months; EUR 992/month stipend on-site only, travel/visa own",
+    "deadline": "2027-01-03",
+    "url": "https://unfccc.int/secretariat/employment/UserManagement/FileStorage/RCMEJYBLW6KD19Q8AHIUTOXSZ34FN5",
+    "source": "UNFCCC official full advert",
+    "funding": "Stipend EUR 992/month on-site",
+    "experience": "Student / recent graduate",
+    "score": 82,
+    "summary": "3-6 months, 3 openings: national adaptation plans and Least Developed Countries Expert Group research and knowledge products.",
+    "tags": [
+      "climate adaptation",
+      "NAP",
+      "climate",
+      "Germany"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
   },
   {
     "id": "unep-ecosystems-intern-nairobi-2027",
@@ -1163,6 +1492,31 @@
     "verified_date": "2026-11-19"
   },
   {
+    "id": "unep-environmental-affairs-intern-paris-plastics-2026",
+    "title": "Environmental Affairs Intern (Plastics Unit)",
+    "organization": "United Nations Environment Programme (UNEP)",
+    "type": "internship",
+    "location": "Paris, France (on-site)",
+    "region": "Global",
+    "eligibility": "International; environmental sciences/management, public policy or related; English required; unpaid, travel/visa/living own",
+    "deadline": "2026-12-30",
+    "url": "https://ingojobs.com/job/environmental-affairs-intern/",
+    "source": "INGO Jobs full advert, UN Job ID 290238",
+    "funding": "Unpaid",
+    "experience": "Student / recent graduate",
+    "score": 80,
+    "summary": "Six-month Plastics Unit internship on plastic pollution, GEF Plastic Reboot circular solutions, research and capacity-building.",
+    "tags": [
+      "environment",
+      "plastic pollution",
+      "circular economy",
+      "waste",
+      "France"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
+  },
+  {
     "deadline": "2026-12-31",
     "eligibility": "Nationals of FAO Member countries (Nigeria qualifies); enrolled in an undergraduate or graduate programme at a WHED-listed institution or a recent graduate; aged 21-30 (must not have turned 31 at internship start); working knowledge of at least one FAO language (English qualifies). General regional call: candidates specialise in a field relevant to FAO's mission (land and water, environment, natural resources and climate change are FAO fields) and placements are matched to hiring-office terms of reference. Prior FAO interns ineligible. Note: FAO's jobs portal was down for maintenance when checked on 3 Dec 2026; re-check the official vacancy page before applying.",
     "experience": "Student / recent graduate (no experience required)",
@@ -1212,6 +1566,30 @@
     ],
     "manual": true,
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "unfccc-adaptation-lcipp-intern-2027",
+    "title": "Intern - Adaptation Division, Vulnerability Subdivision, LCIPP Workstream (26/Intern43)",
+    "organization": "UNFCCC (United Nations Climate Change)",
+    "type": "internship",
+    "location": "Remote, worldwide",
+    "region": "Remote",
+    "eligibility": "Enrolled/completed within 12 months final-year Bachelor or graduate programme in climate change, sustainability, environmental studies or related; fluent English; unpaid",
+    "deadline": "2027-01-08",
+    "url": "https://unfccc.int/secretariat/employment/UserManagement/FileStorage/OTE1CIJ0P2X4UKGRW9N37YVBD6SM8Q",
+    "source": "UNFCCC official full advert",
+    "funding": "Unpaid",
+    "experience": "Student / recent graduate",
+    "score": 80,
+    "summary": "4-6 months, 3 openings: Local Communities and Indigenous Peoples Platform climate adaptation knowledge and outreach.",
+    "tags": [
+      "climate adaptation",
+      "sustainability",
+      "remote",
+      "UNFCCC"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
   },
   {
     "deadline": null,
