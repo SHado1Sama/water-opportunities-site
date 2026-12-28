@@ -51,31 +51,6 @@
     "verified_date": "2026-11-26"
   },
   {
-    "id": "hec-hms-training-usace",
-    "title": "Hydrologic Modeling with HEC-HMS",
-    "organization": "US Army Corps of Engineers, Hydrologic Engineering Center (HEC)",
-    "type": "course",
-    "location": "Online",
-    "region": "Global",
-    "eligibility": "Open to everyone worldwide; training material is published for individual instruction and may be used, copied and redistributed freely (attribute HEC as the source).",
-    "deadline": null,
-    "url": "https://www.hec.usace.army.mil/software/hec-hms/training.aspx",
-    "source": "USACE HEC official HEC-HMS training page",
-    "funding": "Free (no certificate)",
-    "experience": "Beginner to intermediate",
-    "score": 100,
-    "summary": "The official HEC-HMS training package from the software's own developers: full class material including YouTube videos, PowerPoints, workshop datasets and step-by-step instructions for precipitation-runoff modelling, plus an advanced-applications companion course. The authoritative free route into the hydrologic modelling tool behind flood and catchment work.",
-    "tags": [
-      "hec-hms",
-      "hydrologic modelling",
-      "flood modelling",
-      "course",
-      "free"
-    ],
-    "manual": true,
-    "verified_date": "2026-11-26"
-  },
-  {
     "id": "assistant-technical-officer-wash-konduga-fhi-360",
     "title": "Assistant Technical Officer - WASH (Konduga)",
     "organization": "FHI 360",
@@ -100,6 +75,31 @@
     ],
     "manual": true,
     "verified_date": "2026-11-30"
+  },
+  {
+    "id": "hec-hms-training-usace",
+    "title": "Hydrologic Modeling with HEC-HMS",
+    "organization": "US Army Corps of Engineers, Hydrologic Engineering Center (HEC)",
+    "type": "course",
+    "location": "Online",
+    "region": "Global",
+    "eligibility": "Open to everyone worldwide; training material is published for individual instruction and may be used, copied and redistributed freely (attribute HEC as the source).",
+    "deadline": null,
+    "url": "https://www.hec.usace.army.mil/software/hec-hms/training.aspx",
+    "source": "USACE HEC official HEC-HMS training page",
+    "funding": "Free (no certificate)",
+    "experience": "Beginner to intermediate",
+    "score": 100,
+    "summary": "The official HEC-HMS training package from the software's own developers: full class material including YouTube videos, PowerPoints, workshop datasets and step-by-step instructions for precipitation-runoff modelling, plus an advanced-applications companion course. The authoritative free route into the hydrologic modelling tool behind flood and catchment work.",
+    "tags": [
+      "hec-hms",
+      "hydrologic modelling",
+      "flood modelling",
+      "course",
+      "free"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-26"
   },
   {
     "id": "wastewater-treatment-operators-nautilus-nnec-rivers",
@@ -403,6 +403,31 @@
     "verified_date": "2026-12-24"
   },
   {
+    "id": "flood-hazard-and-exposure-mapping-unesco-open-learning",
+    "title": "Flood Hazard and Exposure Mapping",
+    "organization": "UNESCO Open Learning (UNESCO-IHP)",
+    "type": "course",
+    "location": "Online",
+    "region": "Global",
+    "eligibility": "Open enrolment; basic hydrology, hydraulics, geosciences or programming recommended; needs Python, QGIS and openLISEM for exercises",
+    "deadline": null,
+    "url": "https://openlearning.unesco.org/courses/course-v1:UNESCO+Hydro-Resilience_01+2025/about",
+    "source": "UNESCO Open Learning",
+    "funding": "Free, including certificate",
+    "experience": "Beginner to intermediate",
+    "score": 93,
+    "summary": "Self-paced, 4 modules: flood hazard and exposure mapping with QGIS, openLISEM and remote sensing, Mozambique case studies. Certificate on completion.",
+    "tags": [
+      "flood mapping",
+      "QGIS",
+      "openLISEM",
+      "hydrology",
+      "certificate"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-21"
+  },
+  {
     "id": "hsec-intern-environmental-social-ess-africa",
     "title": "HSEC Intern (Environmental & Social)",
     "organization": "ESS (Environmental & Social Sustainability)",
@@ -430,29 +455,54 @@
     "verified_date": "2026-12-07"
   },
   {
-    "id": "flood-hazard-and-exposure-mapping-unesco-open-learning",
-    "title": "Flood Hazard and Exposure Mapping",
-    "organization": "UNESCO Open Learning (UNESCO-IHP)",
+    "id": "urban-stormwater-management-in-a-changing-climate",
+    "title": "Urban Stormwater Management in a Changing Climate",
+    "organization": "Luleå University of Technology (LTU)",
     "type": "course",
     "location": "Online",
     "region": "Global",
-    "eligibility": "Open enrolment; basic hydrology, hydraulics, geosciences or programming recommended; needs Python, QGIS and openLISEM for exercises",
+    "eligibility": "Open to everyone, MOOC",
     "deadline": null,
-    "url": "https://openlearning.unesco.org/courses/course-v1:UNESCO+Hydro-Resilience_01+2025/about",
-    "source": "UNESCO Open Learning",
-    "funding": "Free, including certificate",
+    "url": "https://www.ltu.se/en/education/skills-development-for-professionals/search-moocs/mooc-urban-stormwater-management-in-a-changing-climate",
+    "source": "Lulea University of Technology (LTU) official MOOC page",
+    "funding": "Free of charge (stated on LTU MOOC page)",
     "experience": "Beginner to intermediate",
     "score": 93,
-    "summary": "Self-paced, 4 modules: flood hazard and exposure mapping with QGIS, openLISEM and remote sensing, Mozambique case studies. Certificate on completion.",
+    "summary": "Free 3-week self-paced MOOC on urban stormwater management under climate change: drainage, flooding and sustainable stormwater systems. Open to everyone, online.",
     "tags": [
-      "flood mapping",
-      "QGIS",
-      "openLISEM",
-      "hydrology",
+      "stormwater",
+      "urban drainage",
+      "flooding",
       "certificate"
     ],
     "manual": true,
-    "verified_date": "2026-12-21"
+    "verified_date": "2026-12-28"
+  },
+  {
+    "id": "wash-assistant-wazobia-humanitarian-foundation",
+    "title": "WASH Assistant",
+    "organization": "Wazobia Humanitarian Foundation (WHF)",
+    "type": "job",
+    "location": "Maiduguri, Jere and Mafa (Borno), Jakusko (Yobe), Michika and Madagali (Adamawa), Nigeria",
+    "region": "Nigeria",
+    "eligibility": "OND, NCE or equivalent in Environmental Health, Public Health, Water and Sanitation, Community Health, Civil Engineering, Social Sciences or a related field; 1-2 years relevant community WASH, hygiene promotion, public health or humanitarian experience.",
+    "deadline": "2026-12-28",
+    "url": "https://ngojobsite.com/wash-assistant-at-wazobia-humanitarian-foundation-whf/",
+    "source": "NGOJobsite (full advert)",
+    "funding": "Paid role (salary not stated in the advert); recruitment is free",
+    "experience": "Entry level (1-2 years)",
+    "score": 92,
+    "summary": "Entry-level WASH Assistant providing field support for water, sanitation and hygiene activities: community mobilisation, hygiene promotion, WASH material distribution, water point monitoring and documentation.",
+    "tags": [
+      "WASH",
+      "sanitation",
+      "hygiene promotion",
+      "Borno",
+      "entry level",
+      "humanitarian"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
   },
   {
     "id": "waste-management-coordinator-ii-scruples-lagos",
@@ -481,6 +531,30 @@
     "verified_date": "2026-12-24"
   },
   {
+    "id": "climate-curve-constellations-fellowship-spring-2027",
+    "title": "Climate Curve Constellations Fellowship, Spring 2027",
+    "organization": "Climate Curve",
+    "type": "fellowship",
+    "location": "Remote, worldwide",
+    "region": "Remote",
+    "eligibility": "Students and recent graduates worldwide (degree within past 2 years typical), except US-sanctioned countries; choose a non-solar host placement; 12-14 weeks remote",
+    "deadline": "2027-01-03",
+    "url": "https://vacancybridge.com/fellowships/climate-curve-constellations/",
+    "source": "VacancyBridge full listing, cross-checked official Climate Curve FAQ",
+    "funding": "US$1,000 stipend on completion",
+    "experience": "Student / recent graduate",
+    "score": 92,
+    "summary": "Remote climate fellowship placements with host organisations in research, sustainability, waste/circular economy, biochar/anaerobic digestion and climate data.",
+    "tags": [
+      "climate",
+      "sustainability",
+      "fellowship",
+      "remote"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
+  },
+  {
     "deadline": "2027-01-03",
     "eligibility": "Bachelor's degree in a relevant field (e.g. civil or environmental engineering, hydrology, geosciences, environmental sciences); Nigeria is a partner country, so the scholarship deadline is 3 January 2027. English test results can be uploaded until 1 February 2027.",
     "experience": "Student / recent graduate (Master's entry)",
@@ -506,30 +580,6 @@
     "type": "scholarship",
     "url": "https://www.floodriskmaster.org/scholarships",
     "verified_date": "2026-11-06"
-  },
-  {
-    "id": "climate-curve-constellations-fellowship-spring-2027",
-    "title": "Climate Curve Constellations Fellowship, Spring 2027",
-    "organization": "Climate Curve",
-    "type": "fellowship",
-    "location": "Remote, worldwide",
-    "region": "Remote",
-    "eligibility": "Students and recent graduates worldwide (degree within past 2 years typical), except US-sanctioned countries; choose a non-solar host placement; 12-14 weeks remote",
-    "deadline": "2027-01-03",
-    "url": "https://vacancybridge.com/fellowships/climate-curve-constellations/",
-    "source": "VacancyBridge full listing, cross-checked official Climate Curve FAQ",
-    "funding": "US$1,000 stipend on completion",
-    "experience": "Student / recent graduate",
-    "score": 92,
-    "summary": "Remote climate fellowship placements with host organisations in research, sustainability, waste/circular economy, biochar/anaerobic digestion and climate data.",
-    "tags": [
-      "climate",
-      "sustainability",
-      "fellowship",
-      "remote"
-    ],
-    "manual": true,
-    "verified_date": "2026-12-17"
   },
   {
     "id": "grenfin-erasmus-mundus-joint-master-in-greening-energy-market-and-finance-2027-2",
@@ -581,6 +631,83 @@
     "verified_date": "2026-12-24"
   },
   {
+    "id": "civil-water-engineer-zamfara-water-corporation",
+    "title": "Civil/Water Engineer (Zamfara State Water Corporation)",
+    "organization": "Zamfara State Government",
+    "type": "job",
+    "location": "Zamfara State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "BSc/HND holders in the relevant discipline are invited for the Civil/Water stream, subject to the specific requirements on the state recruitment portal, which may include professional registration (for example COREN) and NYSC status. State recruitment; check the portal for any indigene requirement before applying.",
+    "deadline": "2026-12-31",
+    "url": "https://www.myjobmag.com/job/civil-water-engineer-zamfara-state-government",
+    "source": "MyJobMag (full advert); Zamfara State E-Recruitment Portal",
+    "funding": "Paid role (salary not stated in the advert)",
+    "experience": "Entry level / not stated",
+    "score": 90,
+    "summary": "Full-time Civil/Water Engineer post in the Zamfara State Water Corporation's 25-position recruitment. Applications are through the Zamfara State E-Recruitment Portal, closing 31 December 2026 at 23:59 WAT.",
+    "tags": [
+      "civil engineer",
+      "water engineer",
+      "water corporation",
+      "state government",
+      "Zamfara"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
+  },
+  {
+    "id": "hydrologist-geologist-zamfara-rural-water-supply",
+    "title": "Hydrologist/Geologist (Directorate for Rural Water Supply)",
+    "organization": "Zamfara State Government",
+    "type": "job",
+    "location": "Zamfara State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Relevant bachelor's degree, HND, ND, diploma or recognised technical qualification, subject to the specific requirements of the post on the state recruitment portal. State recruitment; check the portal for any indigene requirement before applying.",
+    "deadline": "2026-12-31",
+    "url": "https://www.myjobmag.com/job/hydrologist-geologist-zamfara-state-government",
+    "source": "MyJobMag (full advert); Zamfara State E-Recruitment Portal",
+    "funding": "Paid role (salary not stated in the advert)",
+    "experience": "Entry level / not stated",
+    "score": 90,
+    "summary": "Full-time Hydrologist/Geologist post in Zamfara State's Directorate for Rural Water Supply, part of an 18-position rural water supply recruitment. Applications are through the Zamfara State E-Recruitment Portal.",
+    "tags": [
+      "hydrologist",
+      "geologist",
+      "rural water supply",
+      "state government",
+      "Zamfara"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
+  },
+  {
+    "id": "environmental-scientist-primecentric-lagos",
+    "title": "Environmental Scientist (2 Positions)",
+    "organization": "Primecentric Limited (PCL)",
+    "type": "job",
+    "location": "Anthony, Lagos, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Bachelor's degree in a relevant environmental or science-related discipline; 2-3 years experience in EIA, ESIA, environmental monitoring, due diligence and compliance reporting. NYSC discharge or exemption certificate required; applicants around Ikeja or Maryland preferred.",
+    "deadline": "2027-01-02",
+    "url": "https://www.profolio.ng/jobs/primecentric-limited/environmental-scientist-anthony",
+    "source": "Profolio (full advert)",
+    "funding": "Paid role, starting salary NGN 200,000/month plus field allowances and HMO",
+    "experience": "Entry to mid level (2-3 years)",
+    "score": 90,
+    "summary": "Two Environmental Scientist roles at a Lagos environmental, sustainability and safety consultancy: field sampling of air, noise, water and soil, compliance monitoring, audits, ESG data and technical reporting, with QGIS/ArcGIS work.",
+    "tags": [
+      "environmental scientist",
+      "EIA",
+      "ESIA",
+      "environmental monitoring",
+      "ESG",
+      "GIS",
+      "Lagos"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
+  },
+  {
     "deadline": "2027-01-03",
     "eligibility": "Bachelor's degree in civil or environmental engineering, geosciences, environmental sciences, geography, geology, natural resources or a related field. Partner-country deadline (which covers Nigeria) is 3 January 2027; programme countries close 7 February 2027.",
     "experience": "Student / recent graduate (Master's entry)",
@@ -605,6 +732,30 @@
     "type": "scholarship",
     "url": "http://scholarships.af/opportunity/emjmd-scholarships-for-groundwater-and-global-change/",
     "verified_date": "2026-11-06"
+  },
+  {
+    "id": "ect-one-health-erasmus-mundus-joint-master-in-environmental-contamination-and-to",
+    "title": "ECT+ One Health Erasmus Mundus Joint Master in Environmental Contamination and Toxicology 2027-2029",
+    "organization": "ECT+ One Health Consortium",
+    "type": "scholarship",
+    "location": "Spain, Norway, Portugal, France, Belgium",
+    "region": "Global",
+    "eligibility": "Bachelor's in geosciences, biosciences, health, chemistry, maths, physics or environmental sciences; Step 1 eligibility gate",
+    "deadline": "2027-01-15",
+    "url": "https://www.ectplus.eu/",
+    "source": "Official programme site",
+    "funding": "Fully funded Erasmus Mundus scholarship: participation costs plus monthly allowance",
+    "experience": "Student / recent graduate",
+    "score": 90,
+    "summary": "Step 1 eligibility closes 15 Jan 2027, scholarship Step 2 to 1 Mar 2027 for eligible applicants. Confirm chronogram inside official portal.",
+    "tags": [
+      "environment",
+      "water quality",
+      "toxicology",
+      "Erasmus Mundus"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
   },
   {
     "deadline": "2027-02-28",
@@ -660,57 +811,6 @@
   },
   {
     "deadline": null,
-    "eligibility": "Applicants must be from a National Agricultural Research Institute/organization (NARI/O), e.g. a national agricultural institute or national university; a Master's degree in Economics, Agricultural Economics, Development Economics or a related discipline; experience with qualitative and quantitative data collection and analysis (STATA, NVivo). Applications reviewed on a rolling basis.",
-    "experience": "Master's degree required; research experience",
-    "funding": "Monthly stipend for accommodation, transport and living expenses, plus medical insurance for the 4-month fellowship",
-    "id": "ilri-iwmi-research-fellowship-saaf-2026",
-    "location": "Nairobi, Kenya",
-    "manual": true,
-    "organization": "International Livestock Research Institute (ILRI) on behalf of the International Water Management Institute (IWMI)",
-    "region": "Africa",
-    "score": 90,
-    "source": "ILRI recruitment portal (official advert, reference RF/ILRI/IWMI_NRB/01/2026)",
-    "summary": "Four-month water research fellowship in Nairobi: assess the impacts of water bunds on household livelihoods and co-design gender-transformative approaches for scaling them in pastoral systems in Kajiado County, Kenya, plus fieldwork on the design and performance of irrigation water tariffs in selected irrigation schemes. Open to researchers from national agricultural research institutes and national universities; a Master's in economics or a related discipline is required. No application fee at any stage.",
-    "tags": [
-      "water management",
-      "irrigation",
-      "research",
-      "fellowship",
-      "kenya",
-      "africa"
-    ],
-    "title": "ILRI Research Fellowship: IWMI Sustainable Animal and Aquatic Foods (SAAF) Science Program (Water Management)",
-    "type": "fellowship",
-    "url": "https://ilri.simplicant.com/jobs/61928-ilri-research-fellowship-opportunity-international-water-management-institute-iwmi-sustainable-animal-and-aquatic-foods-saaf-science-program/detail",
-    "verified_date": "2026-11-19"
-  },
-  {
-    "deadline": null,
-    "eligibility": "OND in Environmental Engineering, Chemical Engineering, Water Resources Engineering, Environmental Science, Industrial Chemistry, Mechanical Engineering or a related discipline; 0-3 years in wastewater treatment operations; strong knowledge of biological, chemical and physical wastewater treatment processes and WWTP equipment. No closing date stated (posted 1 Dec 2026); apply promptly by CV email to the employer.",
-    "experience": "Entry level (0-3 years)",
-    "funding": "Not stated in the advert",
-    "id": "wastewater-treatment-officer-nautilus-rivers",
-    "location": "Rivers State, Nigeria",
-    "manual": true,
-    "organization": "Nautilus Nigeria Engineering and Construction Limited (NNEC)",
-    "region": "Nigeria",
-    "score": 90,
-    "source": "MyJobMag Nigeria (full advert)",
-    "summary": "Supervises and coordinates wastewater treatment plant operators and ensures treatment processes run to procedure and environmental standards so effluent meets required quality: monitors plant performance, coordinates shifts, reviews logbooks and operational data, develops SOPs and ensures health, safety and environmental compliance.",
-    "tags": [
-      "wastewater treatment",
-      "plant operations",
-      "environmental engineering",
-      "Rivers",
-      "entry-level"
-    ],
-    "title": "Wastewater Treatment Officer",
-    "type": "job",
-    "url": "https://www.myjobmag.com/job/wastewater-treatment-officer-nautilus-nigeria-engineering-and-construction-limited",
-    "verified_date": "2026-12-03"
-  },
-  {
-    "deadline": null,
     "eligibility": "Open to all international learners; aimed at river-modelling and flood-risk practitioners and students. Self-paced training materials hub (no certificate stated).",
     "experience": "Entry to intermediate",
     "funding": "Free course materials (no certificate stated)",
@@ -759,6 +859,57 @@
     ],
     "manual": true,
     "verified_date": "2026-12-14"
+  },
+  {
+    "deadline": null,
+    "eligibility": "Applicants must be from a National Agricultural Research Institute/organization (NARI/O), e.g. a national agricultural institute or national university; a Master's degree in Economics, Agricultural Economics, Development Economics or a related discipline; experience with qualitative and quantitative data collection and analysis (STATA, NVivo). Applications reviewed on a rolling basis.",
+    "experience": "Master's degree required; research experience",
+    "funding": "Monthly stipend for accommodation, transport and living expenses, plus medical insurance for the 4-month fellowship",
+    "id": "ilri-iwmi-research-fellowship-saaf-2026",
+    "location": "Nairobi, Kenya",
+    "manual": true,
+    "organization": "International Livestock Research Institute (ILRI) on behalf of the International Water Management Institute (IWMI)",
+    "region": "Africa",
+    "score": 90,
+    "source": "ILRI recruitment portal (official advert, reference RF/ILRI/IWMI_NRB/01/2026)",
+    "summary": "Four-month water research fellowship in Nairobi: assess the impacts of water bunds on household livelihoods and co-design gender-transformative approaches for scaling them in pastoral systems in Kajiado County, Kenya, plus fieldwork on the design and performance of irrigation water tariffs in selected irrigation schemes. Open to researchers from national agricultural research institutes and national universities; a Master's in economics or a related discipline is required. No application fee at any stage.",
+    "tags": [
+      "water management",
+      "irrigation",
+      "research",
+      "fellowship",
+      "kenya",
+      "africa"
+    ],
+    "title": "ILRI Research Fellowship: IWMI Sustainable Animal and Aquatic Foods (SAAF) Science Program (Water Management)",
+    "type": "fellowship",
+    "url": "https://ilri.simplicant.com/jobs/61928-ilri-research-fellowship-opportunity-international-water-management-institute-iwmi-sustainable-animal-and-aquatic-foods-saaf-science-program/detail",
+    "verified_date": "2026-11-19"
+  },
+  {
+    "deadline": null,
+    "eligibility": "OND in Environmental Engineering, Chemical Engineering, Water Resources Engineering, Environmental Science, Industrial Chemistry, Mechanical Engineering or a related discipline; 0-3 years in wastewater treatment operations; strong knowledge of biological, chemical and physical wastewater treatment processes and WWTP equipment. No closing date stated (posted 1 Dec 2026); apply promptly by CV email to the employer.",
+    "experience": "Entry level (0-3 years)",
+    "funding": "Not stated in the advert",
+    "id": "wastewater-treatment-officer-nautilus-rivers",
+    "location": "Rivers State, Nigeria",
+    "manual": true,
+    "organization": "Nautilus Nigeria Engineering and Construction Limited (NNEC)",
+    "region": "Nigeria",
+    "score": 90,
+    "source": "MyJobMag Nigeria (full advert)",
+    "summary": "Supervises and coordinates wastewater treatment plant operators and ensures treatment processes run to procedure and environmental standards so effluent meets required quality: monitors plant performance, coordinates shifts, reviews logbooks and operational data, develops SOPs and ensures health, safety and environmental compliance.",
+    "tags": [
+      "wastewater treatment",
+      "plant operations",
+      "environmental engineering",
+      "Rivers",
+      "entry-level"
+    ],
+    "title": "Wastewater Treatment Officer",
+    "type": "job",
+    "url": "https://www.myjobmag.com/job/wastewater-treatment-officer-nautilus-nigeria-engineering-and-construction-limited",
+    "verified_date": "2026-12-03"
   },
   {
     "id": "deloitte-africa-talent-sustainability-graduate-programme-2026",
@@ -889,30 +1040,6 @@
     "verified_date": "2026-11-23"
   },
   {
-    "id": "narim-process-operator-wtp-etp",
-    "title": "Process Operator (Water/Wastewater Treatment Plant Operator)",
-    "organization": "Narim Multiventures Nigeria Limited",
-    "type": "job",
-    "location": "Nigeria (city not stated in the advert)",
-    "region": "Nigeria",
-    "eligibility": "Minimum OND in Environmental Science, Chemical Engineering, Water Resources or a related field; minimum 2 years in wastewater treatment plant operations; wastewater treatment certification an advantage.",
-    "deadline": null,
-    "url": "https://www.jobberman.com/listings/process-operator-wtp-and-etp-2kgp5p",
-    "source": "Jobberman (full advert)",
-    "funding": "Not stated in the advert",
-    "experience": "Entry level (2 years wastewater treatment operations)",
-    "score": 88,
-    "summary": "Operates and monitors wastewater treatment plant equipment (pumps, valves, filters, control panels), runs routine lab tests, adjusts chemical dosing, and carries out preventive/corrective maintenance to meet discharge standards. Posted 23 Nov 2026, no closing date stated.",
-    "tags": [
-      "wastewater treatment",
-      "plant operator",
-      "water treatment",
-      "entry level"
-    ],
-    "manual": true,
-    "verified_date": "2026-11-26"
-  },
-  {
     "id": "climate-resilient-inclusive-wash-uts",
     "title": "Climate Resilient and Inclusive Water, Sanitation and Hygiene (WASH)",
     "organization": "University of Technology Sydney, Institute for Sustainable Futures (UTS-ISF)",
@@ -965,6 +1092,56 @@
     "verified_date": "2026-12-14"
   },
   {
+    "id": "internship-water-processing-water-circularity-danone-france-2027",
+    "title": "Internship - Water Processing & Water Circularity Engineer (Jan/Feb 2027 start)",
+    "organization": "Danone",
+    "type": "internship",
+    "location": "France (on-site)",
+    "region": "Global",
+    "eligibility": "Final-year engineering student in water, process or environmental engineering. No citizenship restriction stated in the posting; confirm French internship-convention and visa requirements before applying. Start January/February 2027.",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4489628622/",
+    "source": "LinkedIn Jobs (employer posting, full description)",
+    "funding": "Paid internship (EUR 1,300-1,500 per month as listed)",
+    "experience": "Student (final-year engineering)",
+    "score": 88,
+    "summary": "Water processing and water circularity internship on reuse projects, process optimisation and reducing water consumption in production. Rolling applications ahead of the January/February 2027 start.",
+    "tags": [
+      "water treatment",
+      "water reuse",
+      "circularity",
+      "process engineering",
+      "internship",
+      "france"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-24"
+  },
+  {
+    "id": "narim-process-operator-wtp-etp",
+    "title": "Process Operator (Water/Wastewater Treatment Plant Operator)",
+    "organization": "Narim Multiventures Nigeria Limited",
+    "type": "job",
+    "location": "Nigeria (city not stated in the advert)",
+    "region": "Nigeria",
+    "eligibility": "Minimum OND in Environmental Science, Chemical Engineering, Water Resources or a related field; minimum 2 years in wastewater treatment plant operations; wastewater treatment certification an advantage.",
+    "deadline": null,
+    "url": "https://www.jobberman.com/listings/process-operator-wtp-and-etp-2kgp5p",
+    "source": "Jobberman (full advert)",
+    "funding": "Not stated in the advert",
+    "experience": "Entry level (2 years wastewater treatment operations)",
+    "score": 88,
+    "summary": "Operates and monitors wastewater treatment plant equipment (pumps, valves, filters, control panels), runs routine lab tests, adjusts chemical dosing, and carries out preventive/corrective maintenance to meet discharge standards. Posted 23 Nov 2026, no closing date stated.",
+    "tags": [
+      "wastewater treatment",
+      "plant operator",
+      "water treatment",
+      "entry level"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-26"
+  },
+  {
     "id": "aidhealth-student-internship-wash-northern-nigeria",
     "title": "Student Internship (WASH and related fields)",
     "organization": "AIDHealth (Advancing Health for Humanitarian Support Initiatives)",
@@ -991,30 +1168,54 @@
     "verified_date": "2026-12-21"
   },
   {
-    "id": "internship-water-processing-water-circularity-danone-france-2027",
-    "title": "Internship - Water Processing & Water Circularity Engineer (Jan/Feb 2027 start)",
-    "organization": "Danone",
+    "id": "undergraduate-internship-onyx-geoservices-abeokuta",
+    "title": "Undergraduate Internship (SIWES / Industrial Training)",
+    "organization": "Onyx Geoservices Limited",
     "type": "internship",
-    "location": "France (on-site)",
-    "region": "Global",
-    "eligibility": "Final-year engineering student in water, process or environmental engineering. No citizenship restriction stated in the posting; confirm French internship-convention and visa requirements before applying. Start January/February 2027.",
+    "location": "Abeokuta, Ogun State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Undergraduates studying geology, applied geophysics, civil engineering, water resources engineering or a related subject. No closing date stated in the notice; application link checked 27 December 2026, confirm status on the employer site before applying.",
     "deadline": null,
-    "url": "https://www.linkedin.com/jobs/view/4489628622/",
-    "source": "LinkedIn Jobs (employer posting, full description)",
-    "funding": "Paid internship (EUR 1,300-1,500 per month as listed)",
-    "experience": "Student (final-year engineering)",
+    "url": "https://joblinknigeria.com/jobs/managed-9679",
+    "source": "JobLink Nigeria (employer notice checked 27 Dec 2026; apply via onyxgeoservices.com)",
+    "funding": "Not stated in the advert",
+    "experience": "Student (undergraduate SIWES)",
     "score": 88,
-    "summary": "Water processing and water circularity internship on reuse projects, process optimisation and reducing water consumption in production. Rolling applications ahead of the January/February 2027 start.",
+    "summary": "SIWES or industrial training placement with a borehole and water solutions company in Abeokuta: learn how teams survey water sources, supervise borehole drilling and test water. Select Undergraduate Internship in the application form.",
     "tags": [
-      "water treatment",
-      "water reuse",
-      "circularity",
-      "process engineering",
       "internship",
-      "france"
+      "SIWES",
+      "borehole",
+      "groundwater",
+      "water testing",
+      "Ogun"
     ],
     "manual": true,
-    "verified_date": "2026-12-24"
+    "verified_date": "2026-12-28"
+  },
+  {
+    "id": "tesla-water-utilities-engineering-internship-gigafactory-berlin",
+    "title": "Water and Utilities Engineering Internship (m/w/d) - Gigafactory Berlin-Brandenburg",
+    "organization": "Tesla Automation SE & Co. KG",
+    "type": "internship",
+    "location": "Grunheide (Mark), Germany (on-site)",
+    "region": "Global",
+    "eligibility": "Enrolled student in civil, environmental, mechanical engineering or similar; English required, German a plus; no citizenship restriction stated in LinkedIn posting; check Germany visa/relocation terms",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4504137069/",
+    "source": "LinkedIn Jobs (Tesla employer posting, full description read 28 Dec 2026)",
+    "funding": "Not stated in posting",
+    "experience": "Student",
+    "score": 88,
+    "summary": "Water supply, wastewater and utility systems design and operation support at Tesla Gigafactory Berlin-Brandenburg.",
+    "tags": [
+      "water utilities",
+      "wastewater",
+      "civil engineering",
+      "Germany"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
   },
   {
     "id": "hydrometeorologist-mosra-delta-kogi",
@@ -1070,6 +1271,31 @@
     "verified_date": "2026-12-24"
   },
   {
+    "id": "glf-community-action-intern-2027",
+    "title": "GLF Community & Action Program Intern (GLF Internship Program 2027)",
+    "organization": "Global Landscapes Forum (GLF) / Landscape Alliance (CIFOR-ICRAF)",
+    "type": "internship",
+    "location": "Home-based, preferably UTC+0 to UTC+3 (covers Nigeria)",
+    "region": "Remote",
+    "eligibility": "International; enrolled/recent (within 6 months) MSc environmental sciences/sustainable development or similar, or BSc plus 2 years relevant experience incl. voluntary; English; monthly stipend; cover letter must be own work, generative AI drafting disqualifies",
+    "deadline": "2027-01-10",
+    "url": "https://students.landscapealliance.org/opportunity/33",
+    "source": "Landscape Alliance / CIFOR-ICRAF official student portal full advert",
+    "funding": "Monthly stipend (amount not stated)",
+    "experience": "Student / recent graduate",
+    "score": 86,
+    "summary": "Six months Feb-Aug 2027, full-time home-based: GLF Youth Program and GLFx community, restoration and landscape engagement; Events & Outreach track also indicated in cover letter.",
+    "tags": [
+      "environment",
+      "sustainability",
+      "climate",
+      "remote",
+      "restoration"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
+  },
+  {
     "id": "circular-innovation-lab-circular-economy-research-intern-remote-2026",
     "title": "Circular Economy Research Internship - UN & EU Horizon Europe Projects (Remote)",
     "organization": "Circular Innovation Lab ApS",
@@ -1092,29 +1318,6 @@
     ],
     "manual": true,
     "verified_date": "2026-12-14"
-  },
-  {
-    "id": "milsat-geospatial-intern-nigeria",
-    "title": "Intern, Geospatial Team",
-    "organization": "Milsat Technologies",
-    "type": "internship",
-    "location": "Nigeria",
-    "region": "Nigeria",
-    "eligibility": "Nigerian applicants pursuing/recently holding Bachelor's in GIS, Geography, Geoinformatics, Surveying or related; ArcGIS/QGIS familiarity. Advert live with Easy Apply 17 Dec, no deadline stated, confirm still open",
-    "deadline": null,
-    "url": "https://api.jobberman.com/listings/intern-pg8mnr",
-    "source": "Jobberman (full advert)",
-    "funding": "Not stated",
-    "experience": "Student / entry level",
-    "score": 86,
-    "summary": "Spatial data collection/cleaning, maps, geoportals and visualisations for government, infrastructure and public health projects.",
-    "tags": [
-      "GIS",
-      "geospatial",
-      "Nigeria"
-    ],
-    "manual": true,
-    "verified_date": "2026-12-17"
   },
   {
     "id": "aidhealth-graduate-trainee-northern-nigeria",
@@ -1140,6 +1343,29 @@
     "region": "Nigeria",
     "manual": true,
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "milsat-geospatial-intern-nigeria",
+    "title": "Intern, Geospatial Team",
+    "organization": "Milsat Technologies",
+    "type": "internship",
+    "location": "Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Nigerian applicants pursuing/recently holding Bachelor's in GIS, Geography, Geoinformatics, Surveying or related; ArcGIS/QGIS familiarity. Advert live with Easy Apply 17 Dec, no deadline stated, confirm still open",
+    "deadline": null,
+    "url": "https://api.jobberman.com/listings/intern-pg8mnr",
+    "source": "Jobberman (full advert)",
+    "funding": "Not stated",
+    "experience": "Student / entry level",
+    "score": 86,
+    "summary": "Spatial data collection/cleaning, maps, geoportals and visualisations for government, infrastructure and public health projects.",
+    "tags": [
+      "GIS",
+      "geospatial",
+      "Nigeria"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-17"
   },
   {
     "id": "shell-nigeria-siwes-internship-programme",
@@ -1269,6 +1495,31 @@
     "verified_date": "2026-12-21"
   },
   {
+    "id": "environmental-health-officer-ii-fmc-onitsha",
+    "title": "Environmental Health Officer II",
+    "organization": "Federal Medical Centre, Onitsha (FMC Onitsha)",
+    "type": "job",
+    "location": "Onitsha, Anambra State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Relevant qualifications and experience for an Environmental Health Officer post. Salary grade CONHESS 7.",
+    "deadline": "2026-12-29",
+    "url": "https://www.hotnigerianjobs.com/hotjobs/993623/environmental-health-officer-ii-at-federal-medical.html",
+    "source": "Hot Nigerian Jobs (full advert)",
+    "funding": "Paid role, CONHESS 7 (amount not stated)",
+    "experience": "Entry level / not stated",
+    "score": 84,
+    "summary": "Environmental Health Officer II post at the federal tertiary hospital in Onitsha, part of its wider recruitment. Apply by typewritten application with CV and credentials to the Medical Director, or via the online application link in the advert.",
+    "tags": [
+      "environmental health",
+      "hospital",
+      "Anambra",
+      "government",
+      "entry level"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
+  },
+  {
     "id": "unfccc-capacity-building-intern-2027",
     "title": "Intern - Means of Implementation Division, Capacity-building Unit (26/Intern40)",
     "organization": "UNFCCC (United Nations Climate Change)",
@@ -1291,6 +1542,31 @@
     ],
     "manual": true,
     "verified_date": "2026-12-17"
+  },
+  {
+    "id": "undp-nature-investments-intern-2027",
+    "title": "Nature Investments Intern - Planet Hub, BPPS (Homebased, 4 Positions)",
+    "organization": "United Nations Development Programme (UNDP)",
+    "type": "internship",
+    "location": "Home-based (Madrid, Spain shown as location)",
+    "region": "Remote",
+    "eligibility": "International/home-based; enrolled graduate or Bachelor/Master graduate starting within 1 year, environmental management/policy, sustainability or related; fluent English; deadline 7 Jan 2027 04:59 GMT; may provide monthly stipend, amount not stated",
+    "deadline": "2027-01-07",
+    "url": "https://ingojobs.com/job/nature-investments-intern-planet-hub-bpps-homebased-4-positions/",
+    "source": "INGO Jobs full advert, UNDP Job ID 38757",
+    "funding": "Possible monthly stipend (amount not stated)",
+    "experience": "Student / recent graduate",
+    "score": 84,
+    "summary": "Six-month home-based internship, 4 positions, on biodiversity/nature finance instruments, communications and events in UNDP Planet Hub.",
+    "tags": [
+      "environment",
+      "sustainability",
+      "climate",
+      "remote",
+      "biodiversity finance"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
   },
   {
     "id": "acep-nextgen-cohort12-2027",
@@ -1342,6 +1618,30 @@
     "verified_date": "2026-11-23"
   },
   {
+    "id": "ecolab-engineering-intern-dubai-2026",
+    "title": "Engineering Intern",
+    "organization": "Ecolab",
+    "type": "internship",
+    "location": "Dubai, UAE (on-site)",
+    "region": "Global",
+    "eligibility": "Pursuing or recently completed bachelor's in chemical, mechanical, environmental engineering or related field; no citizenship restriction stated in LinkedIn posting; check UAE visa/relocation terms with employer",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4503730699/",
+    "source": "LinkedIn Jobs (Ecolab employer posting, full description read 28 Dec 2026)",
+    "funding": "Not stated in posting",
+    "experience": "Student / recent graduate",
+    "score": 84,
+    "summary": "Water treatment solutions internship: process optimisation, data analysis and technical documentation for industrial water and wastewater clients in Dubai.",
+    "tags": [
+      "water treatment",
+      "wastewater",
+      "process engineering",
+      "Dubai"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
+  },
+  {
     "id": "undrr-early-warning-expert-uganda-2026",
     "title": "Early Warning Expert - Uganda",
     "organization": "United Nations Office for Disaster Risk Reduction (UNDRR)",
@@ -1365,6 +1665,30 @@
     ],
     "manual": true,
     "verified_date": "2026-12-24"
+  },
+  {
+    "id": "unep-ggkp-knowledge-partnerships-intern-2026",
+    "title": "GGKP Knowledge Partnerships Intern",
+    "organization": "United Nations Environment Programme (UNEP)",
+    "type": "internship",
+    "location": "Paris, France (preferred) or Remote",
+    "region": "Remote",
+    "eligibility": "All regions welcomed; final-year Bachelor, graduate student or graduate within 1 year in sustainable development/environmental management or related; fluent English; unpaid, visa/travel/living own if Paris; deadline 31 Dec 2026 23:59 New York time",
+    "deadline": "2026-12-31",
+    "url": "https://careers.un.org/jobSearchDescription/290690?language=en",
+    "source": "UN Careers official Job ID 290690; full advert re-read via INGO Jobs 28 Dec",
+    "funding": "Unpaid",
+    "experience": "Student / recent graduate",
+    "score": 82,
+    "summary": "Six months Jan-Jul 2027 supporting Green Growth Knowledge Partnership green/circular economy partner network and EOI process.",
+    "tags": [
+      "sustainability",
+      "circular economy",
+      "environment",
+      "remote"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
   },
   {
     "deadline": "2026-12-31",
@@ -1439,6 +1763,30 @@
     ],
     "manual": true,
     "verified_date": "2026-12-21"
+  },
+  {
+    "id": "cambi-rd-summer-internship-2027",
+    "title": "R&D Summer Internship - Wastewater Technology and Renewable Energy",
+    "organization": "Cambi",
+    "type": "internship",
+    "location": "As and Asker, Norway (biogas laboratory / HQ, temporarily remote elements)",
+    "region": "Global",
+    "eligibility": "Master's students (4th/5th year, 3 years completed) chemical, biotechnology, water/wastewater engineering or related; no nationality restriction stated, check Norway visa/work permission; paid",
+    "deadline": "2027-01-17",
+    "url": "https://career.cambi.com/jobs/8901484-r-d-summer-internship",
+    "source": "Cambi official careers full advert",
+    "funding": "Paid (amount not stated)",
+    "experience": "Student (Master's)",
+    "score": 82,
+    "summary": "5-week paid summer internship Jun-Jul 2027, 2 interns: laboratory sludge treatment, anaerobic digestion/biogas, chemical and data analysis.",
+    "tags": [
+      "wastewater",
+      "biogas",
+      "anaerobic digestion",
+      "Norway"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
   },
   {
     "deadline": null,
@@ -1541,6 +1889,30 @@
     "verified_date": "2026-12-21"
   },
   {
+    "id": "undrr-regional-drr-platform-intern-cairo-2027",
+    "title": "2027 Regional DRR Platform coordination support Intern",
+    "organization": "United Nations Office for Disaster Risk Reduction (UNDRR)",
+    "type": "internship",
+    "location": "Cairo, Egypt (in-person)",
+    "region": "Africa",
+    "eligibility": "Any nationality; final-year Bachelor, graduate student or graduate; fluent English; unpaid, travel/visa/living own; deadline 1 Jan 2027 23:59 New York time",
+    "deadline": "2027-01-01",
+    "url": "https://careers.un.org/jobSearchDescription/289478?language=en",
+    "source": "UN Careers official Job ID 289478; full advert via INGO Jobs re-checked 28 Dec",
+    "funding": "Unpaid",
+    "experience": "Student / recent graduate",
+    "score": 80,
+    "summary": "1 Feb-31 Jul 2027 supporting 2027 Regional Platform for Disaster Risk Reduction coordination, partners and briefing materials.",
+    "tags": [
+      "disaster risk",
+      "climate resilience",
+      "early warning",
+      "Egypt"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-28"
+  },
+  {
     "id": "unfccc-adaptation-lcipp-intern-2027",
     "title": "Intern - Adaptation Division, Vulnerability Subdivision, LCIPP Workstream (26/Intern43)",
     "organization": "UNFCCC (United Nations Climate Change)",
@@ -1563,31 +1935,6 @@
     ],
     "manual": true,
     "verified_date": "2026-12-24"
-  },
-  {
-    "deadline": null,
-    "eligibility": "Open to everyone worldwide; start any time.",
-    "experience": "Beginner",
-    "funding": "Free (certificate included)",
-    "id": "ihe-delft-python-geospatial-wapor-mooc",
-    "location": "Online",
-    "manual": true,
-    "organization": "IHE Delft Institute for Water Education (OpenCourseWare)",
-    "region": "Global",
-    "score": 80,
-    "source": "IHE Delft OpenCourseWare (official course page)",
-    "summary": "Free, self-paced beginner MOOC teaching Python scripting for spatial water data: command line and GDAL basics, an introduction to Python, and using Python libraries to download, aggregate and analyse FAO WaPOR remote-sensing data for agricultural water management. Certificate after completing all assignments.",
-    "tags": [
-      "python",
-      "gis",
-      "remote sensing",
-      "wapor",
-      "water productivity"
-    ],
-    "title": "Python for Geospatial Analyses using WaPOR Data",
-    "type": "course",
-    "url": "https://wateraccounting.un-ihe.org/en/mooc-python-geospatial-analyses-using-wapor-data-0",
-    "verified_date": "2026-11-09"
   },
   {
     "deadline": null,
@@ -1637,6 +1984,31 @@
     ],
     "manual": true,
     "verified_date": "2026-12-21"
+  },
+  {
+    "deadline": null,
+    "eligibility": "Open to everyone worldwide; start any time.",
+    "experience": "Beginner",
+    "funding": "Free (certificate included)",
+    "id": "ihe-delft-python-geospatial-wapor-mooc",
+    "location": "Online",
+    "manual": true,
+    "organization": "IHE Delft Institute for Water Education (OpenCourseWare)",
+    "region": "Global",
+    "score": 80,
+    "source": "IHE Delft OpenCourseWare (official course page)",
+    "summary": "Free, self-paced beginner MOOC teaching Python scripting for spatial water data: command line and GDAL basics, an introduction to Python, and using Python libraries to download, aggregate and analyse FAO WaPOR remote-sensing data for agricultural water management. Certificate after completing all assignments.",
+    "tags": [
+      "python",
+      "gis",
+      "remote sensing",
+      "wapor",
+      "water productivity"
+    ],
+    "title": "Python for Geospatial Analyses using WaPOR Data",
+    "type": "course",
+    "url": "https://wateraccounting.un-ihe.org/en/mooc-python-geospatial-analyses-using-wapor-data-0",
+    "verified_date": "2026-11-09"
   },
   {
     "id": "unhabitat-urban-planner-gis-intern-nairobi-2026",
@@ -1713,31 +2085,6 @@
   },
   {
     "deadline": null,
-    "eligibility": "Open to learners worldwide; aimed at policymakers, technical staff, researchers, practitioners and students.",
-    "experience": "All levels",
-    "funding": "Free (digital badge on passing the final exam with at least 75%)",
-    "id": "fao-wefe-nexus-agriculture-course",
-    "location": "Online",
-    "manual": true,
-    "organization": "FAO elearning Academy",
-    "region": "Global",
-    "score": 77,
-    "source": "FAO elearning Academy (official course page)",
-    "summary": "Free six-lesson FAO course on integrated water-energy-food-ecosystem (WEFE) nexus management in agriculture: water security, water-use efficiency, climate change adaptation and mitigation, and cross-sector collaboration. Self-paced, with a digital badge on passing the final exam.",
-    "tags": [
-      "wefe nexus",
-      "water security",
-      "climate adaptation",
-      "agriculture",
-      "water resources"
-    ],
-    "title": "The Water-Energy-Food-Ecosystem Nexus in Agriculture (FAO elearning Academy)",
-    "type": "course",
-    "url": "https://elearning.fao.org/course/view.php?id=1438",
-    "verified_date": "2026-11-16"
-  },
-  {
-    "deadline": null,
     "eligibility": "The advert addresses students looking for hands-on experience in water and environmental engineering; it states no enrolment or nationality requirement. On-site in Kuala Lumpur; no remote option stated.",
     "experience": "Student / recent graduate (entry level)",
     "funding": "Not stated (internship; see advert)",
@@ -1762,6 +2109,31 @@
     "type": "internship",
     "url": "https://lnkd.in/p/ehK-mrwW",
     "verified_date": "2026-11-18"
+  },
+  {
+    "deadline": null,
+    "eligibility": "Open to learners worldwide; aimed at policymakers, technical staff, researchers, practitioners and students.",
+    "experience": "All levels",
+    "funding": "Free (digital badge on passing the final exam with at least 75%)",
+    "id": "fao-wefe-nexus-agriculture-course",
+    "location": "Online",
+    "manual": true,
+    "organization": "FAO elearning Academy",
+    "region": "Global",
+    "score": 77,
+    "source": "FAO elearning Academy (official course page)",
+    "summary": "Free six-lesson FAO course on integrated water-energy-food-ecosystem (WEFE) nexus management in agriculture: water security, water-use efficiency, climate change adaptation and mitigation, and cross-sector collaboration. Self-paced, with a digital badge on passing the final exam.",
+    "tags": [
+      "wefe nexus",
+      "water security",
+      "climate adaptation",
+      "agriculture",
+      "water resources"
+    ],
+    "title": "The Water-Energy-Food-Ecosystem Nexus in Agriculture (FAO elearning Academy)",
+    "type": "course",
+    "url": "https://elearning.fao.org/course/view.php?id=1438",
+    "verified_date": "2026-11-16"
   },
   {
     "id": "drc-wash-infrastructure-intern-copenhagen-2027",
@@ -1789,31 +2161,6 @@
   },
   {
     "deadline": null,
-    "eligibility": "Open to everyone worldwide through a free IHE Delft OpenCourseWare account, year-round.",
-    "experience": "Beginner",
-    "funding": "Free",
-    "id": "ihe-delft-introduction-to-wapor-v3-course",
-    "location": "Online",
-    "manual": true,
-    "organization": "IHE Delft Institute for Water Education (OpenCourseWare)",
-    "region": "Global",
-    "score": 76,
-    "source": "IHE Delft OpenCourseWare (official course page)",
-    "summary": "Free, self-paced beginner course (eight lessons) on FAO's WaPOR v3 portal: how to access and download remote-sensing data on water productivity and evapotranspiration, run downloads with Python, and do spatial analysis in GIS.",
-    "tags": [
-      "remote sensing",
-      "wapor",
-      "gis",
-      "water productivity",
-      "evapotranspiration"
-    ],
-    "title": "Introduction to WaPOR v3",
-    "type": "course",
-    "url": "https://ocw.un-ihe.org/?lang=en",
-    "verified_date": "2026-11-09"
-  },
-  {
-    "deadline": null,
     "eligibility": "Nigeria-based role; candidate must be eligible to work in Nigeria. BSc/HND in Chemical or Mechanical Engineering.",
     "experience": "1-2 years in Environment, Health and Safety; HSE Level 1-3 / NEBOSH an advantage",
     "funding": "Salary not stated; described as competitive and aligned with the local market, plus medical insurance",
@@ -1838,6 +2185,31 @@
     "type": "job",
     "url": "https://www.linkedin.com/jobs/view/4490438266/",
     "verified_date": "2026-11-23"
+  },
+  {
+    "deadline": null,
+    "eligibility": "Open to everyone worldwide through a free IHE Delft OpenCourseWare account, year-round.",
+    "experience": "Beginner",
+    "funding": "Free",
+    "id": "ihe-delft-introduction-to-wapor-v3-course",
+    "location": "Online",
+    "manual": true,
+    "organization": "IHE Delft Institute for Water Education (OpenCourseWare)",
+    "region": "Global",
+    "score": 76,
+    "source": "IHE Delft OpenCourseWare (official course page)",
+    "summary": "Free, self-paced beginner course (eight lessons) on FAO's WaPOR v3 portal: how to access and download remote-sensing data on water productivity and evapotranspiration, run downloads with Python, and do spatial analysis in GIS.",
+    "tags": [
+      "remote sensing",
+      "wapor",
+      "gis",
+      "water productivity",
+      "evapotranspiration"
+    ],
+    "title": "Introduction to WaPOR v3",
+    "type": "course",
+    "url": "https://ocw.un-ihe.org/?lang=en",
+    "verified_date": "2026-11-09"
   },
   {
     "id": "sheq-interns-konecranes-sandton-2026",
@@ -1966,31 +2338,6 @@
   },
   {
     "deadline": null,
-    "eligibility": "Open to anyone, from any country; suited to water, environment and policy students, practitioners and public servants.",
-    "experience": "All levels",
-    "funding": "Free (individual course certificates and diploma on completion)",
-    "id": "informea-diploma-freshwater-resources",
-    "location": "Online",
-    "manual": true,
-    "organization": "UN InforMEA E-learning Platform (UNEP and partners)",
-    "region": "Global",
-    "score": 72,
-    "source": "UN InforMEA E-learning Platform (official platform); programme record via ApplyNOW / Opportunity Lab",
-    "summary": "Free, self-paced UN diploma pathway on the international legal framework for freshwater resources: three short courses on the Ramsar Convention on Wetlands, a pollution-free planet, and freshwater law. Complete all three for the certificates and the downloadable diploma.",
-    "tags": [
-      "freshwater",
-      "water law",
-      "wetlands",
-      "pollution",
-      "water governance"
-    ],
-    "title": "UN InforMEA Diploma on the International Legal Framework on Freshwater Resources",
-    "type": "course",
-    "url": "https://elearning.informea.org/",
-    "verified_date": "2026-11-16"
-  },
-  {
-    "deadline": null,
     "eligibility": "Open to all, no prerequisites.",
     "experience": "No prerequisites; self-paced MOOC",
     "funding": "Free - access the course completely online and free of charge; free Open Badge on scoring 60%+ in each quiz",
@@ -2014,6 +2361,31 @@
     "type": "course",
     "url": "https://www.pok.polimi.it/course/view.php?id=203",
     "verified_date": "2026-11-23"
+  },
+  {
+    "deadline": null,
+    "eligibility": "Open to anyone, from any country; suited to water, environment and policy students, practitioners and public servants.",
+    "experience": "All levels",
+    "funding": "Free (individual course certificates and diploma on completion)",
+    "id": "informea-diploma-freshwater-resources",
+    "location": "Online",
+    "manual": true,
+    "organization": "UN InforMEA E-learning Platform (UNEP and partners)",
+    "region": "Global",
+    "score": 72,
+    "source": "UN InforMEA E-learning Platform (official platform); programme record via ApplyNOW / Opportunity Lab",
+    "summary": "Free, self-paced UN diploma pathway on the international legal framework for freshwater resources: three short courses on the Ramsar Convention on Wetlands, a pollution-free planet, and freshwater law. Complete all three for the certificates and the downloadable diploma.",
+    "tags": [
+      "freshwater",
+      "water law",
+      "wetlands",
+      "pollution",
+      "water governance"
+    ],
+    "title": "UN InforMEA Diploma on the International Legal Framework on Freshwater Resources",
+    "type": "course",
+    "url": "https://elearning.informea.org/",
+    "verified_date": "2026-11-16"
   },
   {
     "deadline": "2026-12-31",
@@ -2040,30 +2412,6 @@
     "type": "internship",
     "url": "https://careersandopportunities.com/2026/08/18/unesco-2/",
     "verified_date": "2026-11-06"
-  },
-  {
-    "deadline": null,
-    "eligibility": "Open to everyone worldwide on edX.",
-    "experience": "All levels",
-    "funding": "Free (paid verified certificate optional)",
-    "id": "siwi-water-addressing-global-crisis-course",
-    "location": "Online",
-    "manual": true,
-    "organization": "SDG Academy / Stockholm International Water Institute (SIWI), via edX",
-    "region": "Global",
-    "score": 70,
-    "source": "SDG Academy (official course page)",
-    "summary": "Self-paced MOOC on the global water crisis and SDG 6, covering water governance, climate change, ecosystems, WASH, transboundary waters and the water-energy-food nexus across nine modules at 3 to 5 hours per module. Course content is free to access at any time; only the optional verified certificate is paid.",
-    "tags": [
-      "sdg 6",
-      "water governance",
-      "wash",
-      "water resources"
-    ],
-    "title": "Water: Addressing the Global Crisis",
-    "type": "course",
-    "url": "https://sdgacademy.org/course/water-addressing-global-crisis/",
-    "verified_date": "2026-11-09"
   },
   {
     "deadline": null,
@@ -2142,6 +2490,30 @@
     ],
     "manual": true,
     "verified_date": "2026-12-07"
+  },
+  {
+    "deadline": null,
+    "eligibility": "Open to everyone worldwide on edX.",
+    "experience": "All levels",
+    "funding": "Free (paid verified certificate optional)",
+    "id": "siwi-water-addressing-global-crisis-course",
+    "location": "Online",
+    "manual": true,
+    "organization": "SDG Academy / Stockholm International Water Institute (SIWI), via edX",
+    "region": "Global",
+    "score": 70,
+    "source": "SDG Academy (official course page)",
+    "summary": "Self-paced MOOC on the global water crisis and SDG 6, covering water governance, climate change, ecosystems, WASH, transboundary waters and the water-energy-food nexus across nine modules at 3 to 5 hours per module. Course content is free to access at any time; only the optional verified certificate is paid.",
+    "tags": [
+      "sdg 6",
+      "water governance",
+      "wash",
+      "water resources"
+    ],
+    "title": "Water: Addressing the Global Crisis",
+    "type": "course",
+    "url": "https://sdgacademy.org/course/water-addressing-global-crisis/",
+    "verified_date": "2026-11-09"
   },
   {
     "deadline": "2027-01-07",
@@ -2301,6 +2673,31 @@
     "verified_date": "2026-11-26"
   },
   {
+    "deadline": null,
+    "eligibility": "Bachelor's degree in Civil Engineering. No closing date stated (posted 2-3 Dec 2026 on LinkedIn, Easy Apply active); apply promptly.",
+    "experience": "Entry level (Bachelor's in Civil Engineering)",
+    "funding": "Not stated in the posting",
+    "id": "civil-engineer-stormwater-drainage-seismic-abuja",
+    "location": "Abuja, Federal Capital Territory, Nigeria",
+    "manual": true,
+    "organization": "Seismic Consulting Group",
+    "region": "Nigeria",
+    "score": 55,
+    "source": "LinkedIn Jobs (full employer posting)",
+    "summary": "Designs stormwater-management and drainage systems and prepares environmental-compliance documentation for consulting projects in Abuja, producing civil drawings, calculations and site reports.",
+    "tags": [
+      "drainage",
+      "stormwater",
+      "civil engineering",
+      "environmental compliance",
+      "Abuja"
+    ],
+    "title": "Civil Engineer (Stormwater and Drainage)",
+    "type": "job",
+    "url": "https://www.linkedin.com/jobs/view/4495179590/",
+    "verified_date": "2026-12-03"
+  },
+  {
     "id": "stagiaire-conseil-energie-climat-deloitte",
     "title": "Stagiaire Conseil - Energie & Climat",
     "organization": "Deloitte",
@@ -2325,31 +2722,6 @@
     ],
     "manual": true,
     "verified_date": "2026-11-30"
-  },
-  {
-    "deadline": null,
-    "eligibility": "Bachelor's degree in Civil Engineering. No closing date stated (posted 2-3 Dec 2026 on LinkedIn, Easy Apply active); apply promptly.",
-    "experience": "Entry level (Bachelor's in Civil Engineering)",
-    "funding": "Not stated in the posting",
-    "id": "civil-engineer-stormwater-drainage-seismic-abuja",
-    "location": "Abuja, Federal Capital Territory, Nigeria",
-    "manual": true,
-    "organization": "Seismic Consulting Group",
-    "region": "Nigeria",
-    "score": 55,
-    "source": "LinkedIn Jobs (full employer posting)",
-    "summary": "Designs stormwater-management and drainage systems and prepares environmental-compliance documentation for consulting projects in Abuja, producing civil drawings, calculations and site reports.",
-    "tags": [
-      "drainage",
-      "stormwater",
-      "civil engineering",
-      "environmental compliance",
-      "Abuja"
-    ],
-    "title": "Civil Engineer (Stormwater and Drainage)",
-    "type": "job",
-    "url": "https://www.linkedin.com/jobs/view/4495179590/",
-    "verified_date": "2026-12-03"
   },
   {
     "id": "intern-amo-2027-baker-hughes",
@@ -2402,31 +2774,6 @@
     "verified_date": "2026-12-04"
   },
   {
-    "id": "junior-carbon-technical-officer-burn",
-    "title": "Junior Carbon Technical Officer",
-    "organization": "BURN",
-    "type": "job",
-    "location": "Nairobi, Kenya",
-    "region": "Africa",
-    "eligibility": "No explicit degree or years of experience published on either the LinkedIn posting or BURN's application page; the work needs carbon reporting and design documents, emissions-reduction calculations, and familiarity with carbon standards (Gold Standard, VERRA, Article 6.2/6.4), VVB/registry reviews and SustainCERT. Full-time, on-site in Nairobi. BURN states it charges no fee at any stage. Qualified female candidates encouraged. Apply via BURN's site (burnmanufacturing.applytojob.com).",
-    "deadline": null,
-    "url": "https://www.linkedin.com/jobs/view/4494164262/",
-    "source": "LinkedIn (full posting)",
-    "funding": "Paid role (full-time; amount not stated)",
-    "experience": "Mid level (per BURN application page; junior title)",
-    "score": 40,
-    "summary": "Junior carbon role supporting BURN's carbon offset projects for clean cookstoves: first-level drafting of carbon reports, emissions-reduction calculations, SOPs and review responses under the Carbon Technical Officer, keeping Gold Standard/VERRA project timelines and submissions on track.",
-    "tags": [
-      "carbon",
-      "climate",
-      "clean cooking",
-      "MRV",
-      "Nairobi"
-    ],
-    "manual": true,
-    "verified_date": "2026-11-30"
-  },
-  {
     "id": "geographic-information-system-specialist-jamacada-mogadisho",
     "title": "Geographic Information System Specialist",
     "organization": "Jamacada Mogadisho",
@@ -2447,6 +2794,31 @@
       "ArcGIS",
       "QGIS",
       "Mogadishu"
+    ],
+    "manual": true,
+    "verified_date": "2026-11-30"
+  },
+  {
+    "id": "junior-carbon-technical-officer-burn",
+    "title": "Junior Carbon Technical Officer",
+    "organization": "BURN",
+    "type": "job",
+    "location": "Nairobi, Kenya",
+    "region": "Africa",
+    "eligibility": "No explicit degree or years of experience published on either the LinkedIn posting or BURN's application page; the work needs carbon reporting and design documents, emissions-reduction calculations, and familiarity with carbon standards (Gold Standard, VERRA, Article 6.2/6.4), VVB/registry reviews and SustainCERT. Full-time, on-site in Nairobi. BURN states it charges no fee at any stage. Qualified female candidates encouraged. Apply via BURN's site (burnmanufacturing.applytojob.com).",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/view/4494164262/",
+    "source": "LinkedIn (full posting)",
+    "funding": "Paid role (full-time; amount not stated)",
+    "experience": "Mid level (per BURN application page; junior title)",
+    "score": 40,
+    "summary": "Junior carbon role supporting BURN's carbon offset projects for clean cookstoves: first-level drafting of carbon reports, emissions-reduction calculations, SOPs and review responses under the Carbon Technical Officer, keeping Gold Standard/VERRA project timelines and submissions on track.",
+    "tags": [
+      "carbon",
+      "climate",
+      "clean cooking",
+      "MRV",
+      "Nairobi"
     ],
     "manual": true,
     "verified_date": "2026-11-30"
