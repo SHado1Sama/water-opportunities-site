@@ -528,6 +528,32 @@
     "verified_date": "2026-12-17"
   },
   {
+    "id": "me3-4s-erasmus-mundus-environment-energy-2027",
+    "title": "ME3-4S Erasmus Mundus Joint Master in Management and Engineering of Environment and Energy for a Sustainable Future 2027-2029",
+    "organization": "ME3-4S Consortium coordinated by IMT Atlantique (France, Italy, Hungary, Sweden, Germany)",
+    "type": "scholarship",
+    "location": "France, Italy, Hungary, Sweden and Germany (track-dependent)",
+    "region": "Global",
+    "eligibility": "Applicants worldwide with 180-ECTS bachelor's-equivalent, at least second-class honours, in mechanical, chemical, civil and environmental engineering or related field; Nigeria explicitly listed for dedicated NDICI Region 9 (Sub-Saharan Africa) scholarships. English B2 (IELTS 6.5 / TOEFL iBT 90 or equivalent / English-medium attestation). Previous Erasmus Mundus Joint Master scholarship holders ineligible. No application fee.",
+    "deadline": "2027-01-24",
+    "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/apply-me3-4s",
+    "source": "IMT Atlantique official programme page",
+    "funding": "Fully funded Erasmus Mundus scholarship: EUR 1,400/month plus full waiver of EUR 18,000 participation costs incl. insurance; about 68 scholarships across four intakes",
+    "experience": "Entry-level graduates eligible",
+    "score": 92,
+    "summary": "Two-year English-taught joint master, Sept 2027 first intake, tracks incl. environmental remediation/resource recovery and sustainable water-energy nexus. Applications close 24 Jan 2027 23:59 (time zone not stated, submit a day early).",
+    "tags": [
+      "environmental engineering",
+      "water-energy nexus",
+      "resource recovery",
+      "Erasmus Mundus",
+      "masters",
+      "fully funded"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
+  },
+  {
     "id": "civil-water-engineer-zamfara-water-corporation",
     "title": "Civil/Water Engineer (Zamfara State Water Corporation)",
     "organization": "Zamfara State Government",
@@ -807,6 +833,31 @@
     "type": "job",
     "url": "https://www.myjobmag.com/job/wastewater-treatment-officer-nautilus-nigeria-engineering-and-construction-limited",
     "verified_date": "2026-12-03"
+  },
+  {
+    "id": "unesco-hydrological-modelling-crida-swat-plus",
+    "title": "Hydrological modelling for CRIDA using SWAT+",
+    "organization": "UNESCO Open Learning (UNESCO-IHP)",
+    "type": "course",
+    "location": "Online",
+    "region": "Global",
+    "eligibility": "Open for enrolment; best with hydrology, climate science and data-analysis skills, ideally after introductory CRIDA course; prior SWAT+ preferred",
+    "deadline": null,
+    "url": "https://openlearning.unesco.org/courses/course-v1:UNESCO+Hydro-Resilience_02+_2027/",
+    "source": "UNESCO Open Learning course page",
+    "funding": "Free; UNESCO Open Learning catalogue describes courses as free, self-paced with certificate, no paid certificate",
+    "experience": "Intermediate",
+    "score": 90,
+    "summary": "Set up and calibrate a SWAT+ catchment model, run future climate scenarios, check CRIDA performance indicators. Self-paced, no deadline asserted.",
+    "tags": [
+      "SWAT+",
+      "hydrological modelling",
+      "CRIDA",
+      "climate resilience",
+      "catchment"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
   },
   {
     "id": "deloitte-africa-talent-sustainability-graduate-programme-2026",
@@ -1115,6 +1166,81 @@
     "verified_date": "2026-12-28"
   },
   {
+    "id": "danone-water-processing-circularity-intern-france-2027",
+    "title": "Water Processing & Water Circularity Engineer Intern - January/February 2027",
+    "organization": "Danone",
+    "type": "internship",
+    "location": "Saint-Ouen-sur-Seine, France (on-site)",
+    "region": "Global",
+    "eligibility": "Final-year (bac+5) student in water, environmental, chemical or process engineering; no nationality or work-authorisation restriction stated in the posting; 6 months from Jan/Feb 2027. Internship location rule: open to international applicants, based in France.",
+    "deadline": null,
+    "url": "https://www.linkedin.com/jobs/search-results/?currentJobId=4489628622",
+    "source": "LinkedIn Jobs (employer posting, full description read)",
+    "funding": "Paid, EUR 1,300-1,500/month gross",
+    "experience": "Student / final year",
+    "score": 88,
+    "summary": "Water processing, circularity and resource-optimisation projects in Danone's Water Cycle team: treatment-process improvement and water-footprint work.",
+    "tags": [
+      "water treatment",
+      "circularity",
+      "internship",
+      "paid"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
+  },
+  {
+    "id": "officer-wash-engineer-international-medical-corps-nigeria",
+    "title": "Officer, WASH - Engineer",
+    "organization": "International Medical Corps",
+    "type": "job",
+    "location": "Nigeria (preference for candidates from Damboa LGA based in Damboa, Borno State)",
+    "region": "Nigeria",
+    "eligibility": "Bachelor degree in water and sanitation engineering, civil engineering or a relevant technical WASH specialisation; at least 3 years designing and implementing water and sanitation systems in IDP, refugee or migrant contexts, including 2 years humanitarian. COREN or NSE registration is an added advantage. No closing date stated in the advert, posted 22 December 2026.",
+    "deadline": null,
+    "url": "https://ngojobsite.com/officer-wash-engineer-at-international-medical-corps-2/",
+    "source": "NGOJobsite (full advert)",
+    "funding": "Paid role (salary not stated in the advert)",
+    "experience": "Mid level (minimum 3 years)",
+    "score": 88,
+    "summary": "WASH Engineer implementing water and sanitation activities: assessments, design with BoQs and drawings, water system source selection, treatment and distribution, sanitation and solid waste systems, drainage, contractor supervision and water quality training.",
+    "tags": [
+      "WASH",
+      "water systems",
+      "sanitation",
+      "drainage",
+      "Borno",
+      "humanitarian"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
+  },
+  {
+    "id": "list-eco-hydrogeophysical-monitoring-intern-27014",
+    "title": "INT-27014 Internship - Eco-Hydrogeophysical Monitoring of Forest Ecosystems",
+    "organization": "Luxembourg Institute of Science and Technology (LIST)",
+    "type": "internship",
+    "location": "Belvaux / Esch-sur-Alzette, Luxembourg",
+    "region": "Global",
+    "eligibility": "Completing MSc in geophysics, hydrology, environmental science, geosciences, forestry or related; fluency in French and/or English (English C1 required in listing details); equal opportunity regardless of national origin, international workforce; applications continuously reviewed until filled, rolling",
+    "deadline": null,
+    "url": "https://app.skeeled.com/offer/c/6b22a644eca4bb38f879c5f8?lang=en&show_description=true",
+    "source": "LIST official HR system (Skeeled) full advert opened 31 Dec 2026",
+    "funding": "Paid EUR 1,400/month",
+    "experience": "Student (MSc)",
+    "score": 87,
+    "summary": "Six-month internship: geoelectrical imaging and monitoring of tree-water interactions, field deployments at Luxembourg forest sites, data processing and modelling linking resistivity to moisture.",
+    "tags": [
+      "hydrology",
+      "ecohydrology",
+      "groundwater",
+      "geophysics",
+      "Luxembourg"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
+  },
+  {
     "id": "hydrometeorologist-mosra-delta-kogi",
     "title": "Hydrometeorologist",
     "organization": "Mosra Energy Limited",
@@ -1191,6 +1317,30 @@
     ],
     "manual": true,
     "verified_date": "2026-12-28"
+  },
+  {
+    "id": "waste-management-supervisor-staredge-abuja",
+    "title": "Waste Management Supervisor",
+    "organization": "Staredge Public Health Concept",
+    "type": "job",
+    "location": "Mpape, Kubwa, Dutse - Abuja (FCT), Nigeria",
+    "region": "Nigeria",
+    "eligibility": "Minimum Bachelor's degree or HND from a recognised institution; must reside within the stated location or immediate environs, work in the field Monday to Friday and use a smartphone for reporting. Previous waste management, environmental health, logistics, compliance or field operations experience is an added advantage.",
+    "deadline": "2027-01-11",
+    "url": "https://www.hotnigerianjobs.com/hotjobs/1012193/waste-management-supervisor-at-staredge-public-hea.html",
+    "source": "Hot Nigerian Jobs (full advert, posted 29 Dec 2026)",
+    "funding": "Paid role, NGN 160,000/month",
+    "experience": "Entry to mid level (experience an advantage)",
+    "score": 86,
+    "summary": "Full-time supervisor leading a waste collection team (mini truck, driver and collectors) across Mpape, Kubwa and Dutse in Abuja: daily collection routes, disposal only at approved dump sites, collection targets, log forms, evidence of indiscriminate dumping and daily reports.",
+    "tags": [
+      "waste management",
+      "environmental sanitation",
+      "Abuja",
+      "entry level"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
   },
   {
     "id": "circular-innovation-lab-circular-economy-research-intern-remote-2026",
@@ -1316,6 +1466,56 @@
     "verified_date": "2026-12-17"
   },
   {
+    "id": "unfccc-ocean-team-intern-2027",
+    "title": "Intern - ISCP Division, Ocean Team (26/Intern39)",
+    "organization": "UNFCCC (United Nations Climate Change)",
+    "type": "internship",
+    "location": "Bonn, Germany (on-site, may continue remote)",
+    "region": "Global",
+    "eligibility": "Enrolled graduate or final-year Bachelor for whole internship; studies in computer/data science, AI/ML or related per advert; fluent English; no nationality restriction stated, German authorisation may limit on-site to 3 months, remainder remote; deadline 3 Jan 2027",
+    "deadline": "2027-01-03",
+    "url": "https://unfccc.int/secretariat/employment/UserManagement/FileStorage/CFXTSD714IBV0GWYEU62NMHL9QR5JZ",
+    "source": "UNFCCC official full advert re-opened 31 Dec 2026",
+    "funding": "Stipend EUR 992/month on-site only; travel/visa/insurance own",
+    "experience": "Student",
+    "score": 85,
+    "summary": "Six months, 2 openings: ocean-based climate action, Ocean and Climate Change Dialogue, and ocean analysis in NDCs/NAPs.",
+    "tags": [
+      "ocean",
+      "climate",
+      "water",
+      "Germany",
+      "UNFCCC"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
+  },
+  {
+    "deadline": "2027-01-12",
+    "eligibility": "First degree not below Second Class Upper from FUOYE or another recognised institution, NYSC discharge/exemption/exclusion certificate, age 25 or younger at closing; training post requiring a master's within 3 years (possible 1-year extension)",
+    "experience": "Entry level / graduate training post, no years stated",
+    "funding": "Paid university training appointment (CONUASS 1); salary not stated in advert",
+    "id": "fuoye-graduate-assistant-environmental-management-toxicology-2027",
+    "location": "Oye-Ekiti, Ekiti State, Nigeria",
+    "manual": true,
+    "organization": "Federal University Oye-Ekiti (FUOYE)",
+    "region": "Nigeria",
+    "score": 85,
+    "source": "FUOYE careers portal (official)",
+    "summary": "Official FUOYE advert (published 15 Dec 2026, apply within 4 weeks, so 12 Jan 2027) lists Graduate Assistant in the Department of Environmental Management & Toxicology, Faculty of Life Sciences. Apply via the university portal to the Registrar; camera and microphone required for identity verification.",
+    "tags": [
+      "environmental management",
+      "graduate assistant",
+      "entry level",
+      "Nigeria",
+      "academia"
+    ],
+    "title": "Graduate Assistant (Environmental Management & Toxicology)",
+    "type": "graduate-trainee",
+    "url": "https://careers.fuoye.edu.ng/guidelines?open=COS",
+    "verified_date": "2026-12-31"
+  },
+  {
     "deadline": null,
     "eligibility": "Open to everyone worldwide; self-paced, no enrolment deadline.",
     "experience": "Beginner (technicians and junior engineers)",
@@ -1414,6 +1614,55 @@
     ],
     "manual": true,
     "verified_date": "2026-12-28"
+  },
+  {
+    "id": "environmental-health-officer-ii-dufuth-uburu",
+    "title": "Environmental Health Officer II",
+    "organization": "David Umahi Federal University Teaching Hospital (DUFUTH)",
+    "type": "job",
+    "location": "Uburu, Ebonyi State, Nigeria",
+    "region": "Nigeria",
+    "eligibility": "BSc or HND in a relevant discipline. Salary grade CONHESS 7. Applicants must state state/LGA of origin and attach a valid local government identification letter; multiple applications and holders of higher certificates beyond the advert are disqualified.",
+    "deadline": "2027-01-07",
+    "url": "https://www.myjobmag.com/job/environmental-health-officer-ii-david-umahi-federal-university-teaching-hospital",
+    "source": "MyJobMag (full advert)",
+    "funding": "Paid role, CONHESS 7 (amount not stated)",
+    "experience": "Entry level / not stated",
+    "score": 84,
+    "summary": "Environmental Health Officer II post in the 24 December 2026 internal and external recruitment at the federal teaching hospital in Uburu. Apply by email to the Chief Medical Director with the post as subject.",
+    "tags": [
+      "environmental health",
+      "hospital",
+      "Ebonyi",
+      "government",
+      "entry level"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
+  },
+  {
+    "id": "slr-graduate-hydrologist-dublin-2027",
+    "title": "Graduate Hydrologist",
+    "organization": "SLR Consulting",
+    "type": "graduate-trainee",
+    "location": "Dublin, Ireland (hybrid; other Irish offices/remote possible for the right candidate)",
+    "region": "Global",
+    "eligibility": "Degree in environmental science, geoscience, hydrogeology or hydrology; full clean driving licence required; GIS desirable; no work-authorisation restriction stated in the posting.",
+    "deadline": "2027-01-08",
+    "url": "https://www.linkedin.com/jobs/search-results/?currentJobId=4497563856",
+    "source": "LinkedIn Jobs (employer posting, full description read)",
+    "funding": "Paid, competitive salary plus bonus/pension (amount not stated)",
+    "experience": "Graduate, 12-month graduate programme",
+    "score": 84,
+    "summary": "Groundwater monitoring and water sampling, EIAR water chapters, hydrogeological and hydrological conceptual site models, discharge and industrial-emissions licensing support.",
+    "tags": [
+      "hydrology",
+      "hydrogeology",
+      "graduate",
+      "flood"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
   },
   {
     "id": "acep-nextgen-cohort12-2027",
@@ -1635,6 +1884,31 @@
     "verified_date": "2026-11-09"
   },
   {
+    "id": "list-biohydrogen-lca-intern-27059",
+    "title": "INT-27059 Internship in Biohydrogen Life Cycle Assessment",
+    "organization": "Luxembourg Institute of Science and Technology (LIST)",
+    "type": "internship",
+    "location": "Belvaux / Esch-sur-Alzette, Luxembourg",
+    "region": "Global",
+    "eligibility": "Master student in environmental engineering, life cycle assessment and sustainability, bioenergy, biobased products/science, hydrogen technologies, biotechnology or related; fluent English; equal opportunity regardless of national origin; applications continuously reviewed until filled, rolling",
+    "deadline": null,
+    "url": "https://app.skeeled.com/offer/c/6ad8bb9cff0fcaf9ab1f7357?lang=en&show_description=true",
+    "source": "LIST official HR system (Skeeled) full advert opened 31 Dec 2026",
+    "funding": "Paid EUR 1,400/month",
+    "experience": "Student (Master)",
+    "score": 82,
+    "summary": "Six-month internship producing a master thesis: literature review and life cycle assessment of biohydrogen production from biomass/organic waste, including dark and photo-fermentation.",
+    "tags": [
+      "biohydrogen",
+      "life cycle assessment",
+      "bioenergy",
+      "circular economy",
+      "Luxembourg"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
+  },
+  {
     "id": "unep-environmental-affairs-intern-paris-plastics-2026",
     "title": "Environmental Affairs Intern (Plastics Unit)",
     "organization": "United Nations Environment Programme (UNEP)",
@@ -1757,6 +2031,30 @@
     ],
     "manual": true,
     "verified_date": "2026-12-24"
+  },
+  {
+    "id": "arup-hydraulic-modeller-summer-intern-bristol-2027",
+    "title": "Summer Internship - Hydraulic Modeller, Water Utilities (Bristol)",
+    "organization": "Arup",
+    "type": "internship",
+    "location": "Bristol, England, UK (hybrid)",
+    "region": "Global",
+    "eligibility": "Students in penultimate year or earlier, returning to study after the placement; civil or environmental engineering; no nationality restriction stated in the posting. 8-week summer placement.",
+    "deadline": "2027-01-22",
+    "url": "https://www.linkedin.com/jobs/search-results/?currentJobId=4489748533",
+    "source": "LinkedIn Jobs (employer posting, full description read)",
+    "funding": "Not stated (benefits/leave mentioned)",
+    "experience": "Student",
+    "score": 80,
+    "summary": "Hydraulic modelling of water and wastewater networks, flood and drainage analysis with Arup's water utilities team.",
+    "tags": [
+      "hydraulics",
+      "wastewater",
+      "flood",
+      "internship"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
   },
   {
     "deadline": null,
@@ -2135,6 +2433,32 @@
     "verified_date": "2026-12-10"
   },
   {
+    "deadline": "2027-01-07",
+    "eligibility": "Open to international applicants. Enrolled in a Master's in international relations or environment, in the final year of a Bachelor's in international relations, environment or a relevant field, or already graduated in a relevant field. Fluent English required. No professional experience required.",
+    "experience": "Student or recent graduate",
+    "funding": "Unpaid. Interns cover travel, visa, accommodation and living expenses. No application fee.",
+    "id": "unep-interns-environmental-affairs-new-york-290862",
+    "location": "New York, United States (on-site)",
+    "manual": true,
+    "organization": "United Nations Environment Programme (UNEP)",
+    "region": "Global",
+    "score": 72,
+    "source": "UN Careers (official), Job Opening ID 290862, full advert text cross-checked on IGO Jobs",
+    "summary": "Six-month internship with the UNEP New York Office supporting interagency and intergovernmental work on the environmental pillar of the 2030 Agenda, including meeting summaries, research, briefing notes and UNEP side events. Location is New York on-site and the role is unpaid, so visa, travel, housing and living costs are on the intern. Deadline 7 January 2027 New York time.",
+    "tags": [
+      "environment",
+      "sustainability",
+      "UNEP",
+      "internship",
+      "New York",
+      "unpaid"
+    ],
+    "title": "Interns on Environmental Affairs",
+    "type": "internship",
+    "url": "https://careers.un.org/jobSearchDescription/290862?language=en",
+    "verified_date": "2026-12-31"
+  },
+  {
     "deadline": null,
     "eligibility": "Open to water-sector stakeholders worldwide.",
     "experience": "All levels",
@@ -2338,6 +2662,33 @@
     "verified_date": "2026-11-09"
   },
   {
+    "deadline": null,
+    "eligibility": "Open to international applicants aged 30 or younger. Enrolled in an accredited university or graduate school with at least two years of undergraduate study and courses in the last 24 months, or completed undergraduate or postgraduate studies within the last 24 months. Fluent English required. Studies should be in an area relevant to IFAD's mission, which includes environment and climate resilience work.",
+    "experience": "Student or recent graduate",
+    "funding": "Monthly allowance provided, with a higher monthly allowance contributing to housing and travel for interns from developing countries who must travel to their duty station. Amount not stated on the programme page. No application fee stated.",
+    "id": "ifad-internship-programme-rolling",
+    "location": "IFAD duty stations (official programme page does not name one duty station for the standing route)",
+    "manual": true,
+    "organization": "International Fund for Agricultural Development (IFAD)",
+    "region": "Global",
+    "score": 70,
+    "source": "IFAD official programme page",
+    "summary": "Standing six-month internship programme at the UN agency IFAD, with a possible second six months in a different area. Rolling route with no fixed deadline on the official programme page, so apply through the IFAD Careers Centre and check live vacancies for environment, climate and natural resource placements. Monthly allowance is paid, with extra support for interns from developing countries who travel to the duty station.",
+    "tags": [
+      "environment",
+      "climate resilience",
+      "agriculture",
+      "IFAD",
+      "internship",
+      "rolling",
+      "allowance"
+    ],
+    "title": "IFAD Internship Programme",
+    "type": "internship",
+    "url": "https://www.ifad.org/en/work-with-us/internship-programmes",
+    "verified_date": "2026-12-31"
+  },
+  {
     "deadline": "2027-01-07",
     "eligibility": "Aged 18 to 35, from any country. No previous sustainability experience needed. You need reliable internet and access to a primary or secondary school where you can run a green club.",
     "experience": "No experience required (ages 18 to 35)",
@@ -2439,6 +2790,30 @@
     ],
     "manual": true,
     "verified_date": "2026-11-26"
+  },
+  {
+    "id": "unfccc-transparency-systems-tools-intern-2027",
+    "title": "Intern - Transparency Division, Systems and Tools Unit (26/Intern38)",
+    "organization": "UNFCCC (United Nations Climate Change)",
+    "type": "internship",
+    "location": "Remote, worldwide",
+    "region": "Remote",
+    "eligibility": "Enrolled or completed within 12 months final-year Bachelor or graduate programme in computer science/engineering, data science, AI/ML or related; fluent English; no nationality restriction stated; deadline 7 Jan 2027",
+    "deadline": "2027-01-07",
+    "url": "https://unfccc.int/secretariat/employment/UserManagement/FileStorage/6L7UDFR0XHIAM95QG84B1JYEKTO32S",
+    "source": "UNFCCC official full advert re-opened 31 Dec 2026",
+    "funding": "Unpaid",
+    "experience": "Student / recent graduate",
+    "score": 66,
+    "summary": "Three to six months, 2 openings, remote: climate transparency reporting tools, Climate Data Hub, GHG/NDC data analytics and dashboards.",
+    "tags": [
+      "climate data",
+      "transparency",
+      "remote",
+      "UNFCCC"
+    ],
+    "manual": true,
+    "verified_date": "2026-12-31"
   },
   {
     "id": "imsoglo-erasmus-mundus-msc",
